@@ -421,7 +421,13 @@ class TestAscendMultiHeadLatentAttention(TestBase):
             mock_vllm_config.model_config.hf_text_config = MagicMock(num_hidden_layers=32, first_k_dense_replace=True)
             mock_get_vllm_config.return_value = mock_vllm_config
             # CUDA eligibility must not alter Ascend cache/indexer layout.
-            for shardq_eligible in (False, True):
+            for shardq_eligible, architecture in (
+                (False, "DeepseekV3ForCausalLM"),
+                (True, "DeepseekV3ForCausalLM"),
+                (False, "BailingMoeV3VLForConditionalGeneration"),
+            ):
+                mock_vllm_config.model_config.architecture = architecture
+                external_projection = architecture == "BailingMoeV3VLForConditionalGeneration"
                 mock_vllm_config.compilation_config = CompilationConfig()
 
                 attn = AscendMultiHeadLatentAttention(
@@ -430,7 +436,7 @@ class TestAscendMultiHeadLatentAttention(TestBase):
                     scale=self.scale,
                     qk_nope_head_dim=self.qk_nope_head_dim,
                     qk_rope_head_dim=self.qk_rope_head_dim,
-                    v_head_dim=self.v_head_dim,
+                    v_head_dim=96,
                     q_lora_rank=self.q_lora_rank,
                     kv_lora_rank=self.kv_lora_rank,
                     mla_modules=self.mock_mla_modules,
@@ -440,6 +446,10 @@ class TestAscendMultiHeadLatentAttention(TestBase):
                     shardq_eligible=shardq_eligible,
                 )
 
+                self.assertEqual(attn.output_size, self.num_heads * 96 if external_projection else self.hidden_size)
+                self.assertIs(
+                    backend.call_args.kwargs["o_proj"], None if external_projection else self.mock_mla_modules.o_proj
+                )
                 self.assertEqual(attn.tp_size, 2)
                 self.assertIsNotNone(attn.mla_attn)
                 self.assertNotIn("shardq_eligible", backend.call_args.kwargs)

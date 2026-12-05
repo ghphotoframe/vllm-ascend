@@ -77,6 +77,7 @@ class AscendTargetDependentARSpeculator(LmheadTPDraftSamplingMixin, TargetDepend
     """
 
     model_state: "AscendModelState"
+    _mrope_decode_delta: torch.Tensor | None = None
 
     if not vllm_version_is("0.33.0"):
 
@@ -119,6 +120,11 @@ class AscendTargetDependentARSpeculator(LmheadTPDraftSamplingMixin, TargetDepend
         # when in decode phase of eagle speculator, we need some value in
         # draft model's input_batch. so we keep a reference here.
         self.input_batch: InputBatch | None = None
+        self._mrope_decode_delta = (
+            torch.zeros(self.max_num_reqs, dtype=torch.int64, device=device)
+            if vllm_config.model_config.use_mla and vllm_config.model_config.uses_mrope
+            else None
+        )
         self._eplb_source_is_padding: torch.Tensor | None = None
         self._eplb_dummy_run = False
         self._sparse_kv_offload_metadata = SparseKVOffloadMetadata(
@@ -293,6 +299,7 @@ class AscendTargetDependentARSpeculator(LmheadTPDraftSamplingMixin, TargetDepend
         """
         self.input_batch = input_batch
         self._eplb_dummy_run = dummy_run
+        self._prepare_mrope_decode_delta(input_batch, dummy_run)
         # PCP can change the draft prefill token layout and uniform decode
         # shape. Negotiate its DP agreement instead of reusing the target's.
         sync_state = None if self.pcp_manager is not None else dp_sync_state
@@ -337,6 +344,27 @@ class AscendTargetDependentARSpeculator(LmheadTPDraftSamplingMixin, TargetDepend
                 is_profile=is_profile,
                 num_speculative_tokens=num_speculative_tokens,
             )
+
+    def _prepare_mrope_decode_delta(self, input_batch: InputBatch, dummy_run: bool) -> None:
+        if self._mrope_decode_delta is None:
+            return
+        # UvaBackedTensor can rotate its backing allocation each scheduler
+        # iteration. Capture only this stable device buffer, never the UVA
+        # prefill_delta address or an absolute-position buffer modified in place.
+        self._mrope_decode_delta.zero_()
+        if not dummy_run:
+            rope_state = self.model_state.rope_state
+            self._mrope_decode_delta[: input_batch.num_reqs].copy_(
+                rope_state.prefill_delta.gpu[input_batch.idx_mapping[: input_batch.num_reqs]]
+            )
+
+    def _get_mrope_decode_positions(self, num_tokens: int, step: int) -> torch.Tensor | None:
+        if self._mrope_decode_delta is None or step == 0:
+            return None
+        # Later MTP steps are one generated token per request. All three
+        # axes then equal absolute position + the prompt's M-RoPE delta.
+        # Step 0 reuses target metadata, including actual image coordinates.
+        return self.input_buffers.positions[:num_tokens] + self._mrope_decode_delta[:num_tokens]
 
     @staticmethod
     def _get_draft_prefill_metadata(attn_metadata: dict[str, Any]) -> dict[str, Any]:
@@ -596,6 +624,7 @@ class AscendTargetDependentARSpeculator(LmheadTPDraftSamplingMixin, TargetDepend
             seq_lens_cpu=seq_lens_cpu,
             parallel_config=self.draft_vllm_config.parallel_config,
             offload_kwargs=offload_kwargs,
+            rotary_positions=self._get_mrope_decode_positions(batch_desc.num_tokens, step),
         ):
             attn_metadata = super()._build_attn_metadata(
                 num_reqs,

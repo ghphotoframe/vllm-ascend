@@ -1180,6 +1180,11 @@ class NPUModelRunner(GPUModelRunner):
 
         # For mla/sfa, update cos/sin. Here is for execute_model.
         update_cos_sin(input_batch.positions)
+        # Fused MLA reads rotary positions when it builds attention metadata,
+        # earlier than the model's prepare_inputs call.
+        prepare_rotary = getattr(self.model_state, "prepare_attn_rotary_positions", None)
+        if prepare_rotary is not None:
+            prepare_rotary(input_batch, self.req_states)
 
         return input_batch
 

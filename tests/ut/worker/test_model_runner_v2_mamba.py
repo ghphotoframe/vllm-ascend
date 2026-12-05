@@ -396,6 +396,7 @@ def test_prepare_attn_keeps_actual_counts_separate_from_padding(
     expected_metadata = {"gdn": object()}
     mock_build_attn_metadata.return_value = expected_metadata
     state = SimpleNamespace(
+        get_attn_rotary_positions=lambda _: None,
         vllm_config=SimpleNamespace(
             num_speculative_tokens=num_spec,
             parallel_config=SimpleNamespace(decode_context_parallel_size=1),
@@ -463,6 +464,7 @@ def test_prepare_attn_classifies_one_token_prompt_tails(
     drafts_missing = num_draft_tokens is None
     num_draft_tokens = num_draft_tokens or 0
     state = SimpleNamespace(
+        get_attn_rotary_positions=lambda _: None,
         vllm_config=SimpleNamespace(
             num_speculative_tokens=3,
             speculative_config=SimpleNamespace(enable_adaptive_verification=adaptive),
@@ -658,6 +660,7 @@ def test_mamba_padding_is_independent_of_pcp_context(
     mock_build_attn_metadata, graph_mode, use_pcp_padding, has_pcp_context
 ):
     state = SimpleNamespace(
+        get_attn_rotary_positions=lambda _: None,
         vllm_config=SimpleNamespace(num_speculative_tokens=0, parallel_config=SimpleNamespace()),
         max_model_len=1024,
     )
@@ -1416,6 +1419,7 @@ def test_init_model_state_uses_override_then_default():
 def test_prepare_attn_uses_promised_varlen_capture_bound(mock_build_attn_metadata):
     """A 16x1 dummy capture must allow a real 9-token verification query."""
     state = SimpleNamespace(
+        get_attn_rotary_positions=lambda _: None,
         vllm_config=SimpleNamespace(num_speculative_tokens=8, parallel_config=SimpleNamespace()),
         max_model_len=32768,
     )

@@ -64,7 +64,7 @@ class TestFLALazyImports(unittest.TestCase):
         self._module("vllm_ascend.ops.triton.kda", __path__=[])
         self.kernel = Mock(return_value=object())
         self._module("vllm_ascend.ops.triton.kda.kda", rms_norm_gated=self.kernel)
-        utils = self._module("vllm_ascend.utils", REGISTERED_ASCEND_OPS={})
+        utils = self._module("vllm_ascend.utils", REGISTERED_ASCEND_OPS={}, VllmConfig=object)
         self.register = _load_function("vllm_ascend/utils.py", "register_ascend_fla_customop", utils.__dict__)
         self.layernorm = self._module("vllm_ascend.ops.layernorm")
         _load_function("vllm_ascend/ops/layernorm.py", "__getattr__", self.layernorm.__dict__)
@@ -131,7 +131,7 @@ class TestFLALazyImports(unittest.TestCase):
         runner_module = ModuleType("vllm_ascend.worker.v2.model_runner")
         runner_module.__dict__.update(NPUModelRunner=lambda *args: events.append("model_runner"))
         namespace = {
-            "register_ascend_fla_customop": lambda: events.append("register"),
+            "register_ascend_fla_customop": lambda config: events.append(("register", config)),
             "init_workspace_manager": Mock(),
         }
         init_device = _load_function("vllm_ascend/worker/worker.py", "init_device", namespace)
@@ -142,7 +142,7 @@ class TestFLALazyImports(unittest.TestCase):
         )
         with patch.dict(sys.modules, {"vllm_ascend.worker.v2.model_runner": runner_module}):
             init_device(worker)
-        self.assertEqual(events, ["device", "register", "model_runner"])
+        self.assertEqual(events, ["device", ("register", worker.vllm_config), "model_runner"])
 
 
 class TestFLAImportBoundaries(unittest.TestCase):

@@ -828,6 +828,28 @@ class TestQuantPrefixMapper(TestBase):
 
         self.assertEqual(prefix, "language_model.lm_head")
 
+    def test_bailing_draft_resolves_shared_head_and_packed_mla(self):
+        prefix = "model.layers.72.shared_head.head"
+        attn = "model.layers.7.self_attn"
+        config = AscendModelSlimConfig(
+            {
+                "lm_head.weight": "FLOAT",
+                f"{attn}.q_a_proj.weight": "W8A8_DYNAMIC",
+                f"{attn}.kv_a_proj_with_mqa.weight": "W8A8_DYNAMIC",
+            }
+        )
+        config.packed_modules_mapping = {}
+        config._update_packed_modules_mapping("bailing_moe_v3_vl")
+        self.assertEqual(config.quant_prefix_mapper("bailing_hybrid_v3_mtp", prefix), "lm_head")
+        config.quant_description[f"{prefix}.weight"] = "FLOAT"
+        self.assertEqual(config.quant_prefix_mapper("bailing_hybrid_v3_mtp", prefix), prefix)
+        self.assertEqual(
+            get_quant_type_for_layer(
+                config.quant_description, f"{attn}.fused_qkv_a_proj", config.packed_modules_mapping
+            ),
+            "W8A8_DYNAMIC",
+        )
+
     def test_lm_head_keeps_original_prefix_when_quant_key_exists(self):
         config = AscendModelSlimConfig(
             {

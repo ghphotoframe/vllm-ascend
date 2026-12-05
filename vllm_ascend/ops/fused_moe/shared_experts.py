@@ -30,6 +30,7 @@ from vllm.model_executor.layers.activation import (
     SiluAndMulWithClamp,
     SituAndMul,
     SwigluOAIAndMul,
+    SwigluStepAndMul,
 )
 from vllm.model_executor.layers.fused_moe import FusedMoEConfig, FusedMoEMethodBase
 
@@ -1233,6 +1234,10 @@ class AscendSharedExperts:
         W8A8FP, W4A4MXFP and other schemes use the generic wrapper path.
         Active LoRA always uses that generic path to preserve its adapters.
         """
+        # Fused quantization clamps before SiLU and uses the routed limit.
+        # SwigluStep must retain the shared layer's own post-SiLU limit.
+        if isinstance(getattr(self.layer, "act_fn", None), SwigluStepAndMul):
+            return SharedExpertMLPPath.LINEAR_WRAPPER
         has_quantized_shared_without_lora = (
             not has_lora(self.lora_context)
             and hasattr(self.layer.gate_up_proj, "weight_scale")

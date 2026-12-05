@@ -9,6 +9,7 @@ import torch
 from vllm.config.attention import AttentionConfig
 from vllm.config.compilation import CUDAGraphMode
 from vllm.model_executor.layers.attention import MLAAttention
+from vllm.model_executor.layers.rotary_embedding import BailingMRotaryEmbedding
 from vllm.v1.kv_cache_interface import (
     CircularBufferSpec,
     FullAttentionSpec,
@@ -1205,13 +1206,13 @@ def test_draft_layer_specs_keep_ownership_and_sequence_capacity(monkeypatch, is_
 
 @pytest.mark.parametrize(
     ("model_type", "expected_num_heads"),
-    [("kimi_linear", 1), ("deepseek_v3", 12)],
+    [("kimi_linear", 1), ("bailing_hybrid_v3_mtp", 1), ("deepseek_v3", 12)],
 )
 @pytest.mark.parametrize("dcp_sharded", [False, True])
 @pytest.mark.parametrize(("source_is_draft", "is_draft_layer"), [(False, False), (False, True), (True, False)])
 @pytest.mark.parametrize("non_causal", [False, True])
 @pytest.mark.parametrize("dspark_active", [False, True])
-def test_mla_cache_spec_uses_physical_heads_for_kimi_k3(
+def test_mla_cache_spec_keeps_physical_heads_for_kimi_and_bailing(
     monkeypatch, model_type, expected_num_heads, source_is_draft, is_draft_layer, non_causal, dcp_sharded, dspark_active
 ):
     source_spec = MLAAttentionSpec(
@@ -1226,6 +1227,8 @@ def test_mla_cache_spec_uses_physical_heads_for_kimi_k3(
     layer = AscendMLAAttention.__new__(AscendMLAAttention)
     torch.nn.Module.__init__(layer)
     layer.impl = AscendMLAImpl.__new__(AscendMLAImpl)
+    if model_type == "bailing_hybrid_v3_mtp":
+        layer.impl.rotary_emb = MagicMock(spec=BailingMRotaryEmbedding)
     layer.impl.fa_quant_layer = False
     layer.impl.store_kv_cache_on_host = True
     layer.num_heads = 12

@@ -1023,7 +1023,7 @@ def register_ascend_customop(vllm_config: VllmConfig | None = None):
     _ASCEND_CUSTOMOP_IS_REIGISTERED = True
 
 
-def register_ascend_fla_customop():
+def register_ascend_fla_customop(vllm_config: VllmConfig | None = None):
     """Resolve the FLA subclass after selecting a device, before model loading.
 
     Registration happens once inside the imported module, under Python's
@@ -1036,6 +1036,15 @@ def register_ascend_fla_customop():
     from vllm_ascend.ops.fused_rms_norm_gated import AscendFusedRMSNormGated
 
     REGISTERED_ASCEND_OPS["FusedRMSNormGated"] = AscendFusedRMSNormGated
+    if (
+        vllm_config is not None
+        and vllm_config.model_config.architecture
+        in ("BailingMoeV3ForCausalLM", "BailingMoeV3VLForConditionalGeneration")
+        and not get_current_hardware_profile().supports(HardwareCapability.COMPATIBILITY_OP_IMPLEMENTATIONS)
+    ):
+        from vllm_ascend.ops.bailing_moe_v3_kda import AscendBailingMoeV3KimiDeltaAttention
+
+        REGISTERED_ASCEND_OPS["BailingMoeV3KimiDeltaAttention"] = AscendBailingMoeV3KimiDeltaAttention
     return AscendFusedRMSNormGated
 
 

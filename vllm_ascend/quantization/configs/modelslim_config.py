@@ -206,6 +206,7 @@ UPDATED_PACKED_MODULES_MAPPING: dict[str, dict[str, list[str]]] = {
         "fused_qkv_a_proj": ["q_a_proj", "kv_a_proj_with_mqa"],
         "o_proj": ["dense"],
     },
+    "bailing_moe_v3_vl": {"fused_qkv_a_proj": ["q_a_proj", "kv_a_proj_with_mqa"]},
     # The step3.5 MTP draft (speculative.py sets model_type="step3p5_mtp")
     # reuses the same fused module layout as the verifier.
     "step3p5_mtp": {
@@ -704,6 +705,13 @@ class AscendModelSlimConfig(QuantizationConfig):
 
     def quant_prefix_mapper(self, model_type: str, prefix: str) -> str:
         self.model_type = model_type
+        # The Bailing draft shares the checkpoint's output head when it has no private head.
+        if (
+            model_type in ("bailing_moe_v3_vl", "bailing_hybrid_v3_mtp")
+            and prefix.endswith(".shared_head.head")
+            and not self._has_quant_weight(prefix)
+        ):
+            prefix = "lm_head"
         # Some model paths, e.g. qwen3-vl and qwen3_5_moe MTP drafter,
         # initialize lm_head with prefix="lm_head", while the quant description
         # key is mapped to "language_model.lm_head.weight".

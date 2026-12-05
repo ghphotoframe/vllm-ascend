@@ -69,6 +69,7 @@ from vllm_ascend.attention.attention_v1 import AscendAttentionState
 from vllm_ascend.attention.dsa_attn_kv_plan import get_dsa_attn_kv_plan
 from vllm_ascend.attention.dsa_v1 import AscendDSAMetadataBuilder
 from vllm_ascend.attention.dsa_v41 import AscendDSAV41MetadataBuilder, DeepseekV41CacheBackend
+from vllm_ascend.attention.mla_v1 import AscendMLAMetadataBuilder
 from vllm_ascend.attention.sfa_v1 import AscendSFAMetadataBuilder
 from vllm_ascend.attention.utils import (
     AscendCommonAttentionMetadata,
@@ -341,6 +342,7 @@ def build_attn_metadata(
     seq_lens_cpu_upper_bound: torch.Tensor | None = None,
     num_computed_tokens_cpu: torch.Tensor | None = None,
     positions: torch.Tensor | None = None,
+    rotary_positions: torch.Tensor | None = None,
     attn_state: Any | None = None,
     graph_pad_size: int = -1,
     num_actual_tokens: int | None = None,
@@ -521,6 +523,12 @@ def build_attn_metadata(
                 backend = getattr(attn_group, "backend", None)
                 if is_qsa_indexer or getattr(backend, "uses_qsa_page_major_kv_view", False):
                     layer_common = layer_common.replace(graph_pad_size=num_input_tokens)
+            if (
+                rotary_positions is not None
+                and isinstance(attn_metadata_builder, AscendMLAMetadataBuilder)
+                and attn_metadata_builder.bailing_rotary_emb is not None
+            ):
+                layer_common = layer_common.replace(positions=rotary_positions)
             metadata_variants = [(attn_group.layer_names, layer_common)]
             if is_sfa_builder and draft_layer_names:
                 target_names = [name for name in attn_group.layer_names if name not in draft_layer_names]
@@ -2117,6 +2125,7 @@ def build_attn_metadata_factory(
     attn_state=None,
     parallel_config=None,
     offload_kwargs=None,
+    rotary_positions=None,
 ):
     """Wrap build_attn_metadata with Ascend draft-model context.
 
@@ -2130,6 +2139,8 @@ def build_attn_metadata_factory(
 
     def build_attn_metadata(*args, **kwargs):
         kwargs["positions"] = positions[:pad]
+        if rotary_positions is not None:
+            kwargs["rotary_positions"] = rotary_positions[..., :pad]
         kwargs["is_prefilling"] = is_prefilling
         kwargs["attn_state"] = attn_state
         kwargs["parallel_config"] = parallel_config

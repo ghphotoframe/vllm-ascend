@@ -197,6 +197,16 @@ class AscendMultiHeadLatentAttention(MultiHeadLatentAttentionWrapper):
         nn.Module.__init__(self)
         self.hidden_size = hidden_size
         self.output_token_shard_size = 1
+        o_proj = mla_modules.o_proj
+        # Bailing's identity module leaves gating and the final projection to
+        # the caller; MLA returns the tensor of heads local to this TP rank.
+        if get_current_vllm_config().model_config.architecture in (
+            "BailingMoeV3ForCausalLM",
+            "BailingMoeV3VLForConditionalGeneration",
+            "BailingMoeV3MTPModel",
+        ):
+            o_proj = None
+        self.output_size = hidden_size if o_proj is not None else num_heads * v_head_dim
         self.kv_lora_rank = kv_lora_rank
         self.qk_rope_head_dim = qk_rope_head_dim
         self.q_lora_rank = q_lora_rank
@@ -253,7 +263,7 @@ class AscendMultiHeadLatentAttention(MultiHeadLatentAttentionWrapper):
             q_proj=mla_modules.q_proj,
             kv_a_proj_with_mqa=mla_modules.kv_a_proj_with_mqa,
             kv_a_layernorm=mla_modules.kv_a_layernorm,
-            o_proj=mla_modules.o_proj,
+            o_proj=o_proj,
             g_proj=mla_modules.g_proj,
             use_mla_rope=mla_modules.rotary_emb is not None,
             layer_name=f"{prefix}.attn",
@@ -297,7 +307,7 @@ class AscendMultiHeadLatentAttention(MultiHeadLatentAttentionWrapper):
         kv_cache: torch.Tensor | None = None,
         attn_metadata: AttentionMetadata | None = None,
     ) -> torch.Tensor:
-        hidden_dim = self.hidden_size
+        hidden_dim = self.output_size
         num_output_tokens = (hidden_states.shape[0] + self.output_token_shard_size - 1) // self.output_token_shard_size
         output = torch.empty((num_output_tokens, hidden_dim), dtype=hidden_states.dtype, device=hidden_states.device)
 

@@ -16,6 +16,7 @@ from vllm.model_executor.layers.attention.mla_attention import (
     plan_mla_context_chunks,
 )
 from vllm.model_executor.layers.linear import UnquantizedLinearMethod
+from vllm.model_executor.layers.rotary_embedding import BailingMRotaryEmbedding
 from vllm.model_executor.offloader.base import NoopOffloader, get_offloader
 from vllm.model_executor.utils import replace_parameter
 from vllm.utils.math_utils import cdiv, round_down
@@ -172,8 +173,8 @@ class AscendMLAAttention(MLAAttention):
         values = {field.name: getattr(spec, field.name) for field in fields(spec) if field.init}
         model_type = getattr(vllm_config.model_config.hf_text_config, "model_type", None)
         storage_heads = self.num_heads
-        if model_type == "kimi_linear":
-            # Preserve the existing Kimi Linear cache head-count contract.
+        if model_type == "kimi_linear" or isinstance(getattr(self.impl, "rotary_emb", None), BailingMRotaryEmbedding):
+            # Kimi Linear and Bailing MLA store one latent KV vector per token.
             storage_heads = spec.num_heads
         head_size, dtype, cache_dtype_str, use_sfa_turboquant, use_sfa_c8 = self._get_kv_cache_format(spec)
 
@@ -410,6 +411,17 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
         self.use_mla_rope = static_forward_context[layer_names[0]].impl.use_mla_rope if layer_names else True
         self.cos_cache = None
         self.sin_cache = None
+        rotary = getattr(static_forward_context[layer_names[0]].impl, "rotary_emb", None) if layer_names else None
+        self.bailing_rotary_emb = rotary if isinstance(rotary, BailingMRotaryEmbedding) else None
+        if self.bailing_rotary_emb is not None:
+            if self.use_pcp:
+                raise NotImplementedError("Bailing MLA M-RoPE currently requires prefill_context_parallel_size=1")
+            cache = self.bailing_rotary_emb.cos_sin_cache
+            shape = (scheduler_config.max_num_batched_tokens, 1, 1, self.rope_dim)
+            # Metadata is refreshed outside FULL graph replay. These buffers
+            # preserve the addresses consumed by every captured MLA layer.
+            self.cos_cache = torch.empty(shape, dtype=cache.dtype, device=device)
+            self.sin_cache = torch.empty_like(self.cos_cache)
 
         self.chunk_seq_lens: torch.Tensor = None
         self.cu_seq_lens_cpu: torch.Tensor = None
@@ -790,6 +802,20 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
             return common_attn_metadata.num_reqs
         return self.num_decodes
 
+    def _get_cos_and_sin(self, positions: torch.Tensor, use_cache: bool = False):
+        if self.bailing_rotary_emb is None:
+            return get_cos_and_sin_mla(positions, use_cache=use_cache)
+        # Upstream selects the signed T/H/W coefficients. The fused Ascend MLA
+        # operator expects each frequency twice in [tokens, 1, 1, rotary_dim].
+        cos, sin = self.bailing_rotary_emb.select_cos_sin(positions)
+        cos = cos.repeat(1, 2)[:, None, None, :]
+        sin = sin.repeat(1, 2)[:, None, None, :]
+        if use_cache:
+            length = positions.shape[-1]
+            cos = self.cos_cache[:length].copy_(cos)
+            sin = self.sin_cache[:length].copy_(sin)
+        return cos, sin
+
     def build_prefill_metadata(
         self,
         common_prefix_len: int,
@@ -809,9 +835,9 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
         max_seq_lens = self.seq_lens[reqs_start:].max().item()
         prefill_query_start_loc = query_start_loc[reqs_start:] - query_start_loc[reqs_start]
 
-        prefill_input_positions = input_positions[tokens_start:]
+        prefill_input_positions = input_positions[..., tokens_start:]
         if self.use_mla_rope:
-            cos, sin = get_cos_and_sin_mla(prefill_input_positions)
+            cos, sin = self._get_cos_and_sin(prefill_input_positions)
         else:
             cos = sin = None
         prefill_query_lens = self.query_lens[reqs_start:].to(torch.int32)
@@ -840,13 +866,13 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
         num_reqs = common_attn_metadata.num_reqs
         query_start_loc_cpu = common_attn_metadata.query_start_loc_cpu
 
-        input_positions = common_attn_metadata.positions[: self.num_actual_tokens].long()
+        input_positions = common_attn_metadata.positions[..., : self.num_actual_tokens].long()
 
         # Notice that num_decodes != num_decode_tokens in SpecDecoding Scenario
         actual_seq_lengths_q = query_start_loc_cpu[1 : self.num_decodes + 1].tolist()
         max_seq_lens = self.seq_lens[: self.num_decodes].max().item()
         self.seq_lens = self.seq_lens[: self.num_decodes]
-        input_positions = input_positions[: self.num_decode_tokens]
+        input_positions = input_positions[..., : self.num_decode_tokens]
 
         block_table_size = self.get_block_table_size(common_attn_metadata, BUILD_METADATA_STEP_DECODE)
         self.block_table = self.block_table[:block_table_size]
@@ -889,16 +915,13 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
                     device=self.block_table.device,
                 )
                 self.block_table = torch.cat([self.block_table, block_table_padding], dim=0)
-                position_padding = torch.zeros(
-                    num_token_pad_size, dtype=input_positions.dtype, device=input_positions.device
-                )
-                input_positions = torch.cat([input_positions, position_padding])
+                input_positions = F.pad(input_positions, (0, num_token_pad_size))
                 actual_seq_lengths_q = self.pad_actual_seq_len_q_mtp_enable_pad(
                     num_reqs_pad_size, num_reqs, actual_seq_lengths_q, common_attn_metadata
                 )
 
         if self.use_mla_rope:
-            cos, sin = get_cos_and_sin_mla(input_positions, use_cache=True)
+            cos, sin = self._get_cos_and_sin(input_positions, use_cache=True)
             cos = cos[: self.num_decode_tokens, ...]
             sin = sin[: self.num_decode_tokens, ...]
         else:
@@ -1132,6 +1155,9 @@ class AscendMLAImpl(MLAAttentionImpl):
         self._flashmla_writer_buffers: tuple[torch.Tensor, torch.Tensor, torch.Tensor] | None = None
 
     def _can_use_flashmla(self) -> bool:
+        # FlashMLA currently selects frequencies from absolute 1D positions.
+        if isinstance(self.rotary_emb, BailingMRotaryEmbedding):
+            return False
         config = self.vllm_config
         if not getattr(config, "use_v2_model_runner", False):
             return False
@@ -1859,11 +1885,19 @@ class AscendMLAImpl(MLAAttentionImpl):
         )
 
     def _uses_strided_kv_adapter(self) -> bool:
-        """A5 drafts with unsupported He retain their strided cache via scatter.
-
-        Keep CP and non-A5 admission unchanged. A5 scatter supports the
-        token-fused views as well as caches with only a padded block stride.
-        """
+        """Stage current KV rows for Bailing and for unsupported A5 draft projections."""
+        if isinstance(getattr(self, "rotary_emb", None), BailingMRotaryEmbedding):
+            return (
+                self.use_mla_rope
+                and self.qk_rope_head_dim > 0
+                and self.dtype == torch.bfloat16
+                and self.kv_a_layernorm is not None
+                and self.num_kv_heads == 1
+                and not self.fa_quant_layer
+                and not self.enable_kv_nz
+                and not self.use_pcp
+                and not self.use_dcp
+            )
         input_size = getattr(getattr(self, "fused_qkv_a_proj", None), "input_size", None)
         return (
             isinstance(input_size, int)
@@ -1886,14 +1920,14 @@ class AscendMLAImpl(MLAAttentionImpl):
         """Allocate during weight loading, before KV sizing, and retain graph addresses."""
         if not self._uses_strided_kv_adapter() or getattr(self, "_strided_kv_workspace", None) is not None:
             return
-        assert self.fused_qkv_a_proj is not None
+        assert self.kv_a_layernorm is not None
         capacity = max(
             self.vllm_config.scheduler_config.max_num_batched_tokens,
             max(self.vllm_config.compilation_config.cudagraph_capture_sizes or [0]),
         )
         block_size = self.vllm_config.cache_config.block_size
         shape = (cdiv(capacity, block_size), block_size, self.num_kv_heads)
-        device = self.fused_qkv_a_proj.weight.device
+        device = self.kv_a_layernorm.weight.device
         self._strided_kv_workspace = (
             torch.empty((*shape, self.kv_lora_rank), dtype=self.dtype, device=device),
             torch.empty((*shape, self.qk_rope_head_dim), dtype=self.dtype, device=device),
@@ -3415,7 +3449,11 @@ class AscendMLAImpl(MLAAttentionImpl):
         if gate is not None:
             flash_attention_gate(o_proj_input, gate)
         # O proj
-        output[...] = self.o_proj(o_proj_input, is_prefill=prefill_preprocess_res is not None)[0]
+        if self.o_proj is None:
+            # Bailing applies its head-wise gate before projecting to hidden_size.
+            output[...] = o_proj_input
+        else:
+            output[...] = self.o_proj(o_proj_input, is_prefill=prefill_preprocess_res is not None)[0]
 
         del o_proj_input
         maybe_save_kv_layer_to_connector(layer_name, list(kv_cache))

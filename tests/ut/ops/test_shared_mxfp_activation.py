@@ -47,6 +47,7 @@ class TestSharedMXFPActivation(unittest.TestCase):
         ]
         self.quant = QuantType
         self.activation_cls = type("AscendSiluAndMul", (), {})
+        self.step_cls = type("SwigluStepAndMul", (), {})
         self.scheme_cls = type("AscendW8A8MXFP8DynamicLinearMethod", (), {})
         scheme_module = ModuleType("vllm_ascend.quantization.methods.w8a8.w8a8_mxfp8")
         setattr(scheme_module, self.scheme_cls.__name__, self.scheme_cls)
@@ -72,6 +73,7 @@ class TestSharedMXFPActivation(unittest.TestCase):
             "PreparedLinearInput": self.prepared_cls,
             "has_lora": bool,
             "AscendSiluAndMul": self.activation_cls,
+            "SwigluStepAndMul": self.step_cls,
             "F": SimpleNamespace(sigmoid=lambda x: x),
             "logger": Mock(),
         }
@@ -208,6 +210,11 @@ class TestSharedMXFPActivation(unittest.TestCase):
                 self.assertEqual(
                     self.executor._can_fuse_w8a8_mxfp_activation(self.gate_up), quant is self.quant.W8A8MXFP
                 )
+
+    def test_w4a8_swiglustep_uses_shared_layers_activation(self):
+        self.executor.quant_type = self.quant.W4A8
+        self.executor.layer.act_fn = self.step_cls()
+        self.assertIs(self.executor._select_mlp_path(), self.paths.LINEAR_WRAPPER)
 
     def test_lora_selects_generic_wrapper_for_every_quantization(self):
         self.executor.lora_context = object()
