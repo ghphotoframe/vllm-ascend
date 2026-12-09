@@ -1,0 +1,29 @@
+docs/source/user_guide/feature_guide/shared_engram.md
+  s_2c7c0a259eff1f::t_763fa1569102a9 212-214
+vllm_ascend/models/deepseek_v41/engram/shared_pool.py
+  s_2c7c0a259eff1f::t_4fde750b16cdde 265-273,421,432-434,448-450,452,454-460,462-464,467-473,493-512,514,519-523,529-531,542-548,550-551
+  s_2c7c0a259eff1f::t_0e1d0dc22559a5 16,518
+  s_2c7c0a259eff1f::t_895494707c162b 252-264,274-293
+  s_2c7c0a259eff1f::t_04c2bd3573de91 474,513,515-517,549
+vllm_ascend/shared_engram.py
+  s_2c7c0a259eff1f::t_4fde750b16cdde 46-51
+  s_2c7c0a259eff1f::t_895494707c162b 42-45,52,57-59,70-78
+tests/ut/models/test_engram_shared_pool.py
+  s_2c7c0a259eff1f::t_0e1d0dc22559a5 835,845-847,852,857,859,862,867-869,871,877,881-882,887-891,894-898,900-910,940,971
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1488935f1da4cb1c10768f27ef08217e951ee246",
+  "prompts": {},
+  "sessions": {
+    "s_2c7c0a259eff1f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cb69-b458-77a2-a7f7-ef64f39725f8",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}
