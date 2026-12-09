@@ -1,0 +1,19 @@
+cd_config/guian-dsv41flash-A2.yml
+  s_0b3676aaf7f343::t_15f9285768dc71 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "46289eee82be63af5cbb44320648ccc9ca06af8e",
+  "prompts": {},
+  "sessions": {
+    "s_0b3676aaf7f343": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "4517404c-ed19-4e29-80ae-2f3be9146aac",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "lt <lt02596710@antgroup.com>"
+    }
+  }
+}
