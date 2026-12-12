@@ -25,5 +25,12 @@ vllm_ascend/worker/v2/model_runner.py
       },
       "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_2d73fee32a46ba": 1,
+    "t_552c907b644169": 1,
+    "t_b16b824b9be4ea": 1,
+    "t_b5086086b7e6dd": 1,
+    "t_c52759d0b6f226": 1
   }
 }
