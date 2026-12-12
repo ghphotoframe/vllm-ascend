@@ -40,5 +40,8 @@ tests/ut/attention/test_pcp_owner_kv.py
       },
       "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_e1c365e1e0e86b": 1
   }
 }
