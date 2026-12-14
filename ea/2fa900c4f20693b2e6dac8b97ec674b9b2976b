@@ -1,0 +1,43 @@
+docs/source/user_guide/feature_guide/flash_kda.md
+  s_5fec51e98cb7f5::t_c05e1a01633f73 1,10,19,58,60-61,65
+tests/ut/ops/test_hardware_profile_flashkda.py
+  s_5fec51e98cb7f5::t_92b69db826a088 22
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_ling_flash_kda_ascendc.py
+  s_5fec51e98cb7f5::t_c05e1a01633f73 1-4,6-24,27-55
+tests/ut/device/test_hardware_profile.py
+  s_5fec51e98cb7f5::t_92b69db826a088 56,57-58,66
+vllm_ascend/ops/flash_kda_ascendc.py
+  s_5fec51e98cb7f5::t_71cd34b23bcb68 88-90
+vllm_ascend/ascend_config.py
+  s_5fec51e98cb7f5::t_513273803a145c 167-169,191
+vllm_ascend/envs.py
+  s_5fec51e98cb7f5::t_513273803a145c 107
+tests/ut/ops/test_kda_backend.py
+  s_5fec51e98cb7f5::t_513273803a145c 10,97-106
+vllm_ascend/device/hardware_profile.py
+  s_5fec51e98cb7f5::t_92b69db826a088 170,320,321-322,330
+tests/ut/ops/test_flash_kda.py
+  s_5fec51e98cb7f5::t_513273803a145c 96,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ea2fa900c4f20693b2e6dac8b97ec674b9b2976b",
+  "prompts": {},
+  "sessions": {
+    "s_5fec51e98cb7f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259c0-18dc-7792-9473-531a486fb164",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhenghaojiang@antgroup.com <zhenghaojiang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_513273803a145c": 11,
+    "t_71cd34b23bcb68": 9,
+    "t_92b69db826a088": 8,
+    "t_c05e1a01633f73": 11
+  }
+}
