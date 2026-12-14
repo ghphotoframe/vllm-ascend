@@ -1,9 +1,11 @@
 docs/source/user_guide/feature_guide/flash_kda.md
   s_5fec51e98cb7f5::t_c05e1a01633f73 1,10,19,58,60-61,65
+  s_5fec51e98cb7f5::t_60678bbc6e4865 21,30,33-34
 tests/ut/ops/test_hardware_profile_flashkda.py
   s_5fec51e98cb7f5::t_92b69db826a088 22
 tests/e2e/nightly/single_node/ops/singlecard_ops/test_ling_flash_kda_ascendc.py
   s_5fec51e98cb7f5::t_c05e1a01633f73 1-4,6-24,27-55
+  s_5fec51e98cb7f5::t_60678bbc6e4865 5,25-26
 tests/ut/device/test_hardware_profile.py
   s_5fec51e98cb7f5::t_92b69db826a088 56,57-58,66
 vllm_ascend/ops/flash_kda_ascendc.py
@@ -36,6 +38,7 @@ tests/ut/ops/test_flash_kda.py
   },
   "trace_turns": {
     "t_513273803a145c": 11,
+    "t_60678bbc6e4865": 12,
     "t_71cd34b23bcb68": 9,
     "t_92b69db826a088": 8,
     "t_c05e1a01633f73": 11
