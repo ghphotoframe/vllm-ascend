@@ -17,6 +17,7 @@ from vllm.model_executor.layers.attention.mla_attention import (
     plan_mla_context_chunks,
 )
 from vllm.model_executor.layers.linear import UnquantizedLinearMethod
+from vllm.model_executor.layers.rotary_embedding.bailing_mrope import BailingMRotaryEmbedding
 from vllm.model_executor.offloader.base import NoopOffloader, get_offloader
 from vllm.model_executor.utils import replace_parameter
 from vllm.utils.func_utils import supports_kw
@@ -463,6 +464,7 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
     """
 
     decode_metadata_cls: type[AscendMLADecodeMetadata] = AscendMLADecodeMetadata
+    mrope: BailingMRotaryEmbedding | None = None
 
     def __init__(
         self,
@@ -516,6 +518,14 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
         self.use_mla_rope = static_forward_context[layer_names[0]].impl.use_mla_rope if layer_names else True
         self.cos_cache = None
         self.sin_cache = None
+        rotary_emb = getattr(static_forward_context[layer_names[0]].impl, "rotary_emb", None) if layer_names else None
+        if isinstance(rotary_emb, BailingMRotaryEmbedding):
+            self.mrope = rotary_emb
+            # Graph replay reads the capture-time addresses. Keep a separate
+            # pair per attention group, independent of the vision encoder.
+            shape = (scheduler_config.max_num_batched_tokens, 1, 1, self.rope_dim)
+            self.cos_cache = torch.empty(shape, dtype=rotary_emb.cos_sin_cache.dtype, device=device)
+            self.sin_cache = torch.empty_like(self.cos_cache)
 
         self.chunk_seq_lens: torch.Tensor = None
         self.cu_seq_lens_cpu: torch.Tensor = None
@@ -817,7 +827,7 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
                         )
                 # Decode rows lead the local positions, so a decode-only batch
                 # can refresh the graph-stable RoPE buffer that decode uses.
-                metadata.pcp_cos, metadata.pcp_sin = get_cos_and_sin_mla(
+                metadata.pcp_cos, metadata.pcp_sin = self._get_cos_and_sin(
                     common_attn_metadata.positions.long(), use_cache=self.num_prefills == 0
                 )
         return metadata
@@ -922,6 +932,22 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
             return common_attn_metadata.num_reqs
         return self.num_decodes
 
+    def _get_cos_and_sin(self, positions: torch.Tensor, use_cache: bool = False):
+        if self.mrope is None:
+            return get_cos_and_sin_mla(positions, use_cache=use_cache)
+
+        # Preserve the model's signed spatial coordinates and frequency order.
+        cos, sin = self.mrope.select_cos_sin(positions)
+        cos = cos.repeat(1, 2)[:, None, None, :]
+        sin = sin.repeat(1, 2)[:, None, None, :]
+        if not use_cache:
+            return cos, sin
+        assert self.cos_cache is not None and self.sin_cache is not None
+        n = positions.shape[-1]
+        self.cos_cache[:n].copy_(cos)
+        self.sin_cache[:n].copy_(sin)
+        return self.cos_cache[:n], self.sin_cache[:n]
+
     def build_prefill_metadata(
         self,
         common_prefix_len: int,
@@ -941,9 +967,9 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
         max_seq_lens = self.seq_lens[reqs_start:].max().item()
         prefill_query_start_loc = query_start_loc[reqs_start:] - query_start_loc[reqs_start]
 
-        prefill_input_positions = input_positions[tokens_start:]
+        prefill_input_positions = input_positions[..., tokens_start:]
         if self.use_mla_rope:
-            cos, sin = get_cos_and_sin_mla(prefill_input_positions)
+            cos, sin = self._get_cos_and_sin(prefill_input_positions)
         else:
             cos = sin = None
         prefill_query_lens = self.query_lens[reqs_start:].to(torch.int32)
@@ -972,13 +998,13 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
         num_reqs = common_attn_metadata.num_reqs
         query_start_loc_cpu = common_attn_metadata.query_start_loc_cpu
 
-        input_positions = common_attn_metadata.positions[: self.num_actual_tokens].long()
+        input_positions = common_attn_metadata.positions[..., : self.num_actual_tokens].long()
 
         # Notice that num_decodes != num_decode_tokens in SpecDecoding Scenario
         actual_seq_lengths_q = query_start_loc_cpu[1 : self.num_decodes + 1].tolist()
         max_seq_lens = self.seq_lens[: self.num_decodes].max().item()
         self.seq_lens = self.seq_lens[: self.num_decodes]
-        input_positions = input_positions[: self.num_decode_tokens]
+        input_positions = input_positions[..., : self.num_decode_tokens]
 
         block_table_size = self.get_block_table_size(common_attn_metadata, BUILD_METADATA_STEP_DECODE)
         self.block_table = self.block_table[:block_table_size]
@@ -1004,16 +1030,13 @@ class AscendMLAMetadataBuilder(MLACommonMetadataBuilder[AscendMLAMetadata]):
                 device=self.block_table.device,
             )
             self.block_table = torch.cat([self.block_table, block_table_padding], dim=0)
-            position_padding = torch.zeros(
-                num_token_pad_size, dtype=input_positions.dtype, device=input_positions.device
-            )
-            input_positions = torch.cat([input_positions, position_padding])
+            input_positions = F.pad(input_positions, (0, num_token_pad_size))
             actual_seq_lengths_q = self.pad_actual_seq_len_q_mtp_enable_pad(
                 num_reqs_pad_size, num_reqs, actual_seq_lengths_q, common_attn_metadata
             )
 
         if self.use_mla_rope:
-            cos, sin = get_cos_and_sin_mla(input_positions, use_cache=True)
+            cos, sin = self._get_cos_and_sin(input_positions, use_cache=True)
             cos = cos[: self.num_decode_tokens, ...]
             sin = sin[: self.num_decode_tokens, ...]
         else:
@@ -1286,6 +1309,9 @@ class AscendMLAImpl(MLAAttentionImpl):
         self._quant_flashmla_prolog_workspace: tuple[torch.Tensor, torch.Tensor, torch.Tensor] | None = None
 
     def _supports_flashmla(self, supported_q_heads: frozenset[int]) -> bool:
+        # FlashMLA looks up RoPE by absolute 1-D positions.
+        if isinstance(getattr(self, "rotary_emb", None), BailingMRotaryEmbedding):
+            return False
         return (
             get_current_hardware_profile().supports(HardwareCapability.MLA_FLASH)
             and self.num_heads in supported_q_heads

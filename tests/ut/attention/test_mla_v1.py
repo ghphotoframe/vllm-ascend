@@ -10,6 +10,7 @@ from vllm.compilation.backends import set_model_tag
 from vllm.config import CacheConfig, CUDAGraphMode, ParallelConfig, SchedulerConfig, SpeculativeConfig, VllmConfig
 from vllm.distributed.parallel_state import GroupCoordinator
 from vllm.model_executor.layers.linear import LinearBase, UnquantizedLinearMethod
+from vllm.model_executor.layers.rotary_embedding.bailing_mrope import BailingMRotaryEmbedding
 from vllm.v1.worker.utils import AttentionGroup
 
 from tests.ut.base import TestBase
@@ -1279,6 +1280,41 @@ class TestAscendMLAMetadataBuilderBuild(TestBase):
 
     def tearDown(self):
         self.parent_init_patcher.stop()
+
+    def test_mrope_mixed_batch_preserves_signed_axes_and_decode_buffers(self):
+        # Use the upstream selector on a small deterministic table.
+        rope = object.__new__(BailingMRotaryEmbedding)
+        torch.nn.Module.__init__(rope)
+        rope.rotary_dim = 64
+        rope.spatial_size = 24
+        rope.cos_sin_cache = torch.arange(10 * 64, dtype=torch.float32).reshape(10, 64)
+        self.mock_vllm_config.model_config.hf_text_config.qk_rope_head_dim = 64
+        self.mock_vllm_config.scheduler_config.max_num_batched_tokens = 8
+        layer = self.mock_vllm_config.compilation_config.static_forward_context["layer_0"]
+        layer.impl.rotary_emb = rope
+        builder = AscendMLAMetadataBuilder(self.kv_cache_spec, ["layer_0"], self.mock_vllm_config, self.mock_device)
+        builder.attn_mask_builder = MagicMock()
+        builder.num_decodes = builder.num_decode_tokens = 2
+        builder.num_actual_tokens = 5
+        builder.query_lens = torch.tensor([1, 1, 3])
+        builder.seq_lens = torch.tensor([5, 6, 3])
+        builder.block_table = torch.zeros((3, 1))
+        positions = torch.tensor([[4, 5, 0, 0, 0], [4, 5, -1, 0, 1], [4, 5, 1, -1, 0]])
+        common = SimpleNamespace(num_reqs=3, positions=positions, query_start_loc=torch.tensor([0, 1, 2, 5]))
+        common.query_start_loc_cpu = common.query_start_loc
+        with patch.object(builder, "build_chunked_metadata", return_value=None):
+            prefill = builder.build_prefill_metadata(0, common)
+        decode = builder.build_decode_metadata(0, common)
+        for part, expected in ((decode, positions[:, :2]), (prefill, positions[:, 2:])):
+            torch.testing.assert_close(part.input_positions, expected)
+            cos, sin = rope.select_cos_sin(expected)
+            torch.testing.assert_close(part.cos, cos.repeat(1, 2)[:, None, None, :])
+            torch.testing.assert_close(part.sin, sin.repeat(1, 2)[:, None, None, :])
+        self.assertLess(prefill.sin[0, 0, 0, 0], 0)
+        self.assertGreater(prefill.sin[0, 0, 0, 1], 0)
+        next_cos, next_sin = builder._get_cos_and_sin(positions[:, 3:], use_cache=True)
+        self.assertEqual(next_cos.data_ptr(), decode.cos.data_ptr())
+        self.assertEqual(next_sin.data_ptr(), decode.sin.data_ptr())
 
     def test_pcp_mode_is_initialized_from_config(self):
         builder = AscendMLAMetadataBuilder(

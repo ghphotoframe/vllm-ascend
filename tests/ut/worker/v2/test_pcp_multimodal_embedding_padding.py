@@ -268,3 +268,26 @@ def test_pcp_embedding_without_padding_keeps_upstream_behavior():
 
     assert result is sentinel
     upstream.assert_called_once()
+
+
+def test_mla_prepares_positions_once_before_attention_and_keeps_cache_indices():
+    state = AscendModelState.__new__(AscendModelState)
+    state.model = SimpleNamespace()
+    state.model_config = SimpleNamespace(use_mla=True)
+    state.rope_state = Mock()
+    positions = torch.tensor([[4, 0, 9], [4, -1, 9], [4, 1, 9]])
+    state.rope_state.get_positions.return_value = positions
+    batch = SimpleNamespace(
+        num_tokens=2,
+        num_tokens_after_padding=3,
+        num_reqs=2,
+        positions=torch.tensor([4, 0, 0]),
+        idx_mapping=torch.tensor([1, 0]),
+        query_start_loc=torch.tensor([0, 1, 2]),
+    )
+    req_states = SimpleNamespace(prefill_len=SimpleNamespace(gpu=torch.tensor([1, 4])))
+    state.prepare_mla_positions(batch, req_states)
+    torch.testing.assert_close(batch.rotary_positions, torch.tensor([[4, 0, 0], [4, -1, 0], [4, 1, 0]]))
+    torch.testing.assert_close(batch.positions, torch.tensor([4, 0, 0]))
+    assert state.prepare_inputs(batch, req_states)["positions"] is batch.rotary_positions
+    state.rope_state.prepare_positions.assert_called_once()

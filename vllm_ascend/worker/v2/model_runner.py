@@ -1402,6 +1402,11 @@ class NPUModelRunner(GPUModelRunner):
 
         # For mla/sfa, update cos/sin. Here is for execute_model.
         update_cos_sin(input_batch.positions)
+        # The MLA metadata builder needs multimodal positions before the
+        # upstream runner invokes model_state.prepare_inputs for the model.
+        prepare_mla_positions = getattr(self.model_state, "prepare_mla_positions", None)
+        if prepare_mla_positions is not None:
+            prepare_mla_positions(input_batch, self.req_states)
 
         return input_batch
 

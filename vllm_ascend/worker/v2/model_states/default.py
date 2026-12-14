@@ -473,8 +473,19 @@ class AscendModelState(DefaultModelState):
         # Real-batch row order and padding are final before eager/full replay.
         expert_offload.prepare_inputs(self.model, input_batch)
 
+    def prepare_mla_positions(self, input_batch: AscendInputBatch, req_states) -> None:
+        if self.rope_state is None or not self.model_config.use_mla:
+            return
+        positions = super().prepare_inputs(input_batch, req_states)["positions"]
+        assert positions is not None
+        positions[..., input_batch.num_tokens :].zero_()
+        input_batch.rotary_positions = positions
+
     def prepare_inputs(self, input_batch, req_states) -> dict[str, Any]:
-        model_inputs = super().prepare_inputs(input_batch, req_states)
+        positions = getattr(input_batch, "rotary_positions", None)
+        model_inputs = (
+            {"positions": positions} if positions is not None else super().prepare_inputs(input_batch, req_states)
+        )
         model_inputs.update(self.prepare_engram_inputs(input_batch, req_states))
         return model_inputs
 
@@ -707,6 +718,7 @@ class AscendModelState(DefaultModelState):
             # extra attributes for ascend npus.
             seq_lens_np=input_batch.seq_lens_np,
             positions=input_batch.positions,
+            rotary_positions=getattr(input_batch, "rotary_positions", None),
             attn_state=input_batch.attn_state,
             pcp_context=pcp_context,
             for_cudagraph_capture=for_capture,
