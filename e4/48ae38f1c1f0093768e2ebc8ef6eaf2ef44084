@@ -32,6 +32,7 @@ vllm_ascend/ops/bailing_moe_v3_kda.py
     }
   },
   "trace_turns": {
+    "t_3247cc5ee28881": 12,
     "t_391433eda09253": 3,
     "t_65f995e50a039b": 3,
     "t_7342597c4fa9e3": 3,
