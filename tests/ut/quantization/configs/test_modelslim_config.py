@@ -560,6 +560,57 @@ class TestAscendModelSlimConfig(TestBase):
         config._update_packed_modules_mapping("qwen3")
         self.assertNotIn("experts", config.packed_modules_mapping)
 
+    @patch("vllm_ascend.quantization.configs.modelslim_config.get_current_vllm_config")
+    def test_bailing_text_uses_mapped_attention_names(self, current):
+        from vllm.model_executor.model_loader.utils import configure_quant_config
+        from vllm.model_executor.models.bailing_moe_v3 import BailingMoeV3ForCausalLM
+
+        current.return_value.model_config.hf_config.model_type = "bailing_hybrid"
+        layer = MagicMock(spec=LinearBase)
+        # 3.0 uses direct Q, 3.1 packs the two low-rank projections. Both
+        # checkpoints keep the KDA output under o_proj, not the MLA dense key.
+        for first_mla, query, shards in (
+            (5, "q_proj", ("q_proj",)),
+            (7, "fused_qkv_a_proj", ("q_a_proj", "kv_a_proj_with_mqa")),
+        ):
+            with self.subTest(first_mla=first_mla):
+                desc = {
+                    f"model.layers.0.attention.{name}.weight": "FLOAT"
+                    for name in ("q_proj", "k_proj", "v_proj", "b_proj", "o_proj")
+                }
+                # A non-FLOAT sentinel distinguishes a real match from fallback.
+                desc.update({f"model.layers.{first_mla}.attention.{name}.weight": "W8A8_DYNAMIC" for name in shards})
+                config = AscendModelSlimConfig(desc)
+                configure_quant_config(config, BailingMoeV3ForCausalLM)
+                for name in ("qkvb_proj", "o_proj"):
+                    method = config.get_quant_method(layer, f"model.layers.0.self_attn.{name}")
+                    self.assertIsInstance(method, AscendUnquantizedLinearMethod)
+                prefix = f"model.layers.{first_mla}.self_attn.{query}"
+                with patch("vllm_ascend.quantization.configs.modelslim_config.create_scheme_for_layer") as scheme:
+                    config.get_quant_method(layer, prefix)
+                    scheme.assert_called_once_with("W8A8_DYNAMIC", prefix, "linear")
+
+        legacy = AscendModelSlimConfig({"model.layers.0.attention.dense.weight": "W8A8_DYNAMIC"})
+        with patch("vllm_ascend.quantization.configs.modelslim_config.create_scheme_for_layer") as scheme:
+            legacy.get_quant_method(layer, "model.layers.0.self_attn.o_proj")
+            scheme.assert_called_once_with("W8A8_DYNAMIC", "model.layers.0.attention.o_proj", "linear")
+
+    def test_bailing_vl_uses_both_mla_projections(self):
+        prefix = "language_model.model.layers.7.self_attn."
+        config = self.ascend_config
+        config._update_packed_modules_mapping("bailing_moe_v3_vl")
+        mapping = config.packed_modules_mapping
+        for dtype, expected in (("FLOAT", None), ("W8A8_MXFP8", "W8A8_MXFP8")):
+            with self.subTest(dtype=dtype):
+                descriptions = {prefix + name + ".weight": dtype for name in ("q_a_proj", "kv_a_proj_with_mqa")}
+                self.assertEqual(get_quant_type_for_layer(descriptions, prefix + "fused_qkv_a_proj", mapping), expected)
+        descriptions[prefix + "q_a_proj.weight"] = "FLOAT"
+        with self.assertRaises(ValueError):
+            get_quant_type_for_layer(descriptions, prefix + "fused_qkv_a_proj", mapping)
+        del descriptions[prefix + "kv_a_proj_with_mqa.weight"]
+        with self.assertRaises(KeyError):
+            get_quant_type_for_layer(descriptions, prefix + "fused_qkv_a_proj", mapping)
+
     def test_update_packed_modules_mapping_applies_updated_entries(self):
         """_update_packed_modules_mapping merges UPDATED_PACKED_MODULES_MAPPING entries."""
         config = AscendModelSlimConfig()
