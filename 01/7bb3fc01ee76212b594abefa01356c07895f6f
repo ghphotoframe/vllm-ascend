@@ -1,0 +1,30 @@
+antoc/deploy/antoc-deployment.yaml
+  s_ac61dfdb5a2949::t_e98b769b24e241 80
+CD_long_seq_guian.aci.yml
+  s_ac61dfdb5a2949::t_e98b769b24e241 648,746,799,852,905,958
+CD_long_seq_guian_api.aci.yml
+  s_ac61dfdb5a2949::t_e98b769b24e241 632,734,789,844,899,954
+CD_long_seq_no_deploy_guian.aci.yml
+  s_ac61dfdb5a2949::t_e98b769b24e241 452,550,603,656,709,762
+CD_long_seq_no_deploy_guian_api.aci.yml
+  s_ac61dfdb5a2949::t_e98b769b24e241 436,538,593,648,703,758
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "017bb3fc01ee76212b594abefa01356c07895f6f",
+  "prompts": {},
+  "sessions": {
+    "s_ac61dfdb5a2949": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f6f-798f-77a0-80c3-a3b52df100c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e98b769b24e241": 44
+  }
+}

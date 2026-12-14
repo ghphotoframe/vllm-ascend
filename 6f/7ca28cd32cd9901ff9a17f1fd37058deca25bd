@@ -1,0 +1,19 @@
+CD_long_seq_guian.aci.yml
+  s_ab9aa76c21b7a2::t_3a2947f5e036a2 357,387
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6f7ca28cd32cd9901ff9a17f1fd37058deca25bd",
+  "prompts": {},
+  "sessions": {
+    "s_ab9aa76c21b7a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c874-ded3-7921-bf61-42a797868f27",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  }
+}

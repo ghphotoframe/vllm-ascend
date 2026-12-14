@@ -1,0 +1,35 @@
+vllm_ascend/ops/fused_moe/prepare_finalize.py
+  s_1ca3cc9a501d06::t_ff6a085145c2d7 18,462-587,623-641,658
+tests/ut/ops/test_routed_experts.py
+  s_1ca3cc9a501d06::t_993e0efcee5b48 5,10,302-443
+vllm_ascend/ops/fused_moe/routed_experts.py
+  s_1ca3cc9a501d06::t_28871d79eeb920 58-60,528-535,574-596,635-660
+vllm_ascend/ops/fused_moe/router/fused_topk_router.py
+  s_1ca3cc9a501d06::t_1a512d29e0b971 133-145,222,230-232,234-236,245,268
+vllm_ascend/ops/fused_moe/router/grouped_topk_router.py
+  s_1ca3cc9a501d06::t_cbc0a336023839 40-64,111,113
+tests/ut/ops/test_local_topk_router.py
+  s_1ca3cc9a501d06::t_2a8403770a89ee 1-64
+vllm_ascend/_310p/fused_moe/grouped_topk_router.py
+  s_1ca3cc9a501d06::t_01216c5766c3ac 35,43
+tests/ut/ops/test_local_topk_prepare.py
+  s_1ca3cc9a501d06::t_9440c7cba6f3a5 1-141
+tests/ut/ops/test_prepare_finalize.py
+  s_1ca3cc9a501d06::t_2c459ea89a37a2 3,427-498
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c5cb761e5d191a95e2dfca33095db69669511876",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

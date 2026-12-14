@@ -1,0 +1,58 @@
+vllm_ascend/ops/fused_moe/prepare_prequant.py
+  s_1ca3cc9a501d06::t_3480bc0fd4e90d 37-39
+  s_1ca3cc9a501d06::t_aadb60af7ed5da 112-118
+tests/ut/ops/test_prepare_prequant.py
+  s_1ca3cc9a501d06::t_add83cae6a6979 281-283,547-549,552
+  s_1ca3cc9a501d06::t_affba75cb1dd2a 130,141-142,554-558,573-574,584-597,605-606,612-613,615-616
+  s_1ca3cc9a501d06::t_f5a71155fe7365 541
+  s_1ca3cc9a501d06::t_530eb12d392c97 517-524,529-540,551,553
+  s_1ca3cc9a501d06::t_f728bb38aa6930 550,629-643
+vllm_ascend/ops/fused_moe/prepare_finalize.py
+  s_1ca3cc9a501d06::t_6159f0d389acca 49,53-55
+  s_1ca3cc9a501d06::t_a3194dfbce49c6 64-66,70-76
+  s_1ca3cc9a501d06::t_33f3dfacd4e327 455-461
+  s_1ca3cc9a501d06::t_18f8f11ef5c9d7 80,84
+  s_1ca3cc9a501d06::t_2f293c2ebed857 34
+  s_1ca3cc9a501d06::t_76736acfe40ca5 35
+  s_1ca3cc9a501d06::t_dd50dd1fda3260 56,78,539-540
+  s_1ca3cc9a501d06::t_68e4f37d704a47 50-52
+  s_1ca3cc9a501d06::t_6c8e703a8aabd9 477-480,482-483,486,488
+  s_1ca3cc9a501d06::t_ad386739c09fa5 552
+  s_1ca3cc9a501d06::t_c3425a313a0d5d 494
+  s_1ca3cc9a501d06::t_0d4a005c81e6f6 487
+  s_1ca3cc9a501d06::t_16ae6ff8feff15 553-555
+  s_1ca3cc9a501d06::t_a3830ccbf82dcb 77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "48b623f10aed0fa594a59e9ce659055cb754f830",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0d4a005c81e6f6": 492,
+    "t_16ae6ff8feff15": 494,
+    "t_18f8f11ef5c9d7": 492,
+    "t_2f293c2ebed857": 494,
+    "t_33f3dfacd4e327": 492,
+    "t_3480bc0fd4e90d": 492,
+    "t_530eb12d392c97": 492,
+    "t_6159f0d389acca": 492,
+    "t_68e4f37d704a47": 494,
+    "t_6c8e703a8aabd9": 494,
+    "t_76736acfe40ca5": 492,
+    "t_a3194dfbce49c6": 494,
+    "t_aadb60af7ed5da": 492,
+    "t_c3425a313a0d5d": 494,
+    "t_f728bb38aa6930": 492
+  }
+}

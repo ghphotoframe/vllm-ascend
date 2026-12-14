@@ -1,0 +1,30 @@
+tests/ut/models/test_engram_shared_rdma.py
+  s_c45535aa91c262::t_0e5419aceb4779 377,379-380,386
+vllm_ascend/models/deepseek_v41/engram/shared_rdma.py
+  s_c45535aa91c262::t_fd4745c7b288b2 87
+vllm_ascend/envs.py
+  s_c45535aa91c262::t_8012d06043f128 75
+  s_c45535aa91c262::t_f47d11f363392d 78-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6b5ac5d8f7a05f0e4340d5ae361540e23ff1a219",
+  "prompts": {},
+  "sessions": {
+    "s_c45535aa91c262": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "d9a5892a-2bda-4721-94be-200f5d8bb09d",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0e5419aceb4779": 57,
+    "t_8012d06043f128": 57,
+    "t_f47d11f363392d": 57,
+    "t_fd4745c7b288b2": 57
+  }
+}
