@@ -1,0 +1,23 @@
+vllm_ascend/ascend_forward_context.py
+  s_1ca3cc9a501d06::t_ce4341c8d33368 344-353
+  s_1ca3cc9a501d06::t_93c6ed789ab516 2
+  s_1ca3cc9a501d06::t_ab6b986b8ebdcf 313-325
+tests/ut/test_moe_prefill_alltoall_selection.py
+  s_1ca3cc9a501d06::t_bd693572aaea5a 1-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0a22eb925f9365ea01fda73303123d11d0f82172",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

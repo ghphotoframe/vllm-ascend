@@ -1,0 +1,57 @@
+csrc/engram_routeb/routeb_oracle.h
+  s_ae878733767172::t_7699ad5b4a374a 1,15-16,19
+csrc/engram_routeb/routeb_control_proto.h
+  s_ae878733767172::t_4acc10e29ae434 29-31,42-44,51,214-215,281,295,311
+vllm_ascend/models/deepseek_v41/engram/shared_routeb.py
+  s_ae878733767172::t_ea292a3c13f561 974-977
+  s_ae878733767172::t_9d30c0a7edf031 993,995-1002,1006-1008,1023-1027,1030,1032-1034,1039-1040
+csrc/engram_routeb/routeb_model_direct_view.cpp
+  s_ae878733767172::t_2cab79df00723f 65-66,76-77,79-80,95-96,136-137
+csrc/engram_routeb/routeb_oracle.cpp
+  s_ae878733767172::t_7699ad5b4a374a 7,39,64-65,77
+csrc/engram_routeb/routeb_layout.cpp
+  s_ae878733767172::t_a6b40daff0cc6e 15,17-19,22-31
+csrc/engram_routeb/routeb_fulltable.h
+  s_ae878733767172::t_256c51c3a63a93 9
+csrc/engram_routeb/routeb_owner_server.cpp
+  s_ae878733767172::t_a6b40daff0cc6e 395-396,485-503
+  s_ae878733767172::t_5cee00a04e186e 13-14
+csrc/engram_routeb/routeb_reader_backend.cpp
+  s_ae878733767172::t_4acc10e29ae434 663,667
+csrc/engram_routeb/routeb_model_abi.h
+  s_ae878733767172::t_7699ad5b4a374a 7
+csrc/engram_routeb/routeb_owner_server_proto.cpp
+  s_ae878733767172::t_4acc10e29ae434 326,332,405,410
+csrc/engram_routeb/routeb_layout.h
+  s_ae878733767172::t_a6b40daff0cc6e 1,3-6,37-38
+csrc/engram_routeb/README.md
+  s_ae878733767172::t_256c51c3a63a93 73,78-81
+csrc/engram_routeb/build_a5_routeb.sh
+  s_ae878733767172::t_7699ad5b4a374a 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6815c3bb975c64e718dda0785ad3740ebc65e28c",
+  "prompts": {},
+  "sessions": {
+    "s_ae878733767172": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "300c0aea-1854-45c9-925a-13d1c32c978c",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_256c51c3a63a93": 285,
+    "t_2cab79df00723f": 285,
+    "t_4acc10e29ae434": 285,
+    "t_7699ad5b4a374a": 285,
+    "t_9d30c0a7edf031": 285,
+    "t_a6b40daff0cc6e": 285,
+    "t_ea292a3c13f561": 285,
+    "t_f63e8c01f37741": 285
+  }
+}

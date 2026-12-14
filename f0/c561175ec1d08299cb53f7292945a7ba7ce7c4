@@ -1,0 +1,25 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_connector.py
+  s_480f842b4b95f0::t_6e627625df7ea5 313-315
+  s_480f842b4b95f0::t_2f5a789f5805d3 411
+  s_480f842b4b95f0::t_a9f19d1b6b7032 432-442
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_hybrid_connector.py
+  s_480f842b4b95f0::t_ecec8f6f64ce2c 338-340
+  s_480f842b4b95f0::t_3b0443492fa419 434
+  s_480f842b4b95f0::t_722a165cbe95c8 455-465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f0c561175ec1d08299cb53f7292945a7ba7ce7c4",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

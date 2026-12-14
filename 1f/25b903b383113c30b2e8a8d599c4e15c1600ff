@@ -1,0 +1,76 @@
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_scheduler.py
+  s_1ca3cc9a501d06::t_7d8ff1fe2a466a 379-381
+  s_1ca3cc9a501d06::t_34b28b2955a8a9 568
+  s_480f842b4b95f0::t_a1c25ef03c9dc2 382,427,435,497
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_worker.py
+  s_1ca3cc9a501d06::t_7a4d5d9c0d374b 966
+  s_1ca3cc9a501d06::t_7f95888f46b861 1129,1134-1141,1147-1153
+  s_1ca3cc9a501d06::t_baffb22cedc462 1130-1133,1143-1146
+  s_1ca3cc9a501d06::t_59bc02f321d25a 1064
+  s_1ca3cc9a501d06::t_237ddbd4e2d3bf 1071-1075,1077
+  s_1ca3cc9a501d06::t_dea20084a75c72 1091-1092,1094
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/pool_worker.py
+  s_1ca3cc9a501d06::t_3d2eb1ba761504 1757
+  s_480f842b4b95f0::t_af8a25cea391c4 911-912,972-973,1110-1111,1295-1296,1584-1585,1777-1778
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/kv_transfer.py
+  s_1ca3cc9a501d06::t_7bed67956b0f4d 25
+  s_1ca3cc9a501d06::t_fe14d02d80bd1a 785
+  s_1ca3cc9a501d06::t_7ee1d0b5fc2ec7 796,843-844
+tests/ut/distributed/ascend_store/test_pool_worker.py
+  s_1ca3cc9a501d06::t_d3c16ebc57be26 1612-1629,1631,1639-1640,1642,1648,1679,1682
+  s_1ca3cc9a501d06::t_844e46b37f88b5 1611,1632-1638,1641,1643-1647,1649-1678,1680-1681
+  s_480f842b4b95f0::t_46741a43fc4d00 1630,2507,2533,2657
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/metadata.py
+  s_1ca3cc9a501d06::t_57b5c4d022e71c 1308
+  s_1ca3cc9a501d06::t_7808a6e3189f57 1339
+  s_1ca3cc9a501d06::t_f919d565538cfd 1204
+  s_1ca3cc9a501d06::t_f8533e1993afbf 776-779
+  s_1ca3cc9a501d06::t_557de7f6660082 946-947,950-951,954-955
+  s_1ca3cc9a501d06::t_c97b43437dc6c7 1281-1306
+  s_1ca3cc9a501d06::t_331c2be2d1a04d 1331,1336,1340-1341
+  s_1ca3cc9a501d06::t_22e678e3b89c86 930,932-934
+  s_1ca3cc9a501d06::t_1e469bb955d094 931,935-936,939-942,952
+  s_480f842b4b95f0::t_aae433e68470f4 780,929,937-938,977,1023,1051,1320
+tests/ut/distributed/ascend_store/test_metadata.py
+  s_1ca3cc9a501d06::t_aab56d69838677 688,723,727,735
+  s_1ca3cc9a501d06::t_cc505efa83e0e8 704,706-710,712-722
+  s_1ca3cc9a501d06::t_2893add53caabe 649
+  s_1ca3cc9a501d06::t_09030a66ab4541 690,725,733,738
+  s_480f842b4b95f0::t_d760d95c34d4aa 644,650,657,667,669,680,684,689,696,705,724,726
+tests/ut/distributed/ascend_store/test_kv_transfer.py
+  s_1ca3cc9a501d06::t_fe08281bd3c15f 720,744,1180
+tests/ut/distributed/ascend_store/test_mooncake_hybrid.py
+  s_1ca3cc9a501d06::t_2d7a44ac7120a7 286
+tests/ut/distributed/ascend_store/test_mooncake_layerwise.py
+  s_1ca3cc9a501d06::t_3fbbda2c1b957d 264
+tests/ut/distributed/ascend_store/test_pool_scheduler.py
+  s_1ca3cc9a501d06::t_fc1194cce65c6f 481,499,523,553,829,874
+tests/ut/kv_transfer/test_ascend_store_layerwise_lifecycle.py
+  s_1ca3cc9a501d06::t_869780d656ba71 305
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/backend/mooncake_layerwise.py
+  s_1ca3cc9a501d06::t_f55a6d970bbf1e 218,220,268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1f25b903b383113c30b2e8a8d599c4e15c1600ff",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    },
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

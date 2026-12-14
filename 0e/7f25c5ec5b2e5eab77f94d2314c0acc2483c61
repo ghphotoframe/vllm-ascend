@@ -1,0 +1,115 @@
+docs/source/user_guide/feature_guide/shared_engram_rdma.md
+  s_963f283fefd5c9::t_bde0d9bcfb8ec6 50-53,58-60
+  s_963f283fefd5c9::t_a8f087e0996051 56
+  s_963f283fefd5c9::t_a0f1aecbe94040 104
+  s_963f283fefd5c9::t_a8ee179c803b39 96
+  s_963f283fefd5c9::t_5eef81d2bbfef0 92-93
+tests/ut/engram/test_platform_bridge.py
+  s_963f283fefd5c9::t_57717308931dfe 136,141
+  s_963f283fefd5c9::t_137338f326f6fd 172-193
+  s_963f283fefd5c9::t_5698a5e7c72121 154-159,165,171
+  s_963f283fefd5c9::t_50a9983e298dfd 137
+  s_963f283fefd5c9::t_8cbd408469b79a 35,54,72,84,110
+  s_963f283fefd5c9::t_4e1371f45ed280 1-28,31-33,36,38-52,55,57-70,73,75-82,85,87-108,111-112,115-135,138-140,142-153,160-164,166-170
+  s_963f283fefd5c9::t_735a8f0f13bed1 34,53,71,83,109
+  s_963f283fefd5c9::t_e2ea2efe1d1228 29-30
+  s_963f283fefd5c9::t_209b3ccf9751f9 37,56,74,86,113-114
+docs/source/user_guide/feature_guide/shared_engram.md
+  s_963f283fefd5c9::t_214c18b8346306 98
+  s_963f283fefd5c9::t_ec5283f9cad4e7 75-76
+  s_963f283fefd5c9::t_6de71b76233e9e 216
+  s_963f283fefd5c9::t_11c6202f7bfa65 217-218
+  s_963f283fefd5c9::t_b8648280e8776b 228-229
+  s_963f283fefd5c9::t_e5b3abcb690263 9
+  s_963f283fefd5c9::t_052b61fd6c06fb 32
+  s_963f283fefd5c9::t_c4b6cedd3dfa88 74
+  s_963f283fefd5c9::t_d450a0743ebc34 33-37
+  s_963f283fefd5c9::t_47e5e214dd947e 69,72-73
+  s_963f283fefd5c9::t_1557d333d28c60 214-215
+vllm_ascend/engram/__init__.py
+  s_963f283fefd5c9::t_1b2ef6c902fecc 1-2
+  s_963f283fefd5c9::t_ec27f9bbf7e482 3
+vllm_ascend/engram/config.py
+  s_963f283fefd5c9::t_b6d48d51b36219 153-154
+  s_963f283fefd5c9::t_a8c2f6e950e490 255-260,262,267
+  s_963f283fefd5c9::t_01182802ba5e71 261,266
+  s_963f283fefd5c9::t_46272e03c42777 3-15
+  s_963f283fefd5c9::t_2298bac199fd4f 114,119-139
+  s_963f283fefd5c9::t_2a52dad9d43b93 168
+  s_963f283fefd5c9::t_004fd09c184fea 189-192
+  s_963f283fefd5c9::t_dbd9e7fa0a0a53 149-152,155-161,167,169
+  s_963f283fefd5c9::t_b5b93755af0874 206-217
+  s_ae878733767172::t_459abee20bb86b 1-2,16-113,115-118,140-148,162-166,170-188,193-205,218-254,263-265,268-270
+vllm_ascend/platform.py
+  s_963f283fefd5c9::t_21e80c2d82c787 590-593,595-597
+  s_963f283fefd5c9::t_2d9e966e40d692 594
+docs/source/user_guide/feature_guide/qwen_shared_ple.md
+  s_963f283fefd5c9::t_a65387ba989c40 90,94,97
+  s_963f283fefd5c9::t_c379d9ac6b6857 23
+  s_963f283fefd5c9::t_40c0dd67003eb3 160
+  s_963f283fefd5c9::t_595512d63f5f18 69-70
+  s_963f283fefd5c9::t_3f296a12be6b3d 52
+  s_963f283fefd5c9::t_cf440651f48e1e 74
+  s_963f283fefd5c9::t_c940479fcc6724 135
+  s_963f283fefd5c9::t_427a5c246740f5 42-44,46
+  s_963f283fefd5c9::t_59060c6d24fc40 139
+  s_963f283fefd5c9::t_f12ab4006d2af8 5
+  s_963f283fefd5c9::t_201e36494322f0 114,118
+  s_963f283fefd5c9::t_1be6540ec8f3ef 170,172-179
+  s_963f283fefd5c9::t_eb25f0d6dc5f33 192
+  s_963f283fefd5c9::t_a91f2d9f3d50c9 196
+  s_963f283fefd5c9::t_d883e2b8ef4aca 13
+  s_963f283fefd5c9::t_71979cdc5d8bcd 95
+  s_963f283fefd5c9::t_0783ab6dd26f87 158
+  s_963f283fefd5c9::t_9e3f1126362acf 180
+  s_963f283fefd5c9::t_ee5ed6f1644c40 161-162
+  s_963f283fefd5c9::t_269c5abc989bd2 184
+  s_963f283fefd5c9::t_90012d62f39342 165
+  s_963f283fefd5c9::t_de0d9222a9b041 155
+  s_963f283fefd5c9::t_79042f7a25d791 56
+docs/source/user_guide/configuration/additional_config.md
+  s_963f283fefd5c9::t_4dead499fea02a 458
+  s_963f283fefd5c9::t_42ebaa2613487c 450
+  s_963f283fefd5c9::t_bfdf00b437819e 436,438-440,444-446,448-449,451-457,459-464,468-473
+  s_963f283fefd5c9::t_2d4afbdbc793d4 441-443
+  s_963f283fefd5c9::t_eb0549d0b2dc07 447
+  s_963f283fefd5c9::t_b3de25f5833a34 437
+  s_963f283fefd5c9::t_61544d94d76e4e 79
+  s_963f283fefd5c9::t_31bc52df2503a6 465-467
+tests/ut/engram/test_config.py
+  s_963f283fefd5c9::t_882942ceab4880 109,123,125,133,137,140-158,161,164-165
+  s_963f283fefd5c9::t_ac83fe3d65b456 206-234,288,326-339
+  s_963f283fefd5c9::t_8b6f6a41b2c5d0 301-303
+  s_963f283fefd5c9::t_a5d79692475386 257-262,264-265
+  s_963f283fefd5c9::t_991d129749f851 266-285,296
+  s_963f283fefd5c9::t_2a52dad9d43b93 263
+  s_963f283fefd5c9::t_a0fefb1da5202c 69,113,127,235-236,287,290-292,297,304-305,312-324,340-342
+  s_963f283fefd5c9::t_8cafe130571496 244-256
+  s_963f283fefd5c9::t_f42873678f5754 10
+  s_963f283fefd5c9::t_acba17ab5b3f85 108,168-175
+  s_963f283fefd5c9::t_5f3b74e51cf435 1-9,11-68,70-107,110-112,114-122,124,126,128-132,134-136,138-139,159-160,162-163,166-167,176-205,237-243,286,289,293-295,298-300,306-311,325,343-346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0e7f25c5ec5b2e5eab77f94d2314c0acc2483c61",
+  "prompts": {},
+  "sessions": {
+    "s_963f283fefd5c9": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "4f0e41ed-8473-449d-9d40-f2162b1aba7d",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    },
+    "s_ae878733767172": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "300c0aea-1854-45c9-925a-13d1c32c978c",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}
