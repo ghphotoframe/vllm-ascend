@@ -1,0 +1,14 @@
+cd_config/noip.yml
+  h_84ea86c168828b 1,19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ced39f24e2ba36c01ef2114401a6f31b4a8edb41",
+  "prompts": {},
+  "humans": {
+    "h_84ea86c168828b": {
+      "author": "123 <123>"
+    }
+  }
+}

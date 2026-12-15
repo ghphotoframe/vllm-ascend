@@ -1,0 +1,28 @@
+CD_long_seq_guian_api.aci.yml
+  s_694a425deb16d1::t_e3918fbbc278dd 716
+CD_long_seq_no_deploy_guian_api.aci.yml
+  s_694a425deb16d1::t_e3918fbbc278dd 506
+CD_long_seq_no_deploy_guian.aci.yml
+  s_694a425deb16d1::t_e3918fbbc278dd 520
+CD_long_seq_guian.aci.yml
+  s_694a425deb16d1::t_e3918fbbc278dd 729
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "64a52a8067db7d7f4c59221e8b9425062477f459",
+  "prompts": {},
+  "sessions": {
+    "s_694a425deb16d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27323-74ff-7391-8890-f5a67d8a4f6b",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e3918fbbc278dd": 13
+  }
+}
