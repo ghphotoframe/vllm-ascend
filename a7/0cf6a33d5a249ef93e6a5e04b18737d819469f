@@ -1,0 +1,107 @@
+vllm_ascend/patch/worker/patch_kv_load_before_forward.py
+  s_1ca3cc9a501d06::t_80b9ca7c53c52d 14
+  s_1ca3cc9a501d06::t_9622680e25956f 24
+  s_1ca3cc9a501d06::t_1e5cd4585f1763 47-50
+tests/ut/patch/platform/test_patch_kv_ready_prepromote.py
+  s_1ca3cc9a501d06::t_bbdbbbbb07a5e9 1-21,25-144
+  s_1ca3cc9a501d06::t_c5b7823926a78a 22-24
+vllm_ascend/patch/platform/patch_kv_ready_prepromote.py
+  s_1ca3cc9a501d06::t_61370ceb011f7e 14
+  s_1ca3cc9a501d06::t_c8ecfb8a296760 188,190-191
+  s_1ca3cc9a501d06::t_e1684f4099f577 1-13,15-38,40-187,189,192-243
+  s_1ca3cc9a501d06::t_267401d267fd83 39
+vllm_ascend/patch/platform/__init__.py
+  s_1ca3cc9a501d06::t_645ea459909a0a 51
+tests/ut/patch/platform/test_patch_kv_load_before_forward.py
+  s_1ca3cc9a501d06::t_87760632b8df48 45,47-48
+vllm_ascend/patch/platform/patch_async_kv_load_lane.py
+  s_1ca3cc9a501d06::t_0d2b9ff490c2f4 14-15
+  s_1ca3cc9a501d06::t_47c6233c96be94 43-46
+vllm_ascend/patch/__init__.py
+  s_1ca3cc9a501d06::t_1b0dba5eba1f2e 1984-2013
+  s_1ca3cc9a501d06::t_1a2f7df2daa8a4 1957-1961
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_1ca3cc9a501d06::t_09c640c6149451 231-235,238,241-250
+  s_1ca3cc9a501d06::t_843ac0886371d5 152-154,158-163,169-170,173-181,187-230,236-237,239-240
+  s_1ca3cc9a501d06::t_3acdda8dd39885 1515,1521-1524,1526-1531,1538-1540,1542,1544-1552,1563-1671
+  s_1ca3cc9a501d06::t_f6b0ddd31ebd05 688-706
+  s_1ca3cc9a501d06::t_f0510f7ceba3bd 57-61
+  s_1ca3cc9a501d06::t_38be8448332d04 272-278,282-283,285-287,292,294-296,298-299,301,303-304,308-313
+  s_1ca3cc9a501d06::t_293434d6feef54 5
+  s_1ca3cc9a501d06::t_7dc47100f32b7c 55-56
+  s_1ca3cc9a501d06::t_0f94a2c543fdab 681-687
+  s_1ca3cc9a501d06::t_d236414128c552 51-54
+  s_1ca3cc9a501d06::t_eda09738996491 164-168
+  s_1ca3cc9a501d06::t_32ef8cee4638e6 1860-1868
+tests/ut/distributed/kv_transfer/kv_p2p/test_pull_worker_layer_ready.py
+  s_1ca3cc9a501d06::t_fc3f9f654ef35c 1-99
+tests/ut/patch/platform/test_patch_async_kv_load_lane.py
+  s_1ca3cc9a501d06::t_419d0bfb9125b9 45,47-49
+vllm_ascend/distributed/kv_transfer/utils/ready_channel.py
+  s_1973179e0e8f49::t_3997b9e1ba2a1b 1-138,141-153
+  s_1ca3cc9a501d06::t_3fe05994f6b655 139-140
+tests/ut/distributed/kv_transfer/test_kv_ready_channel.py
+  s_1ca3cc9a501d06::t_05aee00a7bf142 8-9
+  s_1ca3cc9a501d06::t_a2b99cf98ce2bb 1-7,10-89
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_1ca3cc9a501d06::t_9a982b6ad64acc 219-223
+  s_1ca3cc9a501d06::t_e2518071b3428a 224-227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a70cf6a33d5a249ef93e6a5e04b18737d819469f",
+  "prompts": {},
+  "sessions": {
+    "s_1973179e0e8f49": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "b22b2171-77cf-4190-ad61-4757b38d6441",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    },
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_05aee00a7bf142": 629,
+    "t_09c640c6149451": 629,
+    "t_0d2b9ff490c2f4": 629,
+    "t_0f94a2c543fdab": 629,
+    "t_1a2f7df2daa8a4": 629,
+    "t_1b0dba5eba1f2e": 629,
+    "t_1e5cd4585f1763": 629,
+    "t_267401d267fd83": 629,
+    "t_293434d6feef54": 629,
+    "t_32ef8cee4638e6": 629,
+    "t_38be8448332d04": 629,
+    "t_3acdda8dd39885": 629,
+    "t_3fe05994f6b655": 633,
+    "t_419d0bfb9125b9": 629,
+    "t_47c6233c96be94": 629,
+    "t_61370ceb011f7e": 633,
+    "t_645ea459909a0a": 629,
+    "t_80b9ca7c53c52d": 629,
+    "t_843ac0886371d5": 629,
+    "t_87760632b8df48": 629,
+    "t_9622680e25956f": 629,
+    "t_9a982b6ad64acc": 629,
+    "t_bbdbbbbb07a5e9": 633,
+    "t_c5b7823926a78a": 633,
+    "t_c8ecfb8a296760": 633,
+    "t_d236414128c552": 629,
+    "t_e1684f4099f577": 629,
+    "t_e2518071b3428a": 629,
+    "t_eda09738996491": 633,
+    "t_f0510f7ceba3bd": 629,
+    "t_f6b0ddd31ebd05": 629,
+    "t_fc3f9f654ef35c": 633
+  }
+}
