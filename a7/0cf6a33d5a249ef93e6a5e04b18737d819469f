@@ -78,6 +78,7 @@ vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
     "t_1a2f7df2daa8a4": 629,
     "t_1b0dba5eba1f2e": 629,
     "t_1e5cd4585f1763": 629,
+    "t_2493e0e80255de": 637,
     "t_267401d267fd83": 629,
     "t_293434d6feef54": 629,
     "t_32ef8cee4638e6": 629,
