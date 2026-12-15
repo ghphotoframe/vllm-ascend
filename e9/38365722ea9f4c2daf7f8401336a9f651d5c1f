@@ -1,0 +1,67 @@
+examples/disaggregated_prefill_v1/a5_private_59943b958/README.md
+  s_4c7ab0f14e842d::t_88dd4ad659db71 4,8-10
+  s_4c7ab0f14e842d::t_e952309c5196f7 27-28
+  s_4c7ab0f14e842d::t_e9e99a788158fb 40-42
+vllm_ascend/ascend_config.py
+  s_4c7ab0f14e842d::t_95a08fd5d2622e 717
+  s_4c7ab0f14e842d::t_7db557d5b37f7a 716
+  s_4c7ab0f14e842d::t_76e5d70cd5ffb5 715
+vllm_ascend/models/deepseek_v41/engram/edp_buffer.py
+  s_4c7ab0f14e842d::t_93f648de103c72 1-11,18-33,36-104,105-150
+  s_4c7ab0f14e842d::t_5e024501e09a98 12-17,34-35
+vllm_ascend/models/deepseek_v41/engram/embedding.py
+  s_4c7ab0f14e842d::t_75dbb358619976 125,160-173,198,202-203,205-216,306,434-435,513-514
+  s_4c7ab0f14e842d::t_23ae0be0adaa01 199-201,204
+vllm_ascend/models/deepseek_v41/engram/npu.py
+  s_4c7ab0f14e842d::t_e1b5dea1e32053 437-484
+vllm_ascend/models/deepseek_v41/model.py
+  s_4c7ab0f14e842d::t_d44e1509a65dbd 1358,1482-1488,1594-1606
+  s_4c7ab0f14e842d::t_32720c8566731d 2298-2302,2304,2310-2312
+vllm_ascend/ops/triton/engram_lookup.py
+  s_4c7ab0f14e842d::t_8e0cb50fefe16e 165-206
+vllm_ascend/worker/v2/model_runner.py
+  s_4c7ab0f14e842d::t_7589a3388fb768 384,386-388,727-731
+  s_4c7ab0f14e842d::t_cbd0543402acf6 618-625
+  s_4c7ab0f14e842d::t_7a7e68d5000da1 385,389-391
+tests/ut/models/test_c2_projection.py
+  s_4c7ab0f14e842d::t_88d5c4628333fa 1-2,4-5,7-26
+  s_4c7ab0f14e842d::t_2f507029431f6f 3,6,27-56
+vllm_ascend/attention/dsa_v41.py
+  s_4f3396a40a83ee::t_e20c8247f20b5c 634-647
+vllm_ascend/models/deepseek_v41/c2_projection.py
+  s_4c7ab0f14e842d::t_4d05e4cc8ebb9b 1-4,6,8-9,11-31,36-54
+  s_4c7ab0f14e842d::t_1ceb821b03aec1 5,7,10,32-35
+vllm_ascend/models/deepseek_v41/compressor.py
+  s_4c7ab0f14e842d::t_7dfd0a28dc17fb 25-26,29-38,68-77
+tests/ut/models/test_cannbot_warmup.py
+  s_4c7ab0f14e842d::t_84237df6ed074c 1-27
+vllm_ascend/models/deepseek_v41/cannbot_warmup.py
+  s_4c7ab0f14e842d::t_cf02473cc43c02 1-78
+tests/ut/models/test_engram_row_sharding.py
+  s_4c7ab0f14e842d::t_4728af7034aae1 1-2,8-18
+  s_4c7ab0f14e842d::t_8770688deaa9de 3-7,19-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e938365722ea9f4c2daf7f8401336a9f651d5c1f",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    },
+    "s_4f3396a40a83ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27788-7ca1-79a2-93a4-0e909092e264",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}
