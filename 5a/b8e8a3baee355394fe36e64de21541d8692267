@@ -1,0 +1,19 @@
+image/antoc/image.aci.yml
+  s_ac61dfdb5a2949::t_d7d87c0b8e758a 41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5ab8e8a3baee355394fe36e64de21541d8692267",
+  "prompts": {},
+  "sessions": {
+    "s_ac61dfdb5a2949": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f6f-798f-77a0-80c3-a3b52df100c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  }
+}

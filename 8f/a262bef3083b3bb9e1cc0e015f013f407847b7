@@ -1,0 +1,23 @@
+examples/disaggregated_prefill_v1/a5_private_59943b958/README.md
+  s_4c7ab0f14e842d::t_2c28f04fa5f1c2 22-32
+examples/disaggregated_prefill_v1/a5_private_59943b958/c2-direct.patch
+  s_4c7ab0f14e842d::t_f3402013b908b5 1-54
+examples/disaggregated_prefill_v1/a5_private_59943b958/c2-precompile.patch
+  s_4c7ab0f14e842d::t_15fe629ac25056 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8fa262bef3083b3bb9e1cc0e015f013f407847b7",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

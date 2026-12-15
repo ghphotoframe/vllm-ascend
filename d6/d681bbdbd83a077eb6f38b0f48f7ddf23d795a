@@ -1,0 +1,27 @@
+vllm_ascend/attention/dsa_v41.py
+  s_480f842b4b95f0::t_8ef4c151fd2059 671,676-680,683,686-687
+vllm_ascend/ascend_config.py
+  s_480f842b4b95f0::t_7e0f3619b462c1 590-592
+  s_480f842b4b95f0::t_eaa91fb481530f 504-505
+  s_480f842b4b95f0::t_4ddb77ab4e2631 565-575
+vllm_ascend/models/deepseek_v41/engram/shared_rdma.py
+  s_480f842b4b95f0::t_1c6d014550450c 23,26-74,145,207,276,485
+vllm_ascend/models/deepseek_v41/model.py
+  s_480f842b4b95f0::t_7db675387dd50e 1052,1054-1061,1065
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d6d681bbdbd83a077eb6f38b0f48f7ddf23d795a",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

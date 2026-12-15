@@ -1,0 +1,36 @@
+vllm_ascend/attention/dsa_v41.py
+  s_1973179e0e8f49::t_476edc43cd8d52 818-822,984-988
+  s_1973179e0e8f49::t_37d58815afd3e0 1039-1098,1145-1150,1156,1159-1160,1179,1191,1219-1221
+  s_1973179e0e8f49::t_cd4e963ff52377 705,1113-1144,1151,1162-1178,1180-1183,1185-1190,1192-1206,1218,1222-1233,1630-1632
+  s_1973179e0e8f49::t_27774b980167ee 1099-1112,1152-1155,1157-1158,1161,1184,1207-1217
+tests/ut/attention/test_pcp_owner_packed_swa_stage.py
+  s_1973179e0e8f49::t_2e22e0e9444450 185-188,410,459-481
+tests/ut/attention/test_pcp_owner_packed_swa_chunk.py
+  s_1973179e0e8f49::t_f7d98b6ef5a8fb 1-61,63-77
+  s_1973179e0e8f49::t_1159422bb07807 62
+tests/ut/attention/test_pcp_owner_packed_stage.py
+  s_1973179e0e8f49::t_0bc5fcf369b205 143,298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "403bd7fa32eb19654ce890b31e9a799cf3625a60",
+  "prompts": {},
+  "sessions": {
+    "s_1973179e0e8f49": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "b22b2171-77cf-4190-ad61-4757b38d6441",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2e22e0e9444450": 31,
+    "t_37d58815afd3e0": 31,
+    "t_476edc43cd8d52": 31,
+    "t_cd4e963ff52377": 31,
+    "t_f7d98b6ef5a8fb": 31
+  }
+}

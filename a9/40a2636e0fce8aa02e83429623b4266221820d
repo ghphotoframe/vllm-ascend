@@ -1,0 +1,59 @@
+CD_4k1.5k_guian.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 1042-1043,1060-1061,1079,1097
+CD_long_seq_guian.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 1504-1505,1522-1523,1541,1559
+CD_4k1.5k_no_deploy_api.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 926-927,944-945,963,981
+CD_long_seq.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 1519-1520,1537-1538,1556,1574
+CD_4k1.5k.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 1054-1055,1072-1073,1091,1109
+CD_long_seq_no_deploy.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 1246-1247,1264-1265,1283,1301
+CD_long_seq_skill.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 1337-1338,1355-1356,1374,1392
+ci/0.10.2.ci.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 126,142,149
+integrationCD_PD.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 781,797
+ci/0.26.0_ut.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 106,122
+CD_long_seq_no_deploy_api.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 1247-1248,1265-1266,1284,1302
+ci/ci.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 144,160,167
+CD_4k1.5k_api.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 1041-1042,1059-1060,1078,1096
+integrationCD.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 757,773
+CD_4k1.5k_no_deploy_guian.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 928-929,946-947,965,983
+CD_long_seq_api.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 1521-1522,1539-1540,1558,1576
+CD_4k1.5k_no_deploy.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 939-940,957-958,976,994
+CD_long_seq_no_deploy_guian.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 1238-1239,1256-1257,1275,1293
+ci/0.11.0.1009.ci.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 132,148,155
+ci/0.26.0_nightly.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 238,254
+ci/0.11.0.1111.ci.aci.yml
+  s_6b78e63936adfc::t_557d15af55fd9c 115,131,138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a940a2636e0fce8aa02e83429623b4266221820d",
+  "prompts": {},
+  "sessions": {
+    "s_6b78e63936adfc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234ae-2a3d-70a1-96b0-59e5de65d289",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  }
+}

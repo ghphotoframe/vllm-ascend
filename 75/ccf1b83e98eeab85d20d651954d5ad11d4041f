@@ -1,0 +1,36 @@
+ci/create_strategy.py
+  s_a390119b0594f2::t_d706ffef7e074f 129-130,132,144
+  s_a390119b0594f2::t_3e2909996a8f0f 1-128,131,133-143,145-167
+create_strategy.aci.yml
+  s_a390119b0594f2::t_9592f98e8783dd 1-24
+skills/thetaops-strategy/SKILL.md
+  s_a390119b0594f2::t_5309eeec21d3bf 1-170
+skills/thetaops-strategy/scripts/build_payload.py
+  s_a390119b0594f2::t_7f6a1d5b7d45a3 1-143
+skills/thetaops-strategy/scripts/thetaops.sh
+  s_a390119b0594f2::t_1b76e752275263 1-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "75ccf1b83e98eeab85d20d651954d5ad11d4041f",
+  "prompts": {},
+  "sessions": {
+    "s_a390119b0594f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27382-be58-70f0-bbb0-ec11a968e6d1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1b76e752275263": 8,
+    "t_3e2909996a8f0f": 8,
+    "t_5309eeec21d3bf": 8,
+    "t_7f6a1d5b7d45a3": 8,
+    "t_9592f98e8783dd": 8,
+    "t_d706ffef7e074f": 8
+  }
+}

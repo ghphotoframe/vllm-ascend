@@ -1,0 +1,54 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_480f842b4b95f0::t_f137bc7fc17c69 648-654,659-668,670-672,675-707,711,716-717,720
+  s_480f842b4b95f0::t_a431a999c2ec51 67-70
+  s_480f842b4b95f0::t_5c2d2ff034582e 802-863,865-922
+  s_480f842b4b95f0::t_3aa05f7789fd65 674,864
+tests/ut/kv_offload/mooncake_v2/test_pull_scheduler.py
+  s_480f842b4b95f0::t_6e42b4b0f96e65 909-940
+tests/ut/kv_offload/mooncake_v2/test_base_worker.py
+  s_480f842b4b95f0::t_eee3f63dcef375 582-634
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/owner_stage.py
+  s_480f842b4b95f0::t_af43b5f554d3ea 15
+  s_480f842b4b95f0::t_6dd5e640355312 35-37
+  s_480f842b4b95f0::t_b338e42cf55dfe 241-249
+tests/ut/kv_offload/mooncake_v2/test_metadata.py
+  s_480f842b4b95f0::t_6e42b4b0f96e65 88-102
+tests/ut/kv_offload/mooncake_v2/test_pull_worker.py
+  s_480f842b4b95f0::t_9b510ee7658390 3
+  s_480f842b4b95f0::t_4040aeb1760388 2445-2466,2468-2470,2475-2548
+  s_480f842b4b95f0::t_171d27ed2a85d0 2467,2471-2474
+  s_480f842b4b95f0::t_4c9beb2e49ab81 2549-2642
+  s_480f842b4b95f0::t_f33fb3f14896e1 2643-2685
+  s_480f842b4b95f0::t_f6451a1bbb4d6b 2443-2444
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_worker.py
+  s_480f842b4b95f0::t_b086a865f9adfe 479
+  s_480f842b4b95f0::t_b3bbd2dbd6e676 407
+  s_480f842b4b95f0::t_7234618c466875 443-445
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/metadata.py
+  s_480f842b4b95f0::t_f145c9d0e842aa 41-44
+  s_480f842b4b95f0::t_6c583586a2a2fd 93-96
+tests/ut/kv_offload/mooncake_v2/helpers.py
+  s_480f842b4b95f0::t_c2bae7a5e2ee5b 132-133
+  s_480f842b4b95f0::t_8280ab1b0cac6b 112-113
+  s_480f842b4b95f0::t_edc697d15f7b31 188
+  s_480f842b4b95f0::t_0f113e94eb0235 152
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  s_480f842b4b95f0::t_32e9a82963e9bd 194
+  s_480f842b4b95f0::t_465aa902b6bc84 303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "415153c967968788c5226243fb6fab354826e7df",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}
