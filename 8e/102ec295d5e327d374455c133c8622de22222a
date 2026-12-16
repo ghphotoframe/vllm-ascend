@@ -1,0 +1,14 @@
+image/dev-v0.34.0.1215/Dockerfile_arm64_a5_py312
+  h_a69a7e4ab4fb8d 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8e102ec295d5e327d374455c133c8622de22222a",
+  "prompts": {},
+  "humans": {
+    "h_a69a7e4ab4fb8d": {
+      "author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  }
+}
