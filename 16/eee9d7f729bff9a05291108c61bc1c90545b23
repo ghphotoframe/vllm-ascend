@@ -1,0 +1,32 @@
+yuque/update_image_record.py
+  s_eecf565659df1e::t_beb014ae55aae9 228
+image/dev-v0.30.0.1013/image.aci.yml
+  s_eecf565659df1e::t_beb014ae55aae9 64,300,367,384
+image/dev-v0.32.0.1111/image_api.aci.yml
+  s_eecf565659df1e::t_beb014ae55aae9 6,263,330,347
+yuque/tests/test_internal_build.py
+  s_eecf565659df1e::t_beb014ae55aae9 187,228
+image/dev-v0.30.0.1013/image_api.aci.yml
+  s_eecf565659df1e::t_beb014ae55aae9 6,263,330,347
+image/dev-v0.32.0.1111/image.aci.yml
+  s_eecf565659df1e::t_beb014ae55aae9 64,300,367,384
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "16eee9d7f729bff9a05291108c61bc1c90545b23",
+  "prompts": {},
+  "sessions": {
+    "s_eecf565659df1e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c5e9-0fdd-7262-a59c-9af0e9b01f9c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_beb014ae55aae9": 20
+  }
+}
