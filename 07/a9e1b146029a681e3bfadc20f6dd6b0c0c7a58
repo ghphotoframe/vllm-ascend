@@ -1,0 +1,14 @@
+image/ascend2my-image/Dockerfile_x86
+  h_84ea86c168828b 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "07a9e1b146029a681e3bfadc20f6dd6b0c0c7a58",
+  "prompts": {},
+  "humans": {
+    "h_84ea86c168828b": {
+      "author": "123 <123>"
+    }
+  }
+}
