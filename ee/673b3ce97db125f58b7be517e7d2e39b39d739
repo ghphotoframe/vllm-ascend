@@ -1,0 +1,19 @@
+vllm_ascend/attention/dsa_v41.py
+  s_4c7ab0f14e842d::t_767b51f057d912 1369-1376,1378-1381,1383-1404
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ee673b3ce97db125f58b7be517e7d2e39b39d739",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

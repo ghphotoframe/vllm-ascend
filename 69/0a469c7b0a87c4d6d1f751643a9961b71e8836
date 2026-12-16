@@ -1,0 +1,21 @@
+examples/disaggregated_prefill_v1/a5_private_59943b958/README.md
+  s_4c7ab0f14e842d::t_bca8c935af9a18 1-21
+examples/disaggregated_prefill_v1/a5_private_59943b958/engram-ep8.patch
+  s_4c7ab0f14e842d::t_414114769e6592 1-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "690a469c7b0a87c4d6d1f751643a9961b71e8836",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

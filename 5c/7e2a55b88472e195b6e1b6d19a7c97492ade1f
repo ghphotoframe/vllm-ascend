@@ -1,0 +1,27 @@
+examples/disaggregated_prefill_v1/a5_private_59943b958/README.md
+  s_4c7ab0f14e842d::t_e9e99a788158fb 40-42
+tests/ut/models/test_cannbot_warmup.py
+  s_4c7ab0f14e842d::t_84237df6ed074c 1-27
+vllm_ascend/ascend_config.py
+  s_4c7ab0f14e842d::t_76e5d70cd5ffb5 715
+vllm_ascend/models/deepseek_v41/cannbot_warmup.py
+  s_4c7ab0f14e842d::t_cf02473cc43c02 1-78
+vllm_ascend/worker/v2/model_runner.py
+  s_4c7ab0f14e842d::t_cbd0543402acf6 614-621
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5c7e2a55b88472e195b6e1b6d19a7c97492ade1f",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}
