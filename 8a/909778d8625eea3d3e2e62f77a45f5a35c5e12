@@ -1,0 +1,25 @@
+examples/a5_pd_repro/README.md
+  s_99fc3e31c2c2f2::t_a25cd210f0b28e 1-11
+examples/a5_pd_repro/bench.py
+  s_99fc3e31c2c2f2::t_94c159cfc1d84f 1-60
+examples/a5_pd_repro/pd_metrics.py
+  s_99fc3e31c2c2f2::t_0b1a9f7679552e 1-100
+examples/a5_pd_repro/smoke.py
+  s_99fc3e31c2c2f2::t_76ee57e4865565 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8a909778d8625eea3d3e2e62f77a45f5a35c5e12",
+  "prompts": {},
+  "sessions": {
+    "s_99fc3e31c2c2f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27919-b290-7b22-b971-89321ee16c00",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

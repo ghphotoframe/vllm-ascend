@@ -1,0 +1,25 @@
+vllm_ascend/models/deepseek_v41/deepgemm_lmhead.py
+  s_99fc3e31c2c2f2::t_cfed8558854c1e 1-37
+vllm_ascend/models/deepseek_v41/dspark.py
+  s_99fc3e31c2c2f2::t_e22ccd62b835ab 420-422
+vllm_ascend/models/deepseek_v41/model.py
+  s_99fc3e31c2c2f2::t_c0b3e3dc354c2f 2349
+vllm_ascend/ops/vocab_parallel_embedding.py
+  s_99fc3e31c2c2f2::t_cd687628f02a9b 590-603
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1f0e0dd9bcc40b1f99bff696c8d562da52a5b2d3",
+  "prompts": {},
+  "sessions": {
+    "s_99fc3e31c2c2f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27919-b290-7b22-b971-89321ee16c00",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}
