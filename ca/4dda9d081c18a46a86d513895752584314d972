@@ -1,0 +1,61 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_257af261887c14::t_d01a77f97937f9 73,75-76,272-275,281-284,373-374
+  s_257af261887c14::t_6298483f9bdefd 74
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_257af261887c14::t_944f1162d0d672 14
+  s_257af261887c14::t_1d98d35b40c687 92-93,103,105-109,129,137,144-172
+  s_257af261887c14::t_967d1aff3c0f0c 4,9,29
+  s_257af261887c14::t_f4a8b4f01fbebc 186-188
+  s_257af261887c14::t_71c62f546b8400 173-185,189-228
+  s_257af261887c14::t_67328f2be4535b 76-81,97-100,112-126
+  s_257af261887c14::t_85bedb1d2dd497 1-3,5-8,10-13,15-28,30-75,82-91,94-96,101-102,104,110-111,127-128,130-136,138-143
+tests/ut/kv_offload/mooncake_v2/test_v2_dispatch_cpu.py
+  s_257af261887c14::t_6298483f9bdefd 40,47,73
+docs/source/tutorials/features/pd_disaggregation_mooncake_multi_node.md
+  s_257af261887c14::t_f10353c2ce8ed3 468-485,487-514
+  s_257af261887c14::t_84388556c5c83d 486
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/a2_a5.py
+  s_257af261887c14::t_6298483f9bdefd 27,48,51,154-161,168-169,223-224,231,238-250,253-258,261
+  s_257af261887c14::t_f10353c2ce8ed3 28,117-120,124
+  s_257af261887c14::t_7a3343ac020a1f 1-26,29-47,49-50,52-87,98-116,121-123,125-153,162-167,170-198,209-212,225-230,232-237,251-252,259-260,262-327,331-361,367
+  s_257af261887c14::t_67328f2be4535b 88-97,199-208,213-222,328-330,362-366
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_sfa/connector.py
+  s_257af261887c14::t_d01a77f97937f9 14,39-40
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/host_tcp.py
+  s_257af261887c14::t_1d98d35b40c687 71
+  s_257af261887c14::t_67328f2be4535b 113-115,127-135,147,152,166-171
+  s_257af261887c14::t_768da8a4ed72be 1-70,72-112,116-126,136-146,148-151,153-165,172
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_worker.py
+  s_257af261887c14::t_d01a77f97937f9 392-395,643
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ca4dda9d081c18a46a86d513895752584314d972",
+  "prompts": {},
+  "sessions": {
+    "s_257af261887c14": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27fa2-22ea-7e23-86a1-e4f80c792d93",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "缪若琳 <mrl02488572@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1d98d35b40c687": 1,
+    "t_6298483f9bdefd": 1,
+    "t_67328f2be4535b": 1,
+    "t_71c62f546b8400": 1,
+    "t_768da8a4ed72be": 1,
+    "t_7a3343ac020a1f": 1,
+    "t_85bedb1d2dd497": 1,
+    "t_944f1162d0d672": 1,
+    "t_967d1aff3c0f0c": 1,
+    "t_d01a77f97937f9": 1,
+    "t_f10353c2ce8ed3": 1,
+    "t_f438608a00a4c8": 2,
+    "t_f4a8b4f01fbebc": 1
+  }
+}
