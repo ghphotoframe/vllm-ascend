@@ -1,0 +1,45 @@
+CMakeLists.txt
+  s_4c7ab0f14e842d::t_e3c28866624a40 228-232
+csrc/fused_inverse_rope_mxfp8_quant/CMakeLists.txt
+  s_4c7ab0f14e842d::t_dc48a49c95a061 1-12
+csrc/fused_inverse_rope_mxfp8_quant/kernel.asc
+  s_5c329bb27682f6::t_5574298b511aa0 1-126
+docs/source/user_guide/configuration/additional_config.md
+  s_4c7ab0f14e842d::t_6ed6b929fa9583 71
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_fused_inverse_rope_mxfp8_quant.py
+  s_4c7ab0f14e842d::t_f0d59cd74c795f 1-25
+vllm_ascend/ascend_config.py
+  s_4c7ab0f14e842d::t_feadaa34c4254e 729
+vllm_ascend/attention/dsa_v1.py
+  s_4c7ab0f14e842d::t_5c28e085727326 2272,2275-2276
+vllm_ascend/attention/dsa_v41.py
+  s_5c329bb27682f6::t_f8e52fd25c68a1 35,51,53,369-373,864-880
+vllm_ascend/device/hardware_profile.py
+  s_4c7ab0f14e842d::t_dfd639c601a0aa 140-141,558
+vllm_ascend/ops/fused_inverse_rope_mxfp8_quant.py
+  s_4c7ab0f14e842d::t_f54ab1faa66b13 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c7e2c4c181d4165a0d5da484da92d8970d226944",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    },
+    "s_5c329bb27682f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27772-fe0f-7972-94d4-ea8738dee8cb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+csrc/moe/dynamic_mx_quant_out.h
+  s_4c7ab0f14e842d::t_413bae7ea57d02 1-46
+csrc/torch_binding.cpp
+  s_4c7ab0f14e842d::t_68e00f25ae7e21 65,2981-2984
+docs/source/user_guide/configuration/additional_config.md
+  s_4c7ab0f14e842d::t_e19a9390a5f24a 70-73
+tests/ut/models/test_deepseek_v41_hyper_connection.py
+  s_4c7ab0f14e842d::t_04045b762486bb 23
+tests/ut/ops/fused_moe/test_deepgemm_mega_moe.py
+  s_4f3396a40a83ee::t_73f85b1c504abb 1-731
+tests/ut/ops/test_dsv41_deepgemm_mhc.py
+  s_4c7ab0f14e842d::t_130e9ee54f5757 1-80
+vllm_ascend/ascend_config.py
+  s_4c7ab0f14e842d::t_7810d9619527c6 47-51,547,561-563,679,714-716,765,792-795,804-814,823,959,962-963,2121,2167-2170,2172
+vllm_ascend/ascend_forward_context.py
+  s_4c7ab0f14e842d::t_9e5e712999d59e 419-421
+vllm_ascend/device/hardware_profile.py
+  s_4c7ab0f14e842d::t_631b4debcc63d8 77-78,116-117,558,570
+vllm_ascend/models/deepseek_v41/c2_projection.py
+  s_4f3396a40a83ee::t_cef8dbbe20400d 12,14
+vllm_ascend/models/deepseek_v41/model.py
+  s_4c7ab0f14e842d::t_d114ea5fc4d811 91,343-387,1037-1039,1091-1094,1146-1186,1208-1210,1214-1224,1230-1285,1287-1295,1297-1298,1300-1301,1303-1309,2171-2172,2228-2232,2264,2272-2276
+vllm_ascend/ops/deepgemm.py
+  s_4f3396a40a83ee::t_4c7f85db70241c 1-14
+vllm_ascend/ops/dsv41_deepgemm_mhc.py
+  s_4c7ab0f14e842d::t_de5aa84bcb566a 1-93
+vllm_ascend/ops/fused_moe/deepgemm_mega_moe.py
+  s_4f3396a40a83ee::t_476dab580e9beb 1-380
+vllm_ascend/ops/fused_moe/fused_moe.py
+  s_4c7ab0f14e842d::t_eb8b9b2631ed2c 19-20,29,175-179,189-190,218-234,241-242,290-304,671-672,688-702
+vllm_ascend/ops/fused_moe/mega_mhc_moe.py
+  s_4c7ab0f14e842d::t_ba42571146b64f 1-57
+vllm_ascend/ops/fused_moe/moe_comm_method.py
+  s_4c7ab0f14e842d::t_b8a8babd63f53b 38,61,72-80,85-86,90-99,298-313
+vllm_ascend/ops/fused_moe/routed_experts.py
+  s_4c7ab0f14e842d::t_4e7dc95a6e945a 34,633-640,648-649,654-659,667-668,740-741,747-749,765-783
+vllm_ascend/ops/fused_moe/shared_experts.py
+  s_4c7ab0f14e842d::t_4a4c71f77e510e 222-231,272-273,302-313,382-384,394-395,402-406
+vllm_ascend/platform.py
+  s_4c7ab0f14e842d::t_d6829cfede8722 40,809-810,2594-2613
+vllm_ascend/quantization/methods/w4a8/w4a8_mxfp4.py
+  s_4c7ab0f14e842d::t_338e3d8ad07cb0 287-289,315-322,399-400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7a004cc56deeaf7f56ea3099d010fea7a62f5a91",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    },
+    "s_4f3396a40a83ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27788-7ca1-79a2-93a4-0e909092e264",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

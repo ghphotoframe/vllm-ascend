@@ -1,0 +1,166 @@
+csrc/engram_routeb/tests/cpu_stubs/runtime/dev.h
+  s_ae878733767172::t_f6a844124e2b80 1-2
+csrc/engram_routeb/tests/cpu_stubs/hccp_opcode.h
+  s_ae878733767172::t_baa78af4108630 1-2
+csrc/engram_routeb/tests/cpu_stubs/hccp_async_ctx.h
+  s_ae878733767172::t_442bad8bcf2b52 1-2
+csrc/engram_routeb/tests/test_routeb_eid_selector_cpu.cpp
+  s_ae878733767172::t_eec5b9bc7bafcc 1-170
+vllm_ascend/ascend_config.py
+  s_ae878733767172::t_00191d93ae2e55 443-446
+  s_ae878733767172::t_8c8a0b0d05c839 407-413,416-417,420,422-424,427-440
+tests/ut/models/test_engram_routeb_endpoints_cpu.py
+  s_ae878733767172::t_144bbc24e44e9d 525-566,587-616
+  s_ae878733767172::t_37e5a88e9a3527 567-586
+  s_ae878733767172::t_f9194293dd868b 423-428
+tests/ut/test_ascend_config.py
+  s_ae878733767172::t_2ceb014f52a801 2194-2219
+csrc/engram_routeb/tests/cpu_stubs/hccp.h
+  s_ae878733767172::t_5814c596e3465c 26-30
+  s_ae878733767172::t_11a0993ab67b07 1-25,31-36
+vllm_ascend/models/deepseek_v41/engram/shared_rdma.py
+  s_ae878733767172::t_d4d18ed38ae282 189-198,208-222,232-233
+vllm_ascend/models/deepseek_v41/model.py
+  s_ae878733767172::t_b90124589bd38e 1105-1106
+csrc/engram_routeb/tests/cpu_stubs/hccp_ctx.h
+  s_ae878733767172::t_726646a1730c76 1-13,24,26
+  s_ae878733767172::t_8db96ed33b1fed 14-23,25
+csrc/engram_routeb/build_cpu.sh
+  s_ae878733767172::t_fee07e7886b912 44-49
+csrc/engram_routeb/tests/cpu_stubs/hccp_async.h
+  s_ae878733767172::t_c858ee1fa64a40 1-2
+vllm_ascend/models/deepseek_v41/engram/shared_routeb.py
+  s_ae878733767172::t_5a71fa5c39acb7 885,889-893,905
+  s_ae878733767172::t_7c97789d74a215 524
+  s_ae878733767172::t_6ce5163315bcfc 837,843-854
+  s_ae878733767172::t_56aca7942881a6 894-903,914,916,918-936
+  s_ae878733767172::t_3a5afaf1f5861f 510,513-523,525-544
+  s_ae878733767172::t_5214bf31ab5f3d 545
+csrc/engram_routeb/tests/cpu_stubs/acl/acl.h
+  s_ae878733767172::t_8d8afeb672cd9e 1-7
+vllm_ascend/models/deepseek_v41/engram/routeb_reader.py
+  s_ae878733767172::t_febc88d7fdc9a5 224
+  s_ae878733767172::t_0d1f5f60bc6fd9 145-223
+  s_ae878733767172::t_0568e4fd5ec503 35,44
+csrc/engram_routeb/README.md
+  s_ae878733767172::t_b3c9523e11bd7a 150-153
+  s_ae878733767172::t_631b3a8f01013b 75-77
+  s_ae878733767172::t_78e70a306de1e1 177-179
+  s_ae878733767172::t_2fcd27e81937a0 331-338
+  s_ae878733767172::t_7f7d17e3753162 132-133
+  s_ae878733767172::t_29776d19c23522 241-273
+csrc/engram_routeb/routeb_ra_common.cpp
+  s_ae878733767172::t_7478a8831d37ee 212-218,221,223
+  s_ae878733767172::t_5c928a49c7fca8 197-199
+csrc/engram_routeb/routeb_ra_common.h
+  s_ae878733767172::t_bc072508e93570 37-46,49-60,63-67
+  s_ae878733767172::t_f51cd45e6a7864 5-6,8,10-11
+  s_ae878733767172::t_a722853aa046ba 68-98
+  s_ae878733767172::t_9223981a29b47b 61-62
+  s_f4ecdc97fbe5c3::t_e9ffdf0d32c796 99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a9724e00f282a1a12ecd94cae008c63009d92003",
+  "prompts": {},
+  "sessions": {
+    "s_ae878733767172": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "300c0aea-1854-45c9-925a-13d1c32c978c",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    },
+    "s_f4ecdc97fbe5c3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a0b5-a6d4-72d0-a235-18ac3c6a5232",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00191d93ae2e55": 345,
+    "t_00cd76c1a99a8e": 348,
+    "t_055743d7b058fe": 351,
+    "t_0568e4fd5ec503": 345,
+    "t_0d1f5f60bc6fd9": 345,
+    "t_11a0993ab67b07": 351,
+    "t_144bbc24e44e9d": 345,
+    "t_1660a28a143738": 348,
+    "t_1c3ba679c0e3e6": 348,
+    "t_26c4c4b50f11e7": 348,
+    "t_29776d19c23522": 361,
+    "t_2ceb014f52a801": 345,
+    "t_2fcd27e81937a0": 361,
+    "t_355d9e9bf9e522": 348,
+    "t_37e5a88e9a3527": 351,
+    "t_3a5afaf1f5861f": 345,
+    "t_442bad8bcf2b52": 351,
+    "t_44571ee242d9eb": 351,
+    "t_4578b7eba28369": 352,
+    "t_4864d783bc9578": 348,
+    "t_4fb5903baea596": 351,
+    "t_56aca7942881a6": 354,
+    "t_5814c596e3465c": 351,
+    "t_5a71fa5c39acb7": 345,
+    "t_5c928a49c7fca8": 351,
+    "t_5eff034344b86e": 348,
+    "t_631b3a8f01013b": 361,
+    "t_6ce5163315bcfc": 345,
+    "t_71dec55beccbdb": 348,
+    "t_726646a1730c76": 351,
+    "t_73ab66ee267257": 351,
+    "t_7478a8831d37ee": 351,
+    "t_78e70a306de1e1": 361,
+    "t_7c97789d74a215": 345,
+    "t_7f7d17e3753162": 361,
+    "t_80a5968c3a5b6a": 348,
+    "t_8134ef10c393c3": 348,
+    "t_85408cde6e8a1f": 348,
+    "t_8c8a0b0d05c839": 345,
+    "t_8d8afeb672cd9e": 351,
+    "t_8db96ed33b1fed": 351,
+    "t_9223981a29b47b": 351,
+    "t_92db10d2b369ab": 348,
+    "t_939072b486be91": 348,
+    "t_9539efbd856726": 352,
+    "t_a1b9cd4f61be2d": 351,
+    "t_a2c85501583c1c": 351,
+    "t_a4dc85b710404e": 348,
+    "t_a4fb8312f2c288": 348,
+    "t_a722853aa046ba": 351,
+    "t_a791773e81f4e2": 348,
+    "t_b3c9523e11bd7a": 361,
+    "t_b601c2b072e93e": 351,
+    "t_b6b10c3478a482": 348,
+    "t_b90124589bd38e": 345,
+    "t_ba13678bd8427a": 348,
+    "t_baa78af4108630": 351,
+    "t_bc072508e93570": 351,
+    "t_c296c978b64fb0": 348,
+    "t_c4ce6288c84176": 348,
+    "t_c538f0a94fede1": 348,
+    "t_c6a640508a1596": 348,
+    "t_c858ee1fa64a40": 351,
+    "t_d16e2194ddafb5": 348,
+    "t_d4d18ed38ae282": 345,
+    "t_e19424a23d55f8": 348,
+    "t_e43589ae8247df": 348,
+    "t_e91e1f23a15033": 348,
+    "t_eec5b9bc7bafcc": 351,
+    "t_f03e58c5fbff4e": 351,
+    "t_f51cd45e6a7864": 351,
+    "t_f6a844124e2b80": 351,
+    "t_f9194293dd868b": 354,
+    "t_fb169d3d57ef42": 348,
+    "t_fb71d12689c238": 351,
+    "t_fe3a6c7eb66463": 348,
+    "t_fe7346f02f1e68": 351,
+    "t_febc88d7fdc9a5": 345,
+    "t_fee07e7886b912": 361
+  }
+}

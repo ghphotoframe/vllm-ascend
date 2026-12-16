@@ -1,0 +1,19 @@
+tests/ut/proxy/test_load_balance_proxy_server.py
+  s_4c7ab0f14e842d::t_a5b023581840df 8,11,447-449,451-453,455-479
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2dd0edda665febc87369a97de876f1524ae82f5e",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}
