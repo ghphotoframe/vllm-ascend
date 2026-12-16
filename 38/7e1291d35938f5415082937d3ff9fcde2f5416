@@ -1,0 +1,44 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_bailing_prefill_checkpoint_npu.py
+  s_5fec51e98cb7f5::t_7342597c4fa9e3 1-73
+vllm_ascend/ascend_config.py
+  s_5fec51e98cb7f5::t_d0c878b57f3618 675
+tests/ut/device/test_hardware_profile.py
+  s_5fec51e98cb7f5::t_d0c878b57f3618 55-56,64
+vllm_ascend/device/hardware_profile.py
+  s_5fec51e98cb7f5::t_d0c878b57f3618 172-175,292,308-309
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_5fec51e98cb7f5::t_a5364b1ee6ab57 12
+  s_5fec51e98cb7f5::t_65f995e50a039b 1666,1668,1680-1681,1683-1687,1689-1692,1694-1696,1702-1721,1723,1734,1778
+  s_5fec51e98cb7f5::t_d0c878b57f3618 29,1647-1650
+  s_5fec51e98cb7f5::t_cc5ef09c9600f9 1667,1669-1679,1682,1688,1693,1697-1701
+docs/source/user_guide/configuration/additional_config.md
+  s_5fec51e98cb7f5::t_eff1138c82132d 50,80-97
+  s_5fec51e98cb7f5::t_be246062e72e5d 98
+vllm_ascend/ops/bailing_moe_v3_kda.py
+  s_5fec51e98cb7f5::t_d0c878b57f3618 14,28,204-231
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "387e1291d35938f5415082937d3ff9fcde2f5416",
+  "prompts": {},
+  "sessions": {
+    "s_5fec51e98cb7f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259c0-18dc-7792-9473-531a486fb164",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhenghaojiang@antgroup.com <zhenghaojiang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_391433eda09253": 3,
+    "t_65f995e50a039b": 3,
+    "t_7342597c4fa9e3": 3,
+    "t_a5364b1ee6ab57": 3,
+    "t_cc5ef09c9600f9": 3,
+    "t_d0c878b57f3618": 3,
+    "t_eff1138c82132d": 3
+  }
+}

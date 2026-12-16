@@ -1,0 +1,43 @@
+vllm_ascend/models/deepseek_v41/engram/shared_routeb.py
+  s_ae878733767172::t_025d674eedc4d2 45
+  s_ae878733767172::t_edce50486460a3 1017
+  s_ae878733767172::t_9ac0c5cdafca34 596-612
+  s_ae878733767172::t_7c32d46d33a83a 545
+  s_ae878733767172::t_03e47142fefe58 70-74
+  s_ae878733767172::t_2e604dc93383e5 978-979
+  s_ae878733767172::t_cf5cd732fcb279 321-390
+vllm_ascend/envs.py
+  s_ae878733767172::t_793b2817eee06b 78-81
+csrc/engram_routeb/README.md
+  s_ae878733767172::t_3c1737b6468157 124-127
+tests/ut/models/test_engram_routeb_cpu.py
+  s_ae878733767172::t_103c0e4b427674 242-271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aa4b4b57914672611c896fca8d40ab83b1924c9e",
+  "prompts": {},
+  "sessions": {
+    "s_ae878733767172": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "300c0aea-1854-45c9-925a-13d1c32c978c",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_025d674eedc4d2": 303,
+    "t_03e47142fefe58": 303,
+    "t_103c0e4b427674": 303,
+    "t_2e604dc93383e5": 303,
+    "t_3c1737b6468157": 303,
+    "t_793b2817eee06b": 303,
+    "t_7c32d46d33a83a": 303,
+    "t_9ac0c5cdafca34": 303,
+    "t_cf5cd732fcb279": 303,
+    "t_edce50486460a3": 303
+  }
+}
