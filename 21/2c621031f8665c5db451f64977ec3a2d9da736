@@ -1,0 +1,19 @@
+vllm_ascend/ascend_config.py
+  s_99fc3e31c2c2f2::t_a024c2e14fe231 728,731-736
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "212c621031f8665c5db451f64977ec3a2d9da736",
+  "prompts": {},
+  "sessions": {
+    "s_99fc3e31c2c2f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27919-b290-7b22-b971-89321ee16c00",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}
