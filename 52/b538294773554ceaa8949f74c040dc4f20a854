@@ -1,0 +1,22 @@
+image/dev-v0.32.0.1111/Dockerfile_arm64_a5_testv41
+  s_ab62c1cd72f7f7::t_e6f7a06a270b34 20-25,31-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "52b538294773554ceaa8949f74c040dc4f20a854",
+  "prompts": {},
+  "sessions": {
+    "s_ab62c1cd72f7f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a279f3-2b19-70b0-aa59-97649daa185e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fangyongfu <fyf02367500@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e6f7a06a270b34": 15
+  }
+}
