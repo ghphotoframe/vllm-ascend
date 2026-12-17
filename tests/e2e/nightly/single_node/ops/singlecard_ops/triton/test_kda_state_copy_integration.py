@@ -689,3 +689,47 @@ def test_auto_contiguous_prefill_masks_invalid_rows(monkeypatch, index_dtype):
     torch.testing.assert_close(chunk.call_args.args[5].cpu(), expected_gather, rtol=0, atol=0)
     expected_cache[[0, 3]] = 17
     torch.testing.assert_close(state.cpu(), expected_cache, rtol=0, atol=0)
+
+
+@torch.inference_mode()
+def test_bailing_prefill_skips_empty_rows(monkeypatch):
+    """An empty request may own a valid page next to an active one."""
+    from vllm_ascend.attention.gdn_attn_builder import _build_non_spec_chunked_prefill_metadata
+    from vllm_ascend.ops import bailing_moe_v3_kda as bailing
+
+    backing = torch.arange(4 * 64, dtype=torch.float32, device="npu").view(4, 64)
+    state = backing[:, :32].view(4, 2, 4, 4)
+    expected = backing.cpu()
+    layer = object.__new__(bailing.AscendBailingMoeV3KimiDeltaAttention)
+    torch.nn.Module.__init__(layer)
+    layer.kv_cache = (None, state)
+    layer.gate_lower_bound = None
+    layer.A_log = layer.dt_bias = None
+    _warmup_layers({"layer": layer}, 2)
+
+    def step(q, k, v, gate, beta, initial, offsets, *args, **kwargs):
+        assert tuple(offsets) == (0, 2)
+        return q, initial + 20
+
+    monkeypatch.setattr(bailing, "run_chunk_kda", step)
+    pages = torch.tensor([2, 3], dtype=torch.int32, device=state.device)
+    flags = torch.tensor([True, False], device=state.device)
+    starts = torch.tensor([0, 0, 2], dtype=torch.int32)
+    x = torch.zeros((1, 2, 2, 4), device=state.device)
+    # Reuse the boundary buffer. Page 3 starts from zero, page 2 resumes its history.
+    for boundary, page in ((0, 3), (2, 2)):
+        starts[1] = boundary
+        chunk = _build_non_spec_chunked_prefill_metadata(
+            SimpleNamespace(), starts, state.device, build_device_metadata=False
+        )
+        assert chunk.keep_meta is not None and chunk.keep_meta.device == pages.device == flags.device
+        metadata = SimpleNamespace(
+            non_spec_prefill_metadata=SimpleNamespace(chunk=chunk),
+            prefill_state_indices=pages,
+            prefill_has_initial_state=flags,
+            checkpoint=None,
+        )
+        layer._prefill(metadata, x, x, x, x, x[..., 0])
+        expected[page, :32] = 20 if page == 3 else expected[page, :32] + 20
+        # Check the skipped page and all padding between physical states.
+        torch.testing.assert_close(backing.cpu(), expected, rtol=0, atol=0)

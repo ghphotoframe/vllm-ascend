@@ -66,7 +66,8 @@ def test_register_customop_selects_gdn_before_import(device_type):
 
     def guarded_import(name, *args, **kwargs):
         if device_type == AscendDeviceType._310P and (
-            name == "vllm_ascend.attention.gdn" or name == "fla_npu" or name.startswith("fla_npu.")
+            name in ("vllm_ascend.attention.gdn", "vllm_ascend.ops.bailing_moe_v3_kda", "fla_npu")
+            or name.startswith("fla_npu.")
         ):
             raise ModuleNotFoundError(f"Unexpected 310P dependency: {name}", name=name)
         return original_import(name, *args, **kwargs)
@@ -81,6 +82,13 @@ def test_register_customop_selects_gdn_before_import(device_type):
         utils.register_ascend_customop()
         assert utils.REGISTERED_ASCEND_OPS["GatedDeltaNetAttention"] is expected_gdn
         register.assert_any_call(_decorated_op_cls=expected_gdn, name="GatedDeltaNetAttention")
+        kda_name = "BailingMoeV3KimiDeltaAttention"
+        if device_type == AscendDeviceType._310P:
+            assert kda_name not in utils.REGISTERED_ASCEND_OPS
+        else:
+            from vllm_ascend.ops.bailing_moe_v3_kda import AscendBailingMoeV3KimiDeltaAttention
+
+            register.assert_any_call(_decorated_op_cls=AscendBailingMoeV3KimiDeltaAttention, name=kda_name)
         assert register.call_count == len(utils.REGISTERED_ASCEND_OPS)
         utils.register_ascend_customop()
         assert register.call_count == len(utils.REGISTERED_ASCEND_OPS)
