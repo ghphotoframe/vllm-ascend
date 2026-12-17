@@ -51,7 +51,13 @@ def test_mla_forward_preserves_output_gate(is_prefill, preprocess_path, gate_lay
     impl.mla_preprocess_prolog_v3 = MagicMock(return_value=prepared)
     impl._forward_prefill = MagicMock(return_value=attention)
     impl._forward_decode = MagicMock(return_value=attention)
-    impl.o_proj = MagicMock(side_effect=lambda x, **_: (x, None))
+    phases = []
+
+    def project(x, *, is_prefill):
+        phases.append(is_prefill)
+        return x, None
+
+    impl.o_proj = (lambda x: (x, None)) if gate_layout == "none" else project
     cache = torch.empty(2, 2, 4)
     if preprocess_path == "strided":
         cache = cache.transpose(0, 1)
@@ -64,6 +70,7 @@ def test_mla_forward_preserves_output_gate(is_prefill, preprocess_path, gate_lay
         result = impl.forward("layer", hidden, (cache, cache), metadata, output)
 
     expected = attention if gate_layout == "none" else attention * torch.sigmoid(gate)
+    assert phases == ([] if gate_layout == "none" else [is_prefill])
     assert result is output
     torch.testing.assert_close(result, expected)
     if impl.g_proj is not None:

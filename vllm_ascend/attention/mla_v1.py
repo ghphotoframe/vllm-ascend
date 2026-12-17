@@ -1,5 +1,6 @@
 from copy import copy
 from dataclasses import dataclass, fields, replace
+from functools import cached_property
 from typing import Any, ClassVar, NamedTuple, TypeVar
 
 import numpy as np
@@ -18,6 +19,7 @@ from vllm.model_executor.layers.attention.mla_attention import (
 from vllm.model_executor.layers.linear import UnquantizedLinearMethod
 from vllm.model_executor.offloader.base import NoopOffloader, get_offloader
 from vllm.model_executor.utils import replace_parameter
+from vllm.utils.func_utils import supports_kw
 from vllm.utils.math_utils import cdiv, round_down
 from vllm.utils.torch_utils import kv_cache_dtype_str_to_dtype
 from vllm.v1.attention.backend import (
@@ -3814,6 +3816,11 @@ class AscendMLAImpl(MLAAttentionImpl):
     ) -> torch.Tensor:
         raise NotImplementedError("forward_mqa is not supported for MLA attention. Use forward() instead.")
 
+    @cached_property
+    def _o_proj_accepts_prefill(self) -> bool:
+        # The upstream identity projection accepts only the attention output.
+        return supports_kw(getattr(self.o_proj, "forward", self.o_proj), "is_prefill")
+
     def forward(
         self,
         layer_name,
@@ -3976,7 +3983,10 @@ class AscendMLAImpl(MLAAttentionImpl):
         if gate is not None:
             flash_attention_gate(o_proj_input, gate)
         # O proj
-        output[...] = self.o_proj(o_proj_input, is_prefill=prefill_preprocess_res is not None)[0]
+        if self._o_proj_accepts_prefill:
+            output[...] = self.o_proj(o_proj_input, is_prefill=prefill_preprocess_res is not None)[0]
+        else:
+            output[...] = self.o_proj(o_proj_input)[0]
 
         del o_proj_input
         maybe_save_kv_layer_to_connector(layer_name, list(kv_cache))

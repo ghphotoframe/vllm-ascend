@@ -1,4 +1,18 @@
+from typing import TYPE_CHECKING
+
 from vllm import ModelRegistry
+
+from vllm_ascend.models import bailing_moe_v3
+
+if TYPE_CHECKING:
+    from vllm.config import ModelConfig
+
+
+def get_mla_output_size(model_config: "ModelConfig", hidden_size: int, num_heads: int, v_head_dim: int) -> int:
+    """Keep the projected width unless the model consumes local attention heads."""
+    if bailing_moe_v3.is_bailing_moe_v3(model_config):
+        return bailing_moe_v3.mla_output_size(num_heads, v_head_dim)
+    return hidden_size
 
 
 def register_model():

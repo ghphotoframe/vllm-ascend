@@ -35,6 +35,7 @@ from vllm.v1.attention.backend import AttentionMetadata  # type: ignore
 
 from vllm_ascend.attention.mla_v1 import AscendMLAAttention
 from vllm_ascend.attention.utils import mark_fused_preprocess_weights
+from vllm_ascend.models import get_mla_output_size
 
 
 class IndexerWrapper(nn.Module):
@@ -215,9 +216,11 @@ class AscendMultiHeadLatentAttention(MultiHeadLatentAttentionWrapper):
         # ShardQ eligibility is another CUDA implementation hint (#63956).
         # Ascend retains its own attention/indexer layout for both values.
         del allow_short_prefill_indexer_scoring_skip, shardq_eligible
-        hf_config = get_current_vllm_config().model_config.hf_text_config
+        vllm_config = get_current_vllm_config()
+        model_config = vllm_config.model_config
+        self.output_size = get_mla_output_size(model_config, hidden_size, num_heads, v_head_dim)
         self.tp_size = get_tensor_model_parallel_world_size()
-        self.layers = hf_config.num_hidden_layers
+        self.layers = model_config.hf_text_config.num_hidden_layers
         if mla_modules.indexer is not None:
             ascend_indexer = IndexerWrapper(mla_modules.indexer, self.qk_rope_head_dim)
         else:
@@ -286,7 +289,6 @@ class AscendMultiHeadLatentAttention(MultiHeadLatentAttentionWrapper):
 
         self.mla_attn.process_weights_after_loading = wrapped_process_weights
 
-        vllm_config = get_current_vllm_config()
         compilation_config = vllm_config.compilation_config
         if prefix in compilation_config.static_forward_context:
             raise ValueError(f"Duplicate layer name: {prefix}")
@@ -299,7 +301,7 @@ class AscendMultiHeadLatentAttention(MultiHeadLatentAttentionWrapper):
         kv_cache: torch.Tensor | None = None,
         attn_metadata: AttentionMetadata | None = None,
     ) -> torch.Tensor:
-        hidden_dim = self.hidden_size
+        hidden_dim = self.output_size
         num_output_tokens = (hidden_states.shape[0] + self.output_token_shard_size - 1) // self.output_token_shard_size
         output = torch.empty((num_output_tokens, hidden_dim), dtype=hidden_states.dtype, device=hidden_states.device)
 

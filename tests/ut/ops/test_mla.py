@@ -548,6 +548,55 @@ class TestAscendMultiHeadLatentAttention(TestBase):
 
         self.assertEqual(output.shape, (3, self.hidden_size))
 
+    @patch("vllm_ascend.ops.mla.torch.ops.vllm.mla_forward")
+    @patch("vllm_ascend.ops.mla.AscendMLAAttention")
+    @patch("vllm_ascend.ops.mla.get_current_vllm_config")
+    @patch("vllm_ascend.ops.mla.get_tensor_model_parallel_world_size")
+    def test_output_width(self, mock_tp, mock_config, _backend, mock_forward):
+        from vllm.model_executor.models.bailing_moe_v3 import _IdentityProjection
+
+        class Projection(nn.Module):
+            def forward(self, x):
+                return x.repeat(1, 4), None
+
+        self.mock_mla_modules.indexer = None
+        for arch, hidden, heads, rank, tp, width in (
+            ("BailingMoeV3ForCausalLM", 2560, 32, None, 8, 512),
+            ("BailingMoeV3ForCausalLM", 4096, 64, 1536, 8, 1024),
+            ("BailingMoeV3VLForConditionalGeneration", 4096, 64, 1536, 8, 1024),
+            ("BailingMoeV3MTPModel", 4096, 64, 1536, 16, 512),
+            ("BailingMoeV2_5ForCausalLM", 4096, 64, 1536, 8, 4096),
+            ("Glm5NextForCausalLM", 4096, 64, 1536, 8, 4096),
+        ):
+            with self.subTest(arch=arch, hidden=hidden, tp=tp):
+                mock_tp.return_value = tp
+                mock_config.return_value.compilation_config = CompilationConfig()
+                mock_config.return_value.model_config = SimpleNamespace(
+                    architecture=arch, hf_text_config=SimpleNamespace(num_hidden_layers=32)
+                )
+                projection = _IdentityProjection() if width != hidden else Projection()
+                if arch == "Glm5NextForCausalLM":
+                    projection.output_size = hidden
+                self.mock_mla_modules.o_proj = projection
+                local_heads = torch.randn(3, heads // tp * 128)
+                projected, _ = projection(local_heads)
+                mock_forward.side_effect = lambda x, out, prefix, value=projected: out.copy_(value)
+                attn = AscendMultiHeadLatentAttention(
+                    hidden_size=hidden,
+                    num_heads=heads // tp,
+                    scale=self.scale,
+                    qk_nope_head_dim=self.qk_nope_head_dim,
+                    qk_rope_head_dim=self.qk_rope_head_dim,
+                    v_head_dim=128,
+                    q_lora_rank=rank,
+                    kv_lora_rank=self.kv_lora_rank,
+                    mla_modules=self.mock_mla_modules,
+                    prefix=self.prefix,
+                )
+                output = attn.forward(torch.arange(3), torch.randn(3, hidden))
+                self.assertEqual(output.shape, (3, width))
+                torch.testing.assert_close(output, projected)
+
     def test_skip_topk_property_forwards_to_impl(self):
         """The proposer's set_skip_topk must reach the impl that gates the indexer."""
         attn = AscendMultiHeadLatentAttention.__new__(AscendMultiHeadLatentAttention)

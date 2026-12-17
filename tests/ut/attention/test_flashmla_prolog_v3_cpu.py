@@ -129,6 +129,7 @@ def test_external_forward_reuses_upstream_dcp_prolog(dcp, causal, speculative, h
         _dcp_current_kv_buffers=(torch.empty(1, 128, 1, 512), torch.empty(1, 128, 1, 64), torch.arange(128)),
         get_num_actual_tokens=lambda m: m.num_actual_tokens,
         _prolog_v3_weights={"num_heads": 16},
+        _o_proj_accepts_prefill=True,
         o_proj=lambda tensor, **kw: (tensor,),
     )
     for name in (
@@ -485,6 +486,7 @@ def test_quant_flashmla_decode_prolog_writes_c8_cache_and_passes_packed_q(fallba
         _uses_strided_kv_adapter=lambda: False,
         _mla_preprocess=Mock(return_value=(None, None, None)),
         _v_up_proj=lambda latent: torch.ones(tokens, heads * 128),
+        _o_proj_accepts_prefill=True,
         o_proj=lambda x, **_: (x,),
     )
     for name in ("_quantize_flashmla_query", "_quantize_flashmla_kv_rows"):
