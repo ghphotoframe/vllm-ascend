@@ -1,0 +1,36 @@
+image/a2-a5-pd/image_x86.aci.yml
+  s_257af261887c14::t_f8a6381d8aed73 1-82
+image/a2-a5-pd/Dockerfile_arm64_a5_py312
+  s_257af261887c14::t_f6b17a93462440 10,37-38,201-202,205,237-238,240-241,248-250
+  s_257af261887c14::t_1739592ea49031 1-9,11-36,39-200,203-204,206-236,239,242-247,251-258
+image/a2-a5-pd/mooncake_kvpool.json
+  s_257af261887c14::t_1e371fe5dfc3ae 1-8
+image/a2-a5-pd/Dockerfile_x86
+  s_257af261887c14::t_1739592ea49031 1-2,10-15,28-31,34,36-66,69-81,84-112,114-131,134-135,137-176
+  s_257af261887c14::t_f6b17a93462440 3-9,16-27,32-33,35,67-68,82-83,113,132-133,136,177-188
+image/a2-a5-pd/image_arm64_a5_py312.aci.yml
+  s_257af261887c14::t_f8a6381d8aed73 1-81
+image/a2-a5-pd/mooncake_kvpool_ssd.json
+  s_257af261887c14::t_c36bfd5df711ad 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c6c47c01270a842602f305a132c9c67c3d88bfed",
+  "prompts": {},
+  "sessions": {
+    "s_257af261887c14": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27fa2-22ea-7e23-86a1-e4f80c792d93",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_1739592ea49031": 10,
+    "t_f6b17a93462440": 10,
+    "t_f8a6381d8aed73": 10
+  }
+}
