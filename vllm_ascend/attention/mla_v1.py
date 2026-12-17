@@ -2225,11 +2225,23 @@ class AscendMLAImpl(MLAAttentionImpl):
         return self._supports_strided_mla_projection() and self._supports_prolog_v3_input_size()
 
     def _uses_strided_kv_adapter(self) -> bool:
-        """A5 drafts with unsupported He retain their strided cache via scatter.
-
-        Keep CP and non-A5 admission unchanged. A5 scatter supports the
-        token-fused views as well as caches with only a padded block stride.
-        """
+        """Use a bounded writer when ProLog cannot handle the projection."""
+        # A hybrid cache interleaves the two MLA components between pages.
+        # Direct Q has no fused A projection for ProLog. Normalize only the
+        # current KV rows before scattering them into the original views.
+        if getattr(self, "kv_a_proj_with_mqa", None) is not None and self.q_lora_rank is None:
+            return (
+                self.vllm_config.model_config.is_hybrid
+                and self.use_mla_rope
+                and self.qk_rope_head_dim > 0
+                and self.dtype == torch.bfloat16
+                and not self.fa_quant_layer
+                and not self.enable_kv_nz
+                and not self.use_pcp
+                and not self.use_dcp
+                and self.num_kv_heads == 1
+            )
+        # A5 drafts with unsupported projection widths also use scatter.
         input_size = getattr(getattr(self, "fused_qkv_a_proj", None), "input_size", None)
         return (
             isinstance(input_size, int)
@@ -2252,14 +2264,14 @@ class AscendMLAImpl(MLAAttentionImpl):
         """Allocate during weight loading, before KV sizing, and retain graph addresses."""
         if not self._uses_strided_kv_adapter() or getattr(self, "_strided_kv_workspace", None) is not None:
             return
-        assert self.fused_qkv_a_proj is not None
+        assert self.kv_a_layernorm is not None
         capacity = max(
             self.vllm_config.scheduler_config.max_num_batched_tokens,
             max(self.vllm_config.compilation_config.cudagraph_capture_sizes or [0]),
         )
         block_size = self.vllm_config.cache_config.block_size
         shape = (cdiv(capacity, block_size), block_size, self.num_kv_heads)
-        device = self.fused_qkv_a_proj.weight.device
+        device = self.kv_a_layernorm.weight.device
         self._strided_kv_workspace = (
             torch.empty((*shape, self.kv_lora_rank), dtype=self.dtype, device=device),
             torch.empty((*shape, self.qk_rope_head_dim), dtype=self.dtype, device=device),
@@ -2275,6 +2287,9 @@ class AscendMLAImpl(MLAAttentionImpl):
         num_tokens = kv_no_split.shape[0]
         if num_tokens > indices.numel():
             raise RuntimeError("Strided MLA KV input exceeds the profiled workspace capacity.")
+        # Padding still has a slot entry (-1). Check shapes without reading device values.
+        if slots.numel() != num_tokens:
+            raise ValueError(f"Expected one MLA slot per token, got {slots.numel()} slots for {num_tokens} tokens.")
         if num_tokens == 0:
             return rope.flatten(0, 1)[:0], nope.flatten(0, 1)[:0]
         self._validate_mla_cache_layout(kv_cache)

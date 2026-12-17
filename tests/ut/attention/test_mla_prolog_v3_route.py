@@ -1593,11 +1593,42 @@ def test_wide_draft_weight_loading_prepares_workspace_without_prolog_weights():
     assert impl._prolog_v3_weights is None
 
 
+def _make_direct_q_impl():
+    impl = _make_wide_draft_impl()
+    impl.vllm_config.model_config = SimpleNamespace(is_hybrid=True)
+    impl.support_fp8_attention = False
+    impl.is_draft_model = False
+    impl.q_lora_rank = impl.fused_qkv_a_proj = impl.q_a_layernorm = None
+    impl.kv_a_proj_with_mqa = SimpleNamespace(weight=torch.empty(1))
+    return impl
+
+
+@pytest.mark.parametrize("excluded", ["use_pcp", "use_dcp", "enable_kv_nz", "fa_quant_layer"])
+def test_direct_q_adapter_preserves_existing_exclusions(excluded):
+    impl = _make_direct_q_impl()
+    setattr(impl, excluded, True)
+    impl._prepare_strided_kv_workspace()
+    assert not impl.supports_strided_mla_writer()
+    assert impl._strided_kv_workspace is None
+
+
+@pytest.mark.parametrize("hybrid,dtype", [(False, torch.bfloat16), (True, torch.float16)])
+def test_direct_q_adapter_skips_dense_models_and_fp16(hybrid, dtype):
+    impl = _make_direct_q_impl()
+    impl.vllm_config.model_config.is_hybrid = hybrid
+    impl.dtype = dtype
+    impl._prepare_strided_kv_workspace()
+    assert impl._strided_kv_workspace is None
+
+
+@pytest.mark.parametrize("make_impl", [_make_wide_draft_impl, _make_direct_q_impl])
 @pytest.mark.parametrize("cache_factory", [_component_major_cache, _token_fused_cache])
 @pytest.mark.parametrize("prefill", [False, True])
-def test_wide_draft_adapter_writes_original_storage_and_skips_padding(cache_factory, prefill):
-    impl = _make_wide_draft_impl()
+def test_strided_adapter_writes_original_storage_and_skips_padding(make_impl, cache_factory, prefill):
+    impl = make_impl()
     impl._prepare_strided_kv_workspace()
+    assert not impl.supports_prolog_v3_writer()
+    assert impl.supports_strided_mla_writer()
     cache = cache_factory()
     base = torch.empty(0, dtype=cache[0].dtype).set_(
         cache[0].untyped_storage(), 0, (cache[0].untyped_storage().nbytes() // cache[0].element_size(),), (1,)
@@ -1652,6 +1683,21 @@ def test_wide_draft_adapter_writes_original_storage_and_skips_padding(cache_fact
     torch.testing.assert_close(nope, normalized)
     torch.testing.assert_close(rope, rotated)
     torch.testing.assert_close(base, expected)
+
+
+@pytest.mark.parametrize("num_tokens, num_slots", [(2, 1), (2, 3), (0, 1)])
+def test_strided_writer_rejects_mismatched_slots_before_launch(num_tokens, num_slots):
+    impl = _make_direct_q_impl()
+    impl._prepare_strided_kv_workspace()
+    kv = torch.empty(num_tokens, FUSED_DIM, dtype=torch.bfloat16)
+    with (
+        patch("torch_npu.npu_kv_rmsnorm_rope_cache") as normalize,
+        patch.object(mla_v1.DeviceOperator, "reshape_and_cache") as store,
+        pytest.raises(ValueError, match=f"{num_slots} slots for {num_tokens} tokens"),
+    ):
+        impl._exec_strided_kv_writer(kv, None, None, _component_major_cache(), torch.arange(num_slots))
+    normalize.assert_not_called()
+    store.assert_not_called()
 
 
 def test_wide_draft_workspace_never_grows_during_forward():
