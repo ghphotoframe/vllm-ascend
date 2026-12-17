@@ -1,0 +1,24 @@
+image/a2-a5-pd/image_arm64_a5_py312.aci.yml
+  s_257af261887c14::t_d615e1709003c7 10-13,40,58
+image/a2-a5-pd/image_x86.aci.yml
+  s_257af261887c14::t_d615e1709003c7 10-13,41,59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b7a3eb7295c8b98aa81dbed87a46dba812cdc1ff",
+  "prompts": {},
+  "sessions": {
+    "s_257af261887c14": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27fa2-22ea-7e23-86a1-e4f80c792d93",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "缪若琳 <mrl02488572@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d615e1709003c7": 21
+  }
+}
