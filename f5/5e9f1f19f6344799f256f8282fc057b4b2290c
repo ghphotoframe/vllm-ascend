@@ -1,0 +1,29 @@
+vllm_ascend/ascend_config.py
+  s_99fc3e31c2c2f2::t_9b19e76a70248c 805-806
+vllm_ascend/attention/dsa_v41.py
+  s_99fc3e31c2c2f2::t_faf31a9435c94d 19,377,734-739,751-802
+vllm_ascend/models/deepseek_v41/indexer.py
+  s_99fc3e31c2c2f2::t_8deb39db9ed6fe 64
+vllm_ascend/models/deepseek_v41/model.py
+  s_99fc3e31c2c2f2::t_c411352997766b 647,650
+vllm_ascend/models/deepseek_v41/mqa_c1.py
+  s_99fc3e31c2c2f2::t_70019253cc43e5 1-173
+vllm_ascend/models/deepseek_v41/mqa_c2.py
+  s_99fc3e31c2c2f2::t_81e90ecd2e9872 1-346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f55e9f1f19f6344799f256f8282fc057b4b2290c",
+  "prompts": {},
+  "sessions": {
+    "s_99fc3e31c2c2f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27919-b290-7b22-b971-89321ee16c00",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

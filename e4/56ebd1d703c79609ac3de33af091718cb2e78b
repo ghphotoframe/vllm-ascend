@@ -1,0 +1,21 @@
+vllm_ascend/ops/deepgemm.py
+  s_99fc3e31c2c2f2::t_22d74bce97b099 5,7-10,15-25,27
+tests/ut/test_a5_deepgemm_provider.py
+  s_99fc3e31c2c2f2::t_eaf59e91856fe9 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e456ebd1d703c79609ac3de33af091718cb2e78b",
+  "prompts": {},
+  "sessions": {
+    "s_99fc3e31c2c2f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27919-b290-7b22-b971-89321ee16c00",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

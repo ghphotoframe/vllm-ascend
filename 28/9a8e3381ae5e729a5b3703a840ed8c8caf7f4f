@@ -1,0 +1,44 @@
+vllm_ascend/ops/fused_moe/prepare_finalize.py
+  s_1ca3cc9a501d06::t_76736acfe40ca5 34
+  s_1ca3cc9a501d06::t_0d4a005c81e6f6 478-480
+  s_1ca3cc9a501d06::t_46df184a3c6e17 486
+  s_1ca3cc9a501d06::t_18f8f11ef5c9d7 71,75
+  s_1ca3cc9a501d06::t_33f3dfacd4e327 446-452
+  s_1ca3cc9a501d06::t_6159f0d389acca 48-54,56
+vllm_ascend/ops/fused_moe/prepare_prequant.py
+  s_1ca3cc9a501d06::t_3480bc0fd4e90d 37-39
+  s_1ca3cc9a501d06::t_aadb60af7ed5da 112-118
+tests/ut/ops/test_prepare_prequant.py
+  s_1ca3cc9a501d06::t_530eb12d392c97 516-523,528-539
+  s_1ca3cc9a501d06::t_affba75cb1dd2a 143-144,572-573
+  s_1ca3cc9a501d06::t_f5a71155fe7365 540
+  s_1ca3cc9a501d06::t_f728bb38aa6930 608-622
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "289a8e3381ae5e729a5b3703a840ed8c8caf7f4f",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0d4a005c81e6f6": 492,
+    "t_18f8f11ef5c9d7": 492,
+    "t_33f3dfacd4e327": 492,
+    "t_3480bc0fd4e90d": 492,
+    "t_46df184a3c6e17": 492,
+    "t_530eb12d392c97": 492,
+    "t_6159f0d389acca": 492,
+    "t_76736acfe40ca5": 492,
+    "t_aadb60af7ed5da": 492,
+    "t_f728bb38aa6930": 492
+  }
+}
