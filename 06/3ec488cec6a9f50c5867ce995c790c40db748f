@@ -1,17 +1,20 @@
-docs/source/user_guide/configuration/additional_config.md
-  s_c3a3df07f3a649::t_be83499dcb123f 550,566-576
 tests/ut/ops/test_bailing_moe_v3_kda.py
   s_c3a3df07f3a649::t_ee47ad4371059d 48-49,51-52
-tests/ut/ops/test_gdn_attn_builder.py
-  s_c3a3df07f3a649::t_395d8851404733 1346-1349,1370-1375,1379
+docs/source/user_guide/configuration/additional_config.md
+  s_c3a3df07f3a649::t_be83499dcb123f 550,567-571,573-575
+  s_c3a3df07f3a649::t_6c5121cadeb721 566,572
+  s_c3a3df07f3a649::t_c9375363743bc8 576
 tests/ut/ops/test_kda_checkpoint.py
   s_c3a3df07f3a649::t_43fd7620a05b2b 5,59-142
-vllm_ascend/attention/gdn_attn_builder.py
-  s_c3a3df07f3a649::t_a657b40436176e 441-445,449,451
 vllm_ascend/ops/bailing_moe_v3_kda.py
-  s_c3a3df07f3a649::t_86a8d959a19c91 7,17-18,54,60,95,108-136,192
+  s_c3a3df07f3a649::t_86a8d959a19c91 7,17-18,54,60,95,108-135
+  s_c3a3df07f3a649::t_d951d2a97cc02b 136,192
 vllm_ascend/ops/kda_checkpoint.py
   s_c3a3df07f3a649::t_07ee7b89421175 9-10,12,14,97-167
+tests/ut/ops/test_gdn_attn_builder.py
+  s_c3a3df07f3a649::t_395d8851404733 1346-1349,1370-1375,1379
+vllm_ascend/attention/gdn_attn_builder.py
+  s_c3a3df07f3a649::t_a657b40436176e 441-445,449,451
 ---
 {
   "schema_version": "authorship/3.0.0",
