@@ -1,0 +1,22 @@
+csrc/engram_routeb/README.md
+  s_ae878733767172::t_7aafe61c45b9c1 113-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "88b5258124fc2406b0ca54575396f96a4feeb397",
+  "prompts": {},
+  "sessions": {
+    "s_ae878733767172": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "300c0aea-1854-45c9-925a-13d1c32c978c",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7aafe61c45b9c1": 297
+  }
+}

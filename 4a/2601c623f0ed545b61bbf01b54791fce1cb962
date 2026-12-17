@@ -1,0 +1,51 @@
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/kv_transfer.py
+  s_1ca3cc9a501d06::t_bee10e94f1d916 1112,1119
+  s_1ca3cc9a501d06::t_3670ae5cce2cb0 1062-1069,1073-1078,1087
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_scheduler.py
+  s_1ca3cc9a501d06::t_c6838cc7e69041 181-194
+  s_1ca3cc9a501d06::t_78a49280e30903 879-881
+  s_1ca3cc9a501d06::t_ecf98462224908 858,860,873-878,882-886,893,933,974,980,1017,1020,1039
+  s_1ca3cc9a501d06::t_4192d665eaa33b 26
+  s_1ca3cc9a501d06::t_15d629c6f64796 1050-1051,1086,1104,1113,1121,1128
+tests/ut/distributed/ascend_store/_mock_deps.py
+  s_1ca3cc9a501d06::t_c7a60378780ab1 129-139
+  s_1ca3cc9a501d06::t_570bb622783efd 400-404
+  s_1ca3cc9a501d06::t_9de3b6de29ad55 96
+  s_1ca3cc9a501d06::t_c0edf77d3fc567 115-118
+tests/ut/distributed/ascend_store/test_metadata.py
+  s_1ca3cc9a501d06::t_3174eba020fc7d 39
+  s_1ca3cc9a501d06::t_fc3d93573bf133 605-682
+vllm_ascend/envs.py
+  s_1ca3cc9a501d06::t_4235e7eb9c826a 90-97
+tests/ut/distributed/ascend_store/test_kv_transfer.py
+  s_1ca3cc9a501d06::t_2b05774cf61b49 502-581
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/metadata.py
+  s_1ca3cc9a501d06::t_9ac35d7f64f7e6 1238-1300
+  s_1ca3cc9a501d06::t_1fbaf895db1cf5 935-952
+  s_1ca3cc9a501d06::t_e75e65f33bed27 1012
+  s_1ca3cc9a501d06::t_4b52c179194e38 968-973
+  s_1ca3cc9a501d06::t_11a1f05247f39b 1040
+  s_1ca3cc9a501d06::t_be73273aa457fe 1172-1178
+  s_1ca3cc9a501d06::t_4fce34926ba01b 1202-1208
+tests/ut/distributed/ascend_store/test_pool_scheduler.py
+  s_1ca3cc9a501d06::t_af05499af17a96 26,29,41
+  s_1ca3cc9a501d06::t_e47cfdc200225d 760-861
+  s_1ca3cc9a501d06::t_1c485fe33fe9bf 27-28,39
+  s_1ca3cc9a501d06::t_3956bf9b403a82 40,862
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4a2601c623f0ed545b61bbf01b54791fce1cb962",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

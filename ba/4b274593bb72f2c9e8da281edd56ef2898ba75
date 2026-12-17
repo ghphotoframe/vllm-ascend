@@ -1,0 +1,29 @@
+CD_long_seq_no_deploy_guian_api.aci.yml
+  s_ac61dfdb5a2949::t_82f5950f1e4deb 445-448,498-501,555-558,614-617,673-676,732-735,791-794
+CD_long_seq_no_deploy_guian.aci.yml
+  s_ac61dfdb5a2949::t_82f5950f1e4deb 461-464,512-515,567-570,624-627,681-684,738-741,795-798
+antoc/test_resolve_inference_params.py
+  s_ac61dfdb5a2949::t_99e38e19fd584c 29-31,40
+antoc/resolve_inference_params.py
+  s_ac61dfdb5a2949::t_82f5950f1e4deb 7,85-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ba4b274593bb72f2c9e8da281edd56ef2898ba75",
+  "prompts": {},
+  "sessions": {
+    "s_ac61dfdb5a2949": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f6f-798f-77a0-80c3-a3b52df100c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_82f5950f1e4deb": 16,
+    "t_99e38e19fd584c": 16
+  }
+}

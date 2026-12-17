@@ -1,0 +1,29 @@
+tests/ut/worker/v2/test_aclgraph_replay_host_path.py
+  s_1ca3cc9a501d06::t_797a703ab40c92 1-83
+vllm_ascend/worker/v2/aclgraph_utils.py
+  s_1ca3cc9a501d06::t_72cde239f5aa72 170
+  s_1ca3cc9a501d06::t_e180421087b79f 112-118,126-150,155
+  s_1ca3cc9a501d06::t_688313d2900261 191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "95c1d57e14104046169ab730889b01a91286de27",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_688313d2900261": 629,
+    "t_72cde239f5aa72": 629,
+    "t_797a703ab40c92": 629,
+    "t_e180421087b79f": 629
+  }
+}

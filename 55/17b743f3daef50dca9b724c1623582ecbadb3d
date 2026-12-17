@@ -1,0 +1,31 @@
+vllm_ascend/models/deepseek_v41/engram/shared_rdma.py
+  s_963f283fefd5c9::t_05e7279c381c95 806
+tests/ut/models/test_engram_shared_rdma.py
+  s_963f283fefd5c9::t_f49f4419f1a1f0 692,694
+  s_963f283fefd5c9::t_e5a171e851c770 238
+  s_963f283fefd5c9::t_f980ab90fdb78e 259
+  s_963f283fefd5c9::t_0fffa47f4f2ce1 1006-1009,1011-1022
+  s_963f283fefd5c9::t_362723234ac1f1 195
+  s_963f283fefd5c9::t_63ba2f17d4a37d 676,693,700,703-707,714-716,718
+  s_963f283fefd5c9::t_27276a6d97d9c3 1010
+  s_963f283fefd5c9::t_4c3da8c75cbdce 677-679,681-691,695,698
+  s_963f283fefd5c9::t_a5b4fd80af127b 680
+vllm_ascend/models/deepseek_v41/engram/shared_pool.py
+  s_963f283fefd5c9::t_4c7bcc1cbfc569 560
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5517b743f3daef50dca9b724c1623582ecbadb3d",
+  "prompts": {},
+  "sessions": {
+    "s_963f283fefd5c9": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "4f0e41ed-8473-449d-9d40-f2162b1aba7d",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

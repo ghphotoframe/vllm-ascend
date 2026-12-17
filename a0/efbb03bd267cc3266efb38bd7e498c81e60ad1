@@ -1,0 +1,51 @@
+tests/ut/distributed/ascend_store/test_pool_worker.py
+  s_480f842b4b95f0::t_e67522125ed4ba 5043-5046
+tests/ut/distributed/kv_transfer/test_owner_p2p_stage.py
+  s_480f842b4b95f0::t_0845e230bed173 215
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_480f842b4b95f0::t_0845e230bed173 896-900,909-914,1879,2022
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/transport.py
+  s_480f842b4b95f0::t_569b4ea5eb2c1c 31-33
+tests/ut/kv_offload/mooncake_v2/test_base_worker.py
+  s_480f842b4b95f0::t_be46a8decae276 960-961
+vllm_ascend/distributed/kv_transfer/utils/memfabric_transfer_engine.py
+  s_480f842b4b95f0::t_569b4ea5eb2c1c 88,238,241-252
+  s_480f842b4b95f0::t_e6889be292291a 253
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_scheduler.py
+  s_480f842b4b95f0::t_40c2b205c65efc 183-191
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_hybrid_connector.py
+  s_480f842b4b95f0::t_54d1d9b1e0400c 1303,1306-1308,1314,1319
+  s_480f842b4b95f0::t_44b33d5bdfb920 1300-1302,1304-1305,1309
+vllm_ascend/distributed/kv_transfer/utils/mooncake_transfer_engine.py
+  s_480f842b4b95f0::t_54d1d9b1e0400c 134-136,227,231-232,236-237
+  s_480f842b4b95f0::t_44b33d5bdfb920 223-224,228-230,233-235,240-245,247-254
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_worker.py
+  s_480f842b4b95f0::t_569b4ea5eb2c1c 405-408,770
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_worker.py
+  s_480f842b4b95f0::t_44b33d5bdfb920 1623-1626,2080-2082
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a0efbb03bd267cc3266efb38bd7e498c81e60ad1",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0845e230bed173": 558,
+    "t_40c2b205c65efc": 558,
+    "t_44b33d5bdfb920": 558,
+    "t_54d1d9b1e0400c": 558,
+    "t_569b4ea5eb2c1c": 558,
+    "t_be46a8decae276": 558,
+    "t_e67522125ed4ba": 558
+  }
+}

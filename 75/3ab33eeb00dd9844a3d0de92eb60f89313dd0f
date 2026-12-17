@@ -1,0 +1,25 @@
+antoc/resolve_inference_params.py
+  s_ac61dfdb5a2949::t_e3e2181e47e9b7 85-87
+antoc/test_resolve_inference_params.py
+  s_ac61dfdb5a2949::t_5bc227f7076648 31,40-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "753ab33eeb00dd9844a3d0de92eb60f89313dd0f",
+  "prompts": {},
+  "sessions": {
+    "s_ac61dfdb5a2949": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f6f-798f-77a0-80c3-a3b52df100c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5bc227f7076648": 17,
+    "t_e3e2181e47e9b7": 17
+  }
+}
