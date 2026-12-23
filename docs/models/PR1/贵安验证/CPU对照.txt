@@ -1,0 +1,10 @@
+PR1.3 BailingMoeV3ForCausalLM heads 4 cases 6 max_abs 0.0
+PR1.3 BailingMoeV3ForCausalLM heads 8 cases 6 max_abs 0.0
+PR1.3 BailingMoeV3VLForConditionalGeneration heads 8 cases 6 max_abs 0.0
+PR1.4 axes 3 buffer False max abs cos sin Q K 2.9802322387695312e-08 0.0 0.0 0.0
+PR1.4 axes 3 buffer True max abs cos sin Q K 2.9802322387695312e-08 0.0 0.0 0.0
+PR1.4 axes 1 buffer False max abs cos sin Q K 0.0 0.0 0.0 0.0
+PR1.4 axes 1 buffer True max abs cos sin Q K 0.0 0.0 0.0 0.0
+PR1.5 [(264, 'prefill')] rows 264 bytes checked 1628160 different bytes 0
+PR1.5 [(125, 'prefill'), (132, 'prefill'), (1, 'decode'), (1, 'decode'), (1, 'decode'), (4, 'decode')] rows 264 bytes checked 1628160 different bytes 0
+PR1.5 [(127, 'prefill'), (1, 'decode'), (1, 'decode'), (127, 'prefill'), (8, 'decode')] rows 264 bytes checked 1628160 different bytes 0

@@ -1,0 +1,251 @@
+{
+ "serial": [
+  {
+   "question": "81 / 9 + 5 = ? 请只写阿拉伯数字。",
+   "answer": "14",
+   "ids": [
+    16,
+    19,
+    156895
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 40,
+    "completion_tokens": 3,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "question": "选择正确的计算结果，只回答 A 或 B。\n81 / 9 + 5 = ?\nA. 13\nB. 14\n答案：",
+   "answer": "B",
+   "ids": [
+    33,
+    156895
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 57,
+    "total_tokens": 59,
+    "completion_tokens": 2,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "question": "请识别这张图的主要颜色，只回答红色或蓝色。",
+   "answer": "蓝色",
+   "ids": [
+    21166,
+    156895
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 85,
+    "total_tokens": 87,
+    "completion_tokens": 2,
+    "completion_tokens_details": null
+   }
+  }
+ ],
+ "concurrent": [
+  {
+   "question": "81 / 9 + 5 = ? 请只写阿拉伯数字。",
+   "answer": "14",
+   "ids": [
+    16,
+    19,
+    156895
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 40,
+    "completion_tokens": 3,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "question": "选择正确的计算结果，只回答 A 或 B。\n81 / 9 + 5 = ?\nA. 13\nB. 14\n答案：",
+   "answer": "B",
+   "ids": [
+    33,
+    156895
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 57,
+    "total_tokens": 59,
+    "completion_tokens": 2,
+    "completion_tokens_details": null
+   }
+  },
+  {
+   "question": "请识别这张图的主要颜色，只回答红色或蓝色。",
+   "answer": "蓝色",
+   "ids": [
+    21166,
+    156895
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 85,
+    "total_tokens": 87,
+    "completion_tokens": 2,
+    "completion_tokens_details": null
+   }
+  }
+ ],
+ "same_chat_ids": [
+  true,
+  true,
+  true
+ ],
+ "prompt_sha256": [
+  "e20aac5b893197c4a2b587e789a3d51f44a9f4da23f1f609d770c02fc36b6841",
+  "defdd04ef9aa7fceae5ff74accc8426ba60cbc259f237c4e1789cc974ca68074"
+ ],
+ "long": [
+  {
+   "ids": [
+    [
+     220,
+     22,
+     13,
+     198,
+     837,
+     19,
+     17,
+     820,
+     21913,
+     2208,
+     14741,
+     20,
+     24,
+     1239,
+     26235,
+     38890
+    ]
+   ],
+   "metrics": {
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"32.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"64.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"128.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"256.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"512.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1024.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"2048.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"4096.0\",model_name=\"auto\"}": 16.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8192.0\",model_name=\"auto\"}": 16.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16384.0\",model_name=\"auto\"}": 16.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"+Inf\",model_name=\"auto\"}": 16.0,
+    "vllm:iteration_tokens_total_count{engine=\"0\",model_name=\"auto\"}": 16.0,
+    "vllm:iteration_tokens_total_sum{engine=\"0\",model_name=\"auto\"}": 2320.0
+   }
+  },
+  {
+   "ids": [
+    [
+     7362,
+     13094,
+     482,
+     5008,
+     220,
+     19,
+     13,
+     198,
+     837,
+     19,
+     21,
+     820,
+     21913,
+     2208,
+     14741,
+     21
+    ]
+   ],
+   "metrics": {
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"32.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"64.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"128.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"256.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"512.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1024.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"2048.0\",model_name=\"auto\"}": 15.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"4096.0\",model_name=\"auto\"}": 16.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8192.0\",model_name=\"auto\"}": 16.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16384.0\",model_name=\"auto\"}": 16.0,
+    "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"+Inf\",model_name=\"auto\"}": 16.0,
+    "vllm:iteration_tokens_total_count{engine=\"0\",model_name=\"auto\"}": 16.0,
+    "vllm:iteration_tokens_total_sum{engine=\"0\",model_name=\"auto\"}": 2320.0
+   }
+  }
+ ],
+ "pair": {
+  "ids": [
+   [
+    220,
+    22,
+    13,
+    198,
+    837,
+    19,
+    17,
+    820,
+    21913,
+    2208,
+    14741,
+    20,
+    24,
+    1239,
+    26235,
+    38890
+   ],
+   [
+    7362,
+    13094,
+    482,
+    5008,
+    220,
+    19,
+    13,
+    198,
+    837,
+    19,
+    21,
+    820,
+    21913,
+    2208,
+    14741,
+    21
+   ]
+  ],
+  "metrics": {
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1.0\",model_name=\"auto\"}": 1.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8.0\",model_name=\"auto\"}": 15.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16.0\",model_name=\"auto\"}": 15.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"32.0\",model_name=\"auto\"}": 15.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"64.0\",model_name=\"auto\"}": 15.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"128.0\",model_name=\"auto\"}": 15.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"256.0\",model_name=\"auto\"}": 15.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"512.0\",model_name=\"auto\"}": 15.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"1024.0\",model_name=\"auto\"}": 15.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"2048.0\",model_name=\"auto\"}": 15.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"4096.0\",model_name=\"auto\"}": 17.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"8192.0\",model_name=\"auto\"}": 17.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"16384.0\",model_name=\"auto\"}": 17.0,
+   "vllm:iteration_tokens_total_bucket{engine=\"0\",le=\"+Inf\",model_name=\"auto\"}": 17.0,
+   "vllm:iteration_tokens_total_count{engine=\"0\",model_name=\"auto\"}": 17.0,
+   "vllm:iteration_tokens_total_sum{engine=\"0\",model_name=\"auto\"}": 4640.0
+  }
+ },
+ "same_long_ids": [
+  true,
+  true
+ ]
+}

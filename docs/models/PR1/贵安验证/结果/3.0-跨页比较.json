@@ -1,0 +1,92 @@
+{
+ "reference": "A3-30",
+ "candidate": "A2-30",
+ "reference_math": {
+  "correct": 0,
+  "answered": 0,
+  "total": 0
+ },
+ "candidate_math": {
+  "correct": 0,
+  "answered": 0,
+  "total": 0
+ },
+ "changed_answers": [],
+ "first_top1_difference": [
+  "text-255/text",
+  16,
+  3214,
+  2338
+ ],
+ "first_logprob_difference": [
+  "text-255/text",
+  1,
+  -6.028496265411377,
+  -6.001532077789307
+ ],
+ "differences": {
+  "text-255/text": {
+   "positions": 254,
+   "top1_changes": 1,
+   "first_top1_position": 16,
+   "mean_abs_logprob_delta": 0.012734561454592726,
+   "max_abs_logprob_delta": 0.5137290954589844,
+   "max_delta_position": 17,
+   "last_abs_logprob_delta": 0.0001373291015625,
+   "next_ids": [
+    38890,
+    38890
+   ],
+   "next_id_changed": false
+  },
+  "text-256/text": {
+   "positions": 255,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.014031819736256319,
+   "max_abs_logprob_delta": 0.44306373596191406,
+   "max_delta_position": 10,
+   "last_abs_logprob_delta": 0.0010700225830078125,
+   "next_ids": [
+    599,
+    599
+   ],
+   "next_id_changed": false
+  },
+  "text-257/text": {
+   "positions": 256,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.013398868963122368,
+   "max_abs_logprob_delta": 0.4969511032104492,
+   "max_delta_position": 165,
+   "last_abs_logprob_delta": 0.0007953643798828125,
+   "next_ids": [
+    16,
+    16
+   ],
+   "next_id_changed": false
+  },
+  "text-513/text": {
+   "positions": 512,
+   "top1_changes": 4,
+   "first_top1_position": 11,
+   "mean_abs_logprob_delta": 0.013285328634083271,
+   "max_abs_logprob_delta": 1.3021717071533203,
+   "max_delta_position": 473,
+   "last_abs_logprob_delta": 0.0002994537353515625,
+   "next_ids": [
+    1239,
+    1239
+   ],
+   "next_id_changed": false
+  }
+ },
+ "total": {
+  "positions": 1277,
+  "top1_changes": 5,
+  "mean_abs_logprob_delta": 0.013347604821786903,
+  "max_abs_logprob_delta": 1.3021717071533203,
+  "changed_next_ids": 0
+ }
+}

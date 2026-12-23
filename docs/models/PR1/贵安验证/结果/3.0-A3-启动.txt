@@ -1,0 +1,23 @@
+import vllm /tmp/ling-pr1/src/vllm
+import vllm_ascend /tmp/ling-pr1/src/vllm_ascend
+config.json 6c1bd3c25e8b2db7ed954bd08291fa706ab2596a16b2cbab397ca75d44979c3b
+tokenizer.json 40fb9d7d7795b8bd305aeff39ce9963f3f450915b9553f2938e009be9a1fed60
+chat_template.jinja b4ab3a1c8f748e6f874d9aea102333efe7ab82528e8ab81c2eb155851e8705c6
+24 shards 254981097642
+(EngineCore pid=5305) INFO 12-17 12:15:27 [core.py:162] Initializing a V1 LLM engine (v0.35.0rc0.dev655+g9d86a6a392) with config: model='/home/admin/model', speculative_config=None, tok
+(Worker_TP3_EP3 pid=6863) INFO 12-17 12:16:10 [interface.py:1215] Setting attention block size to 256 tokens to ensure that attention page size is >= mamba page size.
+(Worker_TP3_EP3 pid=6863) INFO 12-17 12:16:10 [model_runner.py:464] Model loading took 29.3 GiB memory and 25.758064 seconds
+(EngineCore pid=5305) INFO 12-17 12:16:59 [kv_cache_utils.py:1218] NPU KV cache size: 2,342,521 tokens, Maximum concurrency for 4,096 tokens per request: 571.90x
+(EngineCore pid=5305) INFO 12-17 12:17:08 [core.py:458] init engine (profile, create kv cache, warmup model) took 54.52 s
+INFO:     Application startup complete.
+LOADED_NAMES 6865 gate.weight 40 gate.expert_bias 40
+LOADED_NAMES 6864 gate.weight 40 gate.expert_bias 40
+LOADED_NAMES 6863 gate.weight 40 gate.expert_bias 40
+LOADED_NAMES 6860 gate.weight 40 gate.expert_bias 40
+LOADED_NAMES 6858 gate.weight 40 gate.expert_bias 40
+LOADED_NAMES 6862 gate.weight 40 gate.expert_bias 40
+LOADED_NAMES 6861 gate.weight 40 gate.expert_bias 40
+LOADED_NAMES 6859 gate.weight 40 gate.expert_bias 40
+| npu-smi 25.5.1.1                 Version: 25.5.1.1                                             |
+| 4     Ascend910           | OK            | 172.8       47                0    / 0             |
+workers=8 traceback=0 error_lines=0

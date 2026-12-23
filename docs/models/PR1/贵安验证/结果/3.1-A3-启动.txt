@@ -1,0 +1,33 @@
+import vllm /tmp/ling-pr1/src/vllm
+import vllm_ascend /tmp/ling-pr1/src/vllm_ascend
+config.json 7b31c0269d8bcdea928b1d064a7a16bfbe269e02fec0e23ac06dcc5352f73595
+quant_model_description.json 6c7ce440f9300c2a14a2faefa6f0180463b9b06cc988b3082863e4393b9e5ae4
+quant_model_weights.safetensors.index.json 2f686e06feee60ead80ab99a8e2aa13ad8ac0e0537bcf9711ec41064d8663277
+tokenizer.json 40fb9d7d7795b8bd305aeff39ce9963f3f450915b9553f2938e009be9a1fed60
+chat_template.jinja f9beb6cdd406923de4999458056f2cccd016f348ccfa588c0bdb82ee0dbce457
+84 shards 334219191576
+(EngineCore pid=36605) INFO 12-17 12:19:50 [core.py:162] Initializing a V1 LLM engine (v0.35.0rc0.dev655+g9d86a6a392) with config: model='/home/admin/draft-model', speculative_config=No
+(Worker_TP1_EP1 pid=36696) INFO 12-17 12:21:43 [interface.py:1215] Setting attention block size to 512 tokens to ensure that attention page size is >= mamba page size.
+(Worker_TP1_EP1 pid=36696) INFO 12-17 12:21:43 [model_runner.py:464] Model loading took 37.04 GiB memory and 93.471704 seconds
+(EngineCore pid=36605) INFO 12-17 12:21:55 [kv_cache_utils.py:1218] NPU KV cache size: 840,226 tokens, Maximum concurrency for 4,096 tokens per request: 205.13x
+(EngineCore pid=36605) INFO 12-17 12:22:02 [core.py:458] init engine (profile, create kv cache, warmup model) took 16.52 s
+INFO:     Application startup complete.
+GATE_COUNTS 36696 [68, 512] nonzero 0 nonfinite 0
+GATE_COUNTS 36698 [68, 512] nonzero 0 nonfinite 0
+GATE_COUNTS 36710 [68, 512] nonzero 0 nonfinite 0
+GATE_COUNTS 36708 [68, 512] nonzero 0 nonfinite 0
+GATE_COUNTS 36709 [68, 512] nonzero 0 nonfinite 0
+GATE_COUNTS 36707 [68, 512] nonzero 0 nonfinite 0
+GATE_COUNTS 36695 [68, 512] nonzero 0 nonfinite 0
+GATE_COUNTS 36706 [68, 512] nonzero 0 nonfinite 0
+LOADED_NAMES 36696 gate.weight 68 gate.expert_bias 0
+LOADED_NAMES 36698 gate.weight 68 gate.expert_bias 0
+LOADED_NAMES 36710 gate.weight 68 gate.expert_bias 0
+LOADED_NAMES 36708 gate.weight 68 gate.expert_bias 0
+LOADED_NAMES 36709 gate.weight 68 gate.expert_bias 0
+LOADED_NAMES 36707 gate.weight 68 gate.expert_bias 0
+LOADED_NAMES 36695 gate.weight 68 gate.expert_bias 0
+LOADED_NAMES 36706 gate.weight 68 gate.expert_bias 0
+| npu-smi 25.5.1.1                 Version: 25.5.1.1                                             |
+| 4     Ascend910           | OK            | 172.2       47                0    / 0             |
+workers=8 traceback=0 error_lines=0

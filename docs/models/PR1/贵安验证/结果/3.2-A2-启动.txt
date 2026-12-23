@@ -1,0 +1,17 @@
+import vllm /tmp/ling-pr1/src/vllm
+import vllm_ascend /tmp/ling-pr1/src/vllm_ascend
+config.json a647c34db3e7a563d0af94963204eef78055e361ecb8125b8bfe5a8ce43ea52e
+quant_model_description.json cc467db00f652ff454312b15b6625cd063cc14ff9517b1c2906bd33abfd7030a
+quant_model_weights.safetensors.index.json 25690a50a110ff51b7a1544c31f1ea013ec3d6e8fccf9776ee30010f0b6a5dd9
+tokenizer.json e4089d45b9ad65634649f4d15733bd7c50cff78b8e2b42dbc150f2d60bebe050
+chat_template.jinja 3f0d3cb22b37ffe44b03317f1124d531386f9983a5c7ef41f127f314596d78b5
+84 shards 335122484392
+(EngineCore pid=1771) INFO 12-17 11:54:50 [core.py:162] Initializing a V1 LLM engine (v0.35.0rc0.dev655+g9d86a6a392) with config: model='/home/admin/model', speculative_config=None, tok
+(Worker_TP5_EP5 pid=1855) INFO 12-17 11:56:18 [interface.py:1215] Setting attention block size to 512 tokens to ensure that attention page size is >= mamba page size.
+(Worker_TP5_EP5 pid=1855) INFO 12-17 11:56:18 [model_runner.py:464] Model loading took 37.09 GiB memory and 71.385466 seconds
+(EngineCore pid=1771) INFO 12-17 11:57:05 [kv_cache_utils.py:1218] NPU KV cache size: 921,053 tokens, Maximum concurrency for 4,096 tokens per request: 224.87x
+(EngineCore pid=1771) INFO 12-17 11:57:07 [core.py:458] init engine (profile, create kv cache, warmup model) took 46.18 s
+INFO:     Application startup complete.
+| npu-smi 25.0.rc1.1               Version: 25.0.rc1.1                                           |
+| 8     910B2C              | OK            | 87.7        48                0    / 0             |
+workers=8 traceback=0 error_lines=0

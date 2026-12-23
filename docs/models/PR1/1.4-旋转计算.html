@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐列计算 Ling 3.2 的旋转位置编码 · PR 1.4</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f8fa;color:#152f45;font:16px/1.63 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:30px 24px 64px}header,footer{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,4vw,34px);margin:17px 0 6px;letter-spacing:-.03em}h2{font-size:19px;margin-bottom:10px}h3{font-size:17px}a{color:#006a61;text-underline-offset:4px}
+p,footer,header{color:#465f72}header{font-weight:600;font-size:14px}p{margin:7px 0 12px}
+.wrap{display:grid;grid-template-columns:300px 1fr;gap:15px;margin:19px auto 16px}section,details{background:white;padding:20px;border:1px solid #d4e0e5;border-radius:16px;min-width:0}
+button{font:inherit;border:1px solid #d1dce4;background:#fff;color:inherit;border-radius:8px;cursor:pointer;padding:6px 3px;position:relative}
+button:focus-visible,summary:focus-visible{outline:3px solid #18777e;outline-offset:2px}
+button:hover{box-shadow:inset 0 0 0 1px #436072}button[aria-pressed=true]{box-shadow:inset 0 0 0 2px #18344a;border-color:#18344a;font-weight:750}
+#rows,#pairs{display:grid;gap:6px;grid-template-columns:repeat(3,minmax(0,1fr))}#rows button{min-height:47px;font-size:14px}
+#rows .mark{background:#f3f7fa;grid-column:1/-1;min-height:35px}
+#rows .red:before{content:"";display:inline-block;vertical-align:middle;width:14px;height:14px;border-radius:2px;background:#cc3034;margin-right:6px}
+#pairs{grid-template-columns:repeat(8,minmax(0,1fr))}#pairs button{display:grid;gap:0;padding:4px 0;font-size:15px}#pairs b{font-size:13px;font-weight:600}
+.H{color:#245d93;background:#eaf3fc;border-color:#b4cee6}.W{color:#006859;background:#e4f6ef;border-color:#b0d8cb}.T{color:#914609;background:#fff2e2;border-color:#f2ceaa}
+#location,.line{margin-top:12px;color:#284661;font-size:15px;overflow-wrap:anywhere}
+.out{margin:15px 0}#comparison code{margin-top:6px;font-size:14px}#comparison h3{font-size:16px}#comparison .calc{padding:12px 14px}.intro{font-size:15px}.flex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.calc{background:#eff6f7;border-radius:10px;overflow-wrap:anywhere;padding:14px 17px}
+.calc:first-child{background:#f0f5fa}code{font:14px/1.75 ui-monospace,Menlo,monospace;display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+.result{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}.big{font-size:25px;color:#006659;font-weight:bold;display:block}
+details{margin-top:14px}summary{cursor:pointer;font-weight:bold}table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;white-space:nowrap}th,td{border-bottom:1px solid #e2eaee;padding:6px 9px}th{color:#3a596f;background:#f3f7fa;position:sticky;top:0}tr.sel{background:#e3f5f1}.scroll{overflow:auto;max-height:460px;margin-top:12px}footer{font-size:14px;margin-top:18px}em{font-style:normal;color:#006456;font-weight:700}
+@media(max-width:820px){.wrap{grid-template-columns:1fr}.flex{grid-template-columns:1fr}#rows .mark{grid-column:auto}#rows .mark:first-child{grid-column:1/-1}#rows .mark:last-child{grid-column:2/4}#rows{max-width:420px;margin:auto}}
+@media(max-width:550px){main{padding:16px 12px 30px}section,details{padding:14px}#pairs{gap:4px}#pairs button{font-size:13px}#pairs b{font-size:12px}.calc{padding:12px}.result{grid-template-columns:1fr}}
+</style></head>
+<body><main>
+<header><a href="1.4.html#图里的位置怎样变成旋转角度">← 回到 PR 1.4</a><span>Ling 3.2 · 旋转位置编码</span></header>
+<h1>提问怎样与图里的一个区域打分</h1>
+<section class="out"><h2>① 初始化时，先为所有位置建表</h2>
+<p>Ling-3.2 的旋转宽度为 64，每两列一对，共 32 对。vLLM 用配置中的 rope_theta = 6000000 算出 32 个频率，将每个表行号 r 分别乘以这些频率，再存下各个角度的余弦和正弦。<a href="1.4.html#第一步　模型初始化时，用-rope_theta-构造正余弦表">查看建表过程</a></p>
+<code>第 j 对的频率 ω[j] = 1 / 6000000^(j/32)
+第 r 行的角度 θ[r,j] = r × ω[j]</code>
+</section>
+<h2>② 选择本批的输入行和对号</h2>
+<p>提问固定在第 11 行。先选右下角第 9 行，交替点第 0 对和第 1 对。高度和宽度都是 2，看看表里哪两列变了。再选左下角第 7 行，比较宽度从 2 变到 0 时的结果。</p>
+<div class="wrap"><section><h2>输入行号 p</h2>
+<div id="rows" role="group" aria-label="选择键所在的行"></div>
+<div id="location"></div>
+</section>
+<section><h2>Q 和 K 中的对号 j</h2>
+<p>上面是对号，下面是坐标和数值。蓝色为高度 H，绿色为宽度 W，橙色为时间 T。每一行从左到右数。</p>
+<div id="pairs" role="group" aria-label="选择一对旋转列"></div>
+<div class="line" id="axis"></div></section></div>
+<section class="out" aria-live="polite"><h2>③ 同一对数，两种查表方式</h2>
+<p class="intro">先看键 K。上游表 cos_sin_cache 有 262144 行，前 32 列是余弦，后 32 列是正弦。切换输入行或对号，比较下面两边分别查了哪些位置。</p>
+<div id="comparison" class="flex"></div>
+<div class="line" id="why"></div></section>
+<section class="out" aria-live="polite"><h2 id="heading"></h2>
+<div id="init"></div><div class="flex" id="formulas"></div>
+<div id="partial" class="line"></div></section>
+<section><h2>⑤ 比较全部 192 列算出的分数</h2>
+<p>前 128 列的点积都是 128 × 0.125 × 0.25 = 4。后 64 列把所有 32 对的结果相加。最后除以 √192，得到 softmax 之前的分数。切换对号只改变上面展开的算式。</p>
+<div id="scores" class="result" aria-live="polite"></div>
+<details><summary>逐行核对全部 32 对</summary><div class="scroll" tabindex="0"><table>
+<thead><tr><th>对号</th><th>列号</th><th>坐标</th><th>频率</th><th>K 角度</th><th>Q 角度</th><th>旋转后的 K</th><th>旋转后的 Q</th><th>本对点积</th></tr></thead><tbody id="entries"></tbody>
+</table></div></details></section>
+<p>本页按正文的假设值计算。输入有 12 行，Q 为 [12,64,192]，K 的旋转部分为 [12,1,64]，64 个头共用。普通列和旋转列的初值在各行、各头相同。这里显示第 0 个头，角度用弧度表示。页面按双精度公式复算选中的表项，显示时再舍入。实际推理直接使用预先算好的表。未加载模型权重。</p>
+<footer><a href="1.4.html#图里的位置怎样变成旋转角度">返回图文讲解</a><a href="../验证输出/PR1.4-候选/旋转计算/32pairs.csv">下载第 7 行和第 11 行的计算表</a></footer>
+</main><script>
+const $=id=>document.getElementById(id);
+const ar=(n,f)=>Array.from({length:n},(_,i)=>f(i));
+const P=[[0,1,1,1,1,1,1,1,1,1,2,3],[0,0,0,0,1,1,1,2,2,2,2,3],[0,0,1,2,0,1,2,0,1,2,2,3]];
+const names=['开始标记','左上角','上排中间','右上角','左侧中间','中心','右侧中间','左下角','下排中间','右下角','结束标记','提问'];
+const label=['时间 T','高度 H','宽度 W'], axes='THW';
+const axis=j=>j>=24?0:1+j%2, w=j=>6000000**(-j/32), a=j=>1+j/32, b=j=>(j+1)/32;
+const coord=(p,j)=>P[axis(j)][p], f=x=>x.toFixed(9).replace('-','−'), g=x=>x.toFixed(6);
+const query = new URLSearchParams(location.search);
+function initial(key,limit,fallback) {
+ const v = Number(query.get(key));
+ return query.has(key) && Number.isInteger(v) && v >= 0 && v < limit ? v : fallback;
+}
+let p=initial('p',12,7), j=initial('j',32,0);
+function xy(p,j,raw=false){
+ const t=(raw?p:coord(p,j))*w(j),c=Math.cos(t),s=Math.sin(t);
+ return [a(j)*c-b(j)*s,a(j)*s+b(j)*c];
+}
+function dot(i,raw=false){
+ const q=xy(11,i,raw),k=xy(p,i,raw);
+ return q[0]*k[0]+q[1]*k[1];
+}
+const rows=ar(12,i=>{
+ const el=document.createElement('button');
+ el.textContent=i===0||i>9?i+' · '+names[i]:'第 '+i+' 行';
+ el.className=i===0||i>9?'mark':i===3||i===7?'red':'';
+ el.setAttribute('aria-label',names[i]+' 第 '+i+' 行');el.onclick=()=>{p=i;update()};$('rows').append(el);return el;
+});
+const pairs=ar(32,i=>{
+ const el=document.createElement('button');el.className=axes[axis(i)];el.onclick=()=>{j=i;update()};$('pairs').append(el);return el;
+});
+function formula(t,name){
+ const n=coord(t,j),r=xy(t,j),theta=n*w(j);
+ return '<div class="calc"><h3>'+name+' · '+names[t]+'</h3><code>查表第 '+n+' 行，第 '+j+'、'+(32+j)+' 列\n建表时的角度\nθ = r × ω['+j+'] = '+n+' × '+f(w(j))+'\n  ≈ '+f(theta)+' 弧度\n本批读出的系数\ncos θ ≈ '+f(Math.cos(theta))+'\nsin θ ≈ '+f(Math.sin(theta))+'\n旋转后的两个值\na′ = '+a(j)+' × cos θ − '+b(j)+' × sin θ\n   ≈ '+f(r[0])+'\nb′ = '+a(j)+' × sin θ + '+b(j)+' × cos θ\n   ≈ '+f(r[1])+'</code></div>';
+}
+function lookup(p,j,ordinary) {
+ const row=ordinary?p:coord(p,j);
+ const title=ordinary?'普通 RoPE · 用序号 '+p:'百灵 M-RoPE · 用 '+axes[axis(j)]+' = '+row;
+ const c=Math.cos(row*w(j)),s=Math.sin(row*w(j));
+ return '<div class="calc" data-pos="'+row+'"><h3>'+title+'</h3><code>cos_sin_cache['+row+', '+j+'] ≈ '+f(c)+'\ncos_sin_cache['+row+', '+(32+j)+'] ≈ '+f(s)+'</code></div>';
+}
+function update(){
+ rows.forEach((el,i)=>el.setAttribute('aria-pressed',String(p===i)));
+ pairs.forEach((el,i)=>{el.innerHTML='<b>'+i+'</b><span>'+axes[axis(i)]+' '+coord(p,i)+'</span>';el.setAttribute('aria-label','第 '+i+' 对，'+label[axis(i)]+' 等于 '+coord(p,i));el.setAttribute('aria-pressed',String(j===i))});
+ $('location').innerHTML='<strong>'+names[p]+'　p = '+p+'</strong><br>P[:,'+p+'] = ('+P.map(row=>row[p]).join(', ')+')<br>对应时间 T、高度 H、宽度 W。';
+ $('axis').innerHTML='第 '+j+' 对用<strong>'+label[axis(j)]+'</strong>。键的坐标为 P['+axis(j)+','+p+'] = '+coord(p,j)+'，提问的坐标为 P['+axis(j)+',11] = 3。<br>两者都从表的第 '+j+' 列读余弦，第 '+(32+j)+' 列读正弦。';
+ $('comparison').innerHTML=lookup(p,j,true)+lookup(p,j,false);
+ const same=p===coord(p,j);
+ $('why').innerHTML='输入第 '+p+' 行的 T、H、W 分别读表的第 '+P[0][p]+'、'+P[1][p]+'、'+P[2][p]+' 行。<strong>第 '+j+' 对保留 '+axes[axis(j)]+' 的系数</strong>，旋转 k_pe['+p+',0,:] 中的第 '+(2*j)+'、'+(2*j+1)+' 列。'+(same?'这一对恰好与按序号查到的系数相同。':'相同的两列，查表行号从 '+p+' 变为 '+coord(p,j)+'。');
+ const col=128+2*j;
+ $('heading').textContent='④ 用百灵的系数旋转第 '+j+' 对，完整 Q、K 的第 '+col+'、'+(col+1)+' 列';
+ $('init').innerHTML='<p>旋转前，按正文给出的初值，两个向量在第 '+col+' 列都是 a = 1 + '+j+'/32 = '+a(j)+'，第 '+(col+1)+' 列都是 b = ('+j+'+1)/32 = '+b(j)+'。这是特意给定的相同初值，实际 Q 和 K 可以不同。</p><p>只看旋转前的键 K。跳过每个头自己的 128 列，第 '+col+'、'+(col+1)+' 列来自共享的 k_pe 第 '+(2*j)+'、'+(2*j+1)+' 列。比如 K['+p+',0,'+col+'] = k_pe['+p+',0,'+(2*j)+'] = '+a(j)+'。</p>';
+ $('axis').innerHTML+='<br>建表时算出的第 '+j+' 对频率 ω['+j+'] ≈ '+f(w(j))+'。';
+ $('formulas').innerHTML=formula(p,'键 K')+formula(11,'查询 Q');
+ $('partial').innerHTML='这两列对点积的贡献为 a′<sub>K</sub> × a′<sub>Q</sub> + b′<sub>K</sub> × b′<sub>Q</sub> ≈ <em>'+f(dot(j))+'</em>。';
+ $('scores').innerHTML=[false,true].map(raw=>{
+ const sum=ar(32,i=>dot(i,raw)).reduce((x,y)=>x+y,0);
+ return '<div class="calc"><h3>'+(raw?'按序号旋转 · 普通 RoPE':'按三轴坐标旋转 · 百灵 M-RoPE')+'</h3>点积 4 + '+g(sum)+' = '+g(sum+4)+'<span class="big">'+g((sum+4)/Math.sqrt(192))+'</span></div>';
+ }).join('');
+ $('entries').innerHTML=ar(32,i=>'<tr class="'+(i===j?'sel':'')+'">'+[i,(128+i*2)+'、'+(129+i*2),axes[axis(i)],f(w(i)),f(w(i)*coord(p,i)),f(3*w(i)),xy(p,i).map(f).join('，'),xy(11,i).map(f).join('，'),f(dot(i))].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+}
+update();
+</script></body></html>

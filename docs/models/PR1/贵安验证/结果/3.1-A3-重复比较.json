@@ -1,0 +1,306 @@
+{
+ "reference": "A3-31",
+ "candidate": "A3-31-repeat",
+ "reference_math": {
+  "correct": 8,
+  "answered": 8,
+  "total": 8
+ },
+ "candidate_math": {
+  "correct": 8,
+  "answered": 8,
+  "total": 8
+ },
+ "changed_answers": [],
+ "first_top1_difference": null,
+ "first_logprob_difference": null,
+ "differences": {
+  "text-127/text": {
+   "positions": 126,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    18,
+    18
+   ],
+   "next_id_changed": false
+  },
+  "text-128/text": {
+   "positions": 127,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    1239,
+    1239
+   ],
+   "next_id_changed": false
+  },
+  "text-129/text": {
+   "positions": 128,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    26235,
+    26235
+   ],
+   "next_id_changed": false
+  },
+  "text-257/text": {
+   "positions": 256,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    16,
+    16
+   ],
+   "next_id_changed": false
+  },
+  "math-1/A": {
+   "positions": 34,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-1/B": {
+   "positions": 34,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-2/A": {
+   "positions": 34,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-2/B": {
+   "positions": 34,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-3/A": {
+   "positions": 35,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    46340,
+    46340
+   ],
+   "next_id_changed": false
+  },
+  "math-3/B": {
+   "positions": 35,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-4/A": {
+   "positions": 35,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-4/B": {
+   "positions": 35,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-5/A": {
+   "positions": 35,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-5/B": {
+   "positions": 35,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-6/A": {
+   "positions": 36,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-6/B": {
+   "positions": 36,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-7/A": {
+   "positions": 35,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-7/B": {
+   "positions": 35,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-8/A": {
+   "positions": 37,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  },
+  "math-8/B": {
+   "positions": 37,
+   "top1_changes": 0,
+   "first_top1_position": null,
+   "mean_abs_logprob_delta": 0.0,
+   "max_abs_logprob_delta": 0.0,
+   "max_delta_position": null,
+   "last_abs_logprob_delta": 0.0,
+   "next_ids": [
+    198,
+    198
+   ],
+   "next_id_changed": false
+  }
+ },
+ "total": {
+  "positions": 1199,
+  "top1_changes": 0,
+  "mean_abs_logprob_delta": 0.0,
+  "max_abs_logprob_delta": 0.0,
+  "changed_next_ids": 0
+ }
+}

@@ -1,0 +1,788 @@
+{
+ "base_url": "http://127.0.0.1:8000",
+ "model": "auto",
+ "thinking": "off",
+ "text_only": true,
+ "video_requested": false,
+ "timeout": 180,
+ "started_unix": 1797509790.8874428,
+ "cases": {
+  "health": {
+   "status": "PASS",
+   "response": {
+    "http": 200,
+    "body": ""
+   }
+  },
+  "models": {
+   "status": "PASS",
+   "response": {
+    "object": "list",
+    "data": [
+     {
+      "id": "auto",
+      "object": "model",
+      "created": 1797509790,
+      "owned_by": "vllm",
+      "root": "/home/admin/draft-model",
+      "parent": null,
+      "max_model_len": 4096,
+      "permission": [
+       {
+        "id": "modelperm-aa0d1663f91eda74",
+        "object": "model_permission",
+        "created": 1797509790,
+        "allow_create_engine": false,
+        "allow_sampling": true,
+        "allow_logprobs": true,
+        "allow_search_indices": false,
+        "allow_view": true,
+        "allow_fine_tuning": false,
+        "organization": "*",
+        "group": null,
+        "is_blocking": false
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "A": {
+   "prompt": "17 加 25 等于几？请只写阿拉伯数字。",
+   "expected_pattern": "42[。.]?",
+   "stream": false,
+   "params": {
+    "model": "auto",
+    "temperature": 0,
+    "seed": 17,
+    "return_token_ids": true,
+    "stream": false,
+    "max_tokens": 128,
+    "chat_template_kwargs": {
+     "thinking": false,
+     "enable_thinking": false
+    }
+   },
+   "content": "42",
+   "reasoning": "",
+   "token_ids": [
+    19,
+    17,
+    156895
+   ],
+   "prompt_token_ids": [
+    157151,
+    90827,
+    157152,
+    14136,
+    5381,
+    6350,
+    928,
+    156895,
+    157151,
+    39,
+    116171,
+    157152,
+    16,
+    22,
+    42298,
+    220,
+    17,
+    20,
+    220,
+    18354,
+    1551,
+    101247,
+    1030,
+    2862,
+    43384,
+    7944,
+    311,
+    156895,
+    157151,
+    8469,
+    7342,
+    5468,
+    157152,
+    198,
+    156903,
+    156904
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 39,
+    "completion_tokens": 3,
+    "completion_tokens_details": null
+   },
+   "answer": "42",
+   "status": "PASS",
+   "note": "",
+   "seconds": 4.274
+  },
+  "B": {
+   "prompt": "103 减 37 等于几？请只写阿拉伯数字。",
+   "expected_pattern": "66[。.]?",
+   "stream": false,
+   "params": {
+    "model": "auto",
+    "temperature": 0,
+    "seed": 17,
+    "return_token_ids": true,
+    "stream": false,
+    "max_tokens": 128,
+    "chat_template_kwargs": {
+     "thinking": false,
+     "enable_thinking": false
+    }
+   },
+   "content": "66",
+   "reasoning": "",
+   "token_ids": [
+    21,
+    21,
+    156895
+   ],
+   "prompt_token_ids": [
+    157151,
+    90827,
+    157152,
+    14136,
+    5381,
+    6350,
+    928,
+    156895,
+    157151,
+    39,
+    116171,
+    157152,
+    16,
+    15,
+    18,
+    66387,
+    220,
+    18,
+    22,
+    220,
+    18354,
+    1551,
+    101247,
+    1030,
+    2862,
+    43384,
+    7944,
+    311,
+    156895,
+    157151,
+    8469,
+    7342,
+    5468,
+    157152,
+    198,
+    156903,
+    156904
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 40,
+    "completion_tokens": 3,
+    "completion_tokens_details": null
+   },
+   "answer": "66",
+   "status": "PASS",
+   "note": "",
+   "seconds": 0.4074
+  },
+  "decode": {
+   "prompt": "请依次列出从 1 到 20 的全部整数，数字之间用逗号分隔。",
+   "expected_pattern": "1[,，、\\s]+2[,，、\\s]+3[,，、\\s]+4[,，、\\s]+5[,，、\\s]+6[,，、\\s]+7[,，、\\s]+8[,，、\\s]+9[,，、\\s]+10[,，、\\s]+11[,，、\\s]+12[,，、\\s]+13[,，、\\s]+14[,，、\\s]+15[,，、\\s]+16[,，、\\s]+17[,，、\\s]+18[,，、\\s]+19[,，、\\s]+20[。.]?",
+   "stream": false,
+   "params": {
+    "model": "auto",
+    "temperature": 0,
+    "seed": 17,
+    "return_token_ids": true,
+    "stream": false,
+    "max_tokens": 128,
+    "chat_template_kwargs": {
+     "thinking": false,
+     "enable_thinking": false
+    },
+    "min_tokens": 16
+   },
+   "content": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20",
+   "reasoning": "",
+   "token_ids": [
+    16,
+    11,
+    220,
+    17,
+    11,
+    220,
+    18,
+    11,
+    220,
+    19,
+    11,
+    220,
+    20,
+    11,
+    220,
+    21,
+    11,
+    220,
+    22,
+    11,
+    220,
+    23,
+    11,
+    220,
+    24,
+    11,
+    220,
+    16,
+    15,
+    11,
+    220,
+    16,
+    16,
+    11,
+    220,
+    16,
+    17,
+    11,
+    220,
+    16,
+    18,
+    11,
+    220,
+    16,
+    19,
+    11,
+    220,
+    16,
+    20,
+    11,
+    220,
+    16,
+    21,
+    11,
+    220,
+    16,
+    22,
+    11,
+    220,
+    16,
+    23,
+    11,
+    220,
+    16,
+    24,
+    11,
+    220,
+    17,
+    15,
+    156895
+   ],
+   "prompt_token_ids": [
+    157151,
+    90827,
+    157152,
+    14136,
+    5381,
+    6350,
+    928,
+    156895,
+    157151,
+    39,
+    116171,
+    157152,
+    2013,
+    23274,
+    55906,
+    1079,
+    220,
+    16,
+    37463,
+    220,
+    17,
+    15,
+    10382,
+    6047,
+    41498,
+    104649,
+    3593,
+    594,
+    24106,
+    1938,
+    55332,
+    311,
+    156895,
+    157151,
+    8469,
+    7342,
+    5468,
+    157152,
+    198,
+    156903,
+    156904
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 41,
+    "total_tokens": 111,
+    "completion_tokens": 70,
+    "completion_tokens_details": null
+   },
+   "answer": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20",
+   "status": "PASS",
+   "note": "",
+   "seconds": 9.5688
+  },
+  "stream_A": {
+   "prompt": "17 加 25 等于几？请只写阿拉伯数字。",
+   "expected_pattern": "42[。.]?",
+   "stream": true,
+   "params": {
+    "model": "auto",
+    "temperature": 0,
+    "seed": 17,
+    "return_token_ids": true,
+    "stream": true,
+    "max_tokens": 128,
+    "chat_template_kwargs": {
+     "thinking": false,
+     "enable_thinking": false
+    },
+    "stream_options": {
+     "include_usage": true
+    }
+   },
+   "content": "42",
+   "reasoning": "",
+   "token_ids": [
+    19,
+    17,
+    156895
+   ],
+   "prompt_token_ids": [
+    157151,
+    90827,
+    157152,
+    14136,
+    5381,
+    6350,
+    928,
+    156895,
+    157151,
+    39,
+    116171,
+    157152,
+    16,
+    22,
+    42298,
+    220,
+    17,
+    20,
+    220,
+    18354,
+    1551,
+    101247,
+    1030,
+    2862,
+    43384,
+    7944,
+    311,
+    156895,
+    157151,
+    8469,
+    7342,
+    5468,
+    157152,
+    198,
+    156903,
+    156904
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 39,
+    "completion_tokens": 3
+   },
+   "events": [
+    {
+     "id": "chatcmpl-94603f1c77cfba3d",
+     "object": "chat.completion.chunk",
+     "created": 1797509805,
+     "model": "auto",
+     "choices": [
+      {
+       "index": 0,
+       "delta": {
+        "role": "assistant",
+        "content": ""
+       },
+       "logprobs": null,
+       "finish_reason": null
+      }
+     ],
+     "prompt_token_ids": [
+      157151,
+      90827,
+      157152,
+      14136,
+      5381,
+      6350,
+      928,
+      156895,
+      157151,
+      39,
+      116171,
+      157152,
+      16,
+      22,
+      42298,
+      220,
+      17,
+      20,
+      220,
+      18354,
+      1551,
+      101247,
+      1030,
+      2862,
+      43384,
+      7944,
+      311,
+      156895,
+      157151,
+      8469,
+      7342,
+      5468,
+      157152,
+      198,
+      156903,
+      156904
+     ],
+     "prompt_text": null
+    },
+    {
+     "id": "chatcmpl-94603f1c77cfba3d",
+     "object": "chat.completion.chunk",
+     "created": 1797509805,
+     "model": "auto",
+     "choices": [
+      {
+       "index": 0,
+       "delta": {
+        "content": "4"
+       },
+       "logprobs": null,
+       "finish_reason": null,
+       "token_ids": [
+        19
+       ]
+      }
+     ],
+     "kv_transfer_params": null
+    },
+    {
+     "id": "chatcmpl-94603f1c77cfba3d",
+     "object": "chat.completion.chunk",
+     "created": 1797509805,
+     "model": "auto",
+     "choices": [
+      {
+       "index": 0,
+       "delta": {
+        "content": "2"
+       },
+       "logprobs": null,
+       "finish_reason": null,
+       "token_ids": [
+        17
+       ]
+      }
+     ],
+     "kv_transfer_params": null
+    },
+    {
+     "id": "chatcmpl-94603f1c77cfba3d",
+     "object": "chat.completion.chunk",
+     "created": 1797509805,
+     "model": "auto",
+     "choices": [
+      {
+       "index": 0,
+       "delta": {
+        "content": ""
+       },
+       "logprobs": null,
+       "finish_reason": "stop",
+       "stop_reason": null,
+       "token_ids": [
+        156895
+       ],
+       "weight_versions": null
+      }
+     ],
+     "kv_transfer_params": null
+    },
+    {
+     "id": "chatcmpl-94603f1c77cfba3d",
+     "object": "chat.completion.chunk",
+     "created": 1797509805,
+     "model": "auto",
+     "choices": [],
+     "usage": {
+      "prompt_tokens": 36,
+      "total_tokens": 39,
+      "completion_tokens": 3
+     },
+     "system_fingerprint": "vllm-0.35.0rc0.dev655+g9d86a6a392-tp8-ep-afc643f1"
+    }
+   ],
+   "answer": "42",
+   "reference": "A",
+   "status": "PASS",
+   "note": "",
+   "seconds": 0.5148
+  },
+  "concurrent_A": {
+   "prompt": "17 加 25 等于几？请只写阿拉伯数字。",
+   "expected_pattern": "42[。.]?",
+   "stream": false,
+   "params": {
+    "model": "auto",
+    "temperature": 0,
+    "seed": 17,
+    "return_token_ids": true,
+    "stream": false,
+    "max_tokens": 128,
+    "chat_template_kwargs": {
+     "thinking": false,
+     "enable_thinking": false
+    }
+   },
+   "content": "42",
+   "reasoning": "",
+   "token_ids": [
+    19,
+    17,
+    156895
+   ],
+   "prompt_token_ids": [
+    157151,
+    90827,
+    157152,
+    14136,
+    5381,
+    6350,
+    928,
+    156895,
+    157151,
+    39,
+    116171,
+    157152,
+    16,
+    22,
+    42298,
+    220,
+    17,
+    20,
+    220,
+    18354,
+    1551,
+    101247,
+    1030,
+    2862,
+    43384,
+    7944,
+    311,
+    156895,
+    157151,
+    8469,
+    7342,
+    5468,
+    157152,
+    198,
+    156903,
+    156904
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 39,
+    "completion_tokens": 3,
+    "completion_tokens_details": null
+   },
+   "answer": "42",
+   "reference": "A",
+   "status": "PASS",
+   "note": "",
+   "seconds": 0.497
+  },
+  "concurrent_B": {
+   "prompt": "103 减 37 等于几？请只写阿拉伯数字。",
+   "expected_pattern": "66[。.]?",
+   "stream": false,
+   "params": {
+    "model": "auto",
+    "temperature": 0,
+    "seed": 17,
+    "return_token_ids": true,
+    "stream": false,
+    "max_tokens": 128,
+    "chat_template_kwargs": {
+     "thinking": false,
+     "enable_thinking": false
+    }
+   },
+   "content": "66",
+   "reasoning": "",
+   "token_ids": [
+    21,
+    21,
+    156895
+   ],
+   "prompt_token_ids": [
+    157151,
+    90827,
+    157152,
+    14136,
+    5381,
+    6350,
+    928,
+    156895,
+    157151,
+    39,
+    116171,
+    157152,
+    16,
+    15,
+    18,
+    66387,
+    220,
+    18,
+    22,
+    220,
+    18354,
+    1551,
+    101247,
+    1030,
+    2862,
+    43384,
+    7944,
+    311,
+    156895,
+    157151,
+    8469,
+    7342,
+    5468,
+    157152,
+    198,
+    156903,
+    156904
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 37,
+    "total_tokens": 40,
+    "completion_tokens": 3,
+    "completion_tokens_details": null
+   },
+   "answer": "66",
+   "reference": "B",
+   "status": "PASS",
+   "note": "",
+   "seconds": 0.6349
+  },
+  "repeat_A": {
+   "prompt": "17 加 25 等于几？请只写阿拉伯数字。",
+   "expected_pattern": "42[。.]?",
+   "stream": false,
+   "params": {
+    "model": "auto",
+    "temperature": 0,
+    "seed": 17,
+    "return_token_ids": true,
+    "stream": false,
+    "max_tokens": 128,
+    "chat_template_kwargs": {
+     "thinking": false,
+     "enable_thinking": false
+    }
+   },
+   "content": "42",
+   "reasoning": "",
+   "token_ids": [
+    19,
+    17,
+    156895
+   ],
+   "prompt_token_ids": [
+    157151,
+    90827,
+    157152,
+    14136,
+    5381,
+    6350,
+    928,
+    156895,
+    157151,
+    39,
+    116171,
+    157152,
+    16,
+    22,
+    42298,
+    220,
+    17,
+    20,
+    220,
+    18354,
+    1551,
+    101247,
+    1030,
+    2862,
+    43384,
+    7944,
+    311,
+    156895,
+    157151,
+    8469,
+    7342,
+    5468,
+    157152,
+    198,
+    156903,
+    156904
+   ],
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 36,
+    "total_tokens": 39,
+    "completion_tokens": 3,
+    "completion_tokens_details": null
+   },
+   "answer": "42",
+   "reference": "A",
+   "status": "PASS",
+   "note": "",
+   "seconds": 0.4411
+  },
+  "health_after": {
+   "status": "PASS",
+   "response": {
+    "http": 200,
+    "body": ""
+   }
+  }
+ },
+ "counts": {
+  "PASS": 10,
+  "REVIEW": 0,
+  "FAIL": 0
+ }
+}

@@ -1,0 +1,41 @@
+imported /tmp/ling-pr1/base/vllm_ascend/utils.py before False
+  File "/tmp/ling-pr1/src/vllm/model_executor/models/bailing_moe_linear.py", line 32, in <module>
+  File "/tmp/ling-pr1/src/vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py", line 34, in <module>
+    from vllm.third_party.flash_linear_attention.ops.layernorm_guard import (
+    from .chunk import chunk_gated_delta_rule
+  File "/tmp/ling-pr1/src/vllm/third_party/flash_linear_attention/ops/utils.py", line 210, in check_shared_mem
+  File "/tmp/ling-pr1/src/vllm/third_party/flash_linear_attention/ops/utils.py", line 177, in get_all_max_shared_mem
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/triton/backends/ascend/driver.py", line 174, in get_device_core
+    device = torch.npu.current_device()
+    torch_npu.npu._lazy_init()
+after True kda None
+selected 1 initialized True
+
+imported /tmp/ling-pr1/src/vllm_ascend/utils.py before False
+  File "/tmp/ling-pr1/src/vllm/model_executor/models/bailing_moe_linear.py", line 32, in <module>
+  File "/tmp/ling-pr1/src/vllm/model_executor/layers/mamba/linear/bailing_linear_attn.py", line 34, in <module>
+    from vllm.third_party.flash_linear_attention.ops.layernorm_guard import (
+    from .chunk import chunk_gated_delta_rule
+  File "/tmp/ling-pr1/src/vllm/third_party/flash_linear_attention/ops/utils.py", line 210, in check_shared_mem
+  File "/tmp/ling-pr1/src/vllm/third_party/flash_linear_attention/ops/utils.py", line 177, in get_all_max_shared_mem
+  File "/usr/local/python3.12.13/lib/python3.12/site-packages/triton/backends/ascend/driver.py", line 174, in get_device_core
+    device = torch.npu.current_device()
+    torch_npu.npu._lazy_init()
+after True kda <class 'vllm_ascend.ops.bailing_moe_v3_kda.AscendBailingMoeV3KimiDeltaAttention'>
+selected 1 initialized True
+
+using /tmp/ling-pr1/base/vllm_ascend/utils.py
+device_check before False pid 3858 []
+device_check registered True pid 3858 []
+device_check selected True pid 3858 ['| 4       1                 | 3858          | python                   | 105                     |']
+selected logical id 1
+using /tmp/ling-pr1/src/vllm_ascend/utils.py
+device_check before False pid 5662 []
+device_check registered True pid 5662 []
+device_check selected True pid 5662 ['| 4       1                 | 5662          | python                   | 105                     |']
+selected logical id 1
+
+test_bailing_prefill_skips_empty_rows
+1 passed, 4 warnings in 9.50s
+test_copy_conv_state.py
+30 passed, 4 warnings in 24.54s

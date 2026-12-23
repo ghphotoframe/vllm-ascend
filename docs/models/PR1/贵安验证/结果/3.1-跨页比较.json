@@ -1,0 +1,92 @@
+{
+ "reference": "A3-31",
+ "candidate": "A2-31",
+ "reference_math": {
+  "correct": 0,
+  "answered": 0,
+  "total": 0
+ },
+ "candidate_math": {
+  "correct": 0,
+  "answered": 0,
+  "total": 0
+ },
+ "changed_answers": [],
+ "first_top1_difference": [
+  "text-511/text",
+  6,
+  27278,
+  20
+ ],
+ "first_logprob_difference": [
+  "text-511/text",
+  1,
+  -2.9376087188720703,
+  -2.8500242233276367
+ ],
+ "differences": {
+  "text-511/text": {
+   "positions": 510,
+   "top1_changes": 4,
+   "first_top1_position": 6,
+   "mean_abs_logprob_delta": 0.01658484141031901,
+   "max_abs_logprob_delta": 1.1713104248046875,
+   "max_delta_position": 24,
+   "last_abs_logprob_delta": 1.33514404296875e-05,
+   "next_ids": [
+    18,
+    18
+   ],
+   "next_id_changed": false
+  },
+  "text-512/text": {
+   "positions": 511,
+   "top1_changes": 3,
+   "first_top1_position": 16,
+   "mean_abs_logprob_delta": 0.018595906386403422,
+   "max_abs_logprob_delta": 1.6070795059204102,
+   "max_delta_position": 24,
+   "last_abs_logprob_delta": 0.001087188720703125,
+   "next_ids": [
+    23,
+    23
+   ],
+   "next_id_changed": false
+  },
+  "text-513/text": {
+   "positions": 512,
+   "top1_changes": 6,
+   "first_top1_position": 5,
+   "mean_abs_logprob_delta": 0.020344297401607037,
+   "max_abs_logprob_delta": 2.066269874572754,
+   "max_delta_position": 4,
+   "last_abs_logprob_delta": 1.71661376953125e-05,
+   "next_ids": [
+    1239,
+    1239
+   ],
+   "next_id_changed": false
+  },
+  "text-1025/text": {
+   "positions": 1024,
+   "top1_changes": 5,
+   "first_top1_position": 6,
+   "mean_abs_logprob_delta": 0.01107373833656311,
+   "max_abs_logprob_delta": 1.7834701538085938,
+   "max_delta_position": 4,
+   "last_abs_logprob_delta": 0.05348396301269531,
+   "next_ids": [
+    19,
+    19
+   ],
+   "next_id_changed": false
+  }
+ },
+ "total": {
+  "positions": 2557,
+  "top1_changes": 18,
+  "mean_abs_logprob_delta": 0.015532485572537455,
+  "max_abs_logprob_delta": 2.066269874572754,
+  "changed_next_ids": 0
+ }
+}
