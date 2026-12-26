@@ -1,0 +1,77 @@
+docs/source/developer_guide/Design_Documents/disaggregated_prefill.md
+  s_824b5184a67d56::t_8e45f718525f5e 139-190,194-196
+release_notes/fragments/1491.yaml
+  s_824b5184a67d56::t_4bf8488cd37f04 19-25
+tests/ut/kv_offload/mooncake_v2/test_a2_a5_push.py
+  s_824b5184a67d56::t_89ef905f375bfd 30,122,158,168,283,326,343-345,992
+tests/ut/kv_offload/mooncake_v2/test_conversion_routes.py
+  s_824b5184a67d56::t_2397e6845806d1 1-207
+tests/ut/kv_offload/mooncake_v2/test_joint_pd.py
+  s_824b5184a67d56::t_e7b3e7f9ed052f 98-100,273-275
+tests/ut/kv_offload/mooncake_v2/test_pull_ranges.py
+  s_824b5184a67d56::t_5691ec3da91867 176-178
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_824b5184a67d56::t_1a062fa6dd1f1d 57-59,83-87,127-128,296-298,310-314,390,554,556,565,574-576,669-671,675,679,696-705,714,723
+tests/ut/kv_offload/test_d2rh_pp_inheritance.py
+  s_824b5184a67d56::t_539dbfebc73805 49-50
+tests/ut/kv_offload/test_dspark_resident_kv.py
+  s_824b5184a67d56::t_155ef32018c203 67
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_824b5184a67d56::t_f9c9dad33850bc 52-55
+vllm_ascend/distributed/kv_transfer/kv_p2p/final_prefill.py
+  s_824b5184a67d56::t_3ca11e2006715d 14,31-39,230-258,337-339,341,445-450,496
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/a2_a5_push.py
+  s_824b5184a67d56::t_1c2e6fd3e748d8 28-29,359,375,487,505,586,588,595-598,736,739-747
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_worker.py
+  s_824b5184a67d56::t_8b660c3bb09855 398,649-650
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_824b5184a67d56::t_f031873977833d 463,466,468-473
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v4.py
+  s_824b5184a67d56::t_177a85a3407ba9 1-204
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v41.py
+  s_824b5184a67d56::t_a94a12d810165e 9-20,25-45,47-50,52-54,57,111,146
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/glm_codecs.py
+  s_824b5184a67d56::t_f8adc9932e5a68 1-36
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/glm_export.py
+  s_824b5184a67d56::t_a36a1c29d4ebdb 8,19-22,24
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/layout.py
+  s_824b5184a67d56::t_be95f5d49f04e0 3,22,104-111
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/plan.py
+  s_824b5184a67d56::t_28aea62e6ef062 123
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/pull.py
+  s_824b5184a67d56::t_c5dd2d9f12354e 22-24,51
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_plan.py
+  s_824b5184a67d56::t_f011758a672019 87
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/registry.py
+  s_824b5184a67d56::t_dc7ee6b1dd1a0c 2,4,6,8-31,50,55-68,75-76,78,82-83,89,94-99,101-105,109-122,125-126,128,132-138,141-144,146-187,194-196
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/rows.py
+  s_824b5184a67d56::t_af111c0e6b0721 1-40
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/staging.py
+  s_824b5184a67d56::t_1ed66e0551cb9d 14,94-95,109,111,122,138-139
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/transport.py
+  s_824b5184a67d56::t_daa609e19526ea 12,17,28-31,66,68-70,77-84,86,91
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/host_tcp.py
+  s_824b5184a67d56::t_e1529ec7f05d89 55,61,115,117-119,168-172,176
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_connector.py
+  s_824b5184a67d56::t_9366395ed6a01f 2992-2994
+vllm_ascend/distributed/kv_transfer/pd_config.py
+  s_824b5184a67d56::t_27d15e4c7c3c71 21-22,45-46,52-56
+vllm_ascend/platform.py
+  s_824b5184a67d56::t_8afe8194cd0640 1106-1116,1123,1128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "92b33553c62a5f198cb3d567746abb045d962871",
+  "prompts": {},
+  "sessions": {
+    "s_824b5184a67d56": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "401597e7-edd8-47aa-b80e-737138b9e98e",
+        "model": "glink/GLM-5.3:glink_domestic"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+tests/ut/ops/test_kda_checkpoint.py
+  s_c3a3df07f3a649::t_86eff749b5b35f 1-57
+vllm_ascend/ops/kda_checkpoint.py
+  s_c3a3df07f3a649::t_897becec1de862 1-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c1ac1652311e7a8e47db021f4a22a0ee888706c2",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

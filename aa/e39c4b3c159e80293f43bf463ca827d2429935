@@ -1,0 +1,16 @@
+vllm_ascend/ops/fused_moe/prepare_finalize.py
+  h_7d8f0cc284521e 20,707-708,716-719
+vllm_ascend/trace_1p.py
+  h_7d8f0cc284521e 47-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "aae39c4b3c159e80293f43bf463ca827d2429935",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

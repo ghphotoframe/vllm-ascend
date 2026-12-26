@@ -1,0 +1,29 @@
+docs/source/tutorials/features/pd_disaggregation_mooncake_multi_node.md
+  s_aa796f8ae80904::t_71c54a41a12f08 515-568
+tests/ut/kv_offload/test_a2_a5_decode_store_cpu.py
+  s_aa796f8ae80904::t_81830ca4d75255 1-146
+vllm_ascend/distributed/kv_transfer/__init__.py
+  s_aa796f8ae80904::t_9e54442c539d7b 108-113
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_aa796f8ae80904::t_a8e5de186462fc 131-141,182-187
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/a2_a5.py
+  s_aa796f8ae80904::t_0135e7b82c6edd 27-28,30,32,36,40,127-167
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/decode_store.py
+  s_aa796f8ae80904::t_2a3ae34b60a252 1-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "40769e56aa620d62fbf1be62e9d784da27b5eca9",
+  "prompts": {},
+  "sessions": {
+    "s_aa796f8ae80904": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2851e-207e-74a0-a269-d6fad52ad75d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

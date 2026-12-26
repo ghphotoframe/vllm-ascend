@@ -1,0 +1,25 @@
+tests/ut/attention/test_mla_prolog_v3_route.py
+  s_c3a3df07f3a649::t_18ec5fc269d097 124,261,1515,1517,1520,1526-1560,1571,1573-1575,1593-1595,1611-1616,1623-1632,1635-1636,1638-1639,1680,1696-1710,1731-1735,1742,1744,1748,1753-1754
+tests/ut/attention/test_mla_v1.py
+  s_c3a3df07f3a649::t_8258cb854c6453 205,315-316,365-366,543,623,3767
+tests/ut/attention/test_quant_flashmla_writer_workspace.py
+  s_c3a3df07f3a649::t_aa9e13f7491ac9 119
+vllm_ascend/attention/mla_v1.py
+  s_c3a3df07f3a649::t_e37168ff21844e 2084,2226-2244,2247,2251,2253-2255,2262,2278-2280,3082
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "700ecc813465587e502d810c74917e076f73ac4a",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

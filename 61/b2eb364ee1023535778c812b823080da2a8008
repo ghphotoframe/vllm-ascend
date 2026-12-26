@@ -1,0 +1,89 @@
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_14c93d0b67ccde::t_dcacdfa62d3743 650,654,660-661,664-668,671-672,674,678,680-681,685-705,708,710,712-713,715,719,722,725-728,730-733,735,737-745
+  s_14c93d0b67ccde::t_9290c688de0e51 10-11,14,97-105,111,114-119,185-191,243-251
+  s_14c93d0b67ccde::t_383afec039b3cb 649,651-653,655-659,662-663,669-670,673,675-677,679,682-684,706-707,709,711,714,716-718,720-721,723-724,729,734,736,746-747
+  s_14c93d0b67ccde::t_199123ab0c04b7 120-122,152,160,170,172,174-176,226,238-242,322-327,342,351-352,374-394,398,404-408,411-412,415-422,427-442,446,453-455,476,478,484-492,496-497,499,502,504-512,517-527,529-548,550,553-556,558,560-562,565-569,571,573-574,577-578,582,585-587,589,591-593,597-599,601,604-607,610-611,613,616,622,626,629-630,633,639,641-647
+  s_14c93d0b67ccde::t_a4135e5200233c 399-403,409-410,413-414,423-426,443-445,447-452,456-475,477,479-483,493-495,498,500-501,503,513-516,528,549,551-552,557,559,563-564,570,572,575-576,579-581,583-584,588,590,594-596,600,602-603,608-609,612,614-615,617-621,623-625,627-628,631-632,638,640,648
+  s_14c93d0b67ccde::t_dc3b1263e96dcc 748-797
+  s_14c93d0b67ccde::t_76ca2863c91a8a 7,634-637
+  s_14c93d0b67ccde::t_1f045df4223814 192,195,197,200,252,798-804
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/plan.py
+  s_14c93d0b67ccde::t_9864c975a08693 1-13,15-27,64-111
+  s_14c93d0b67ccde::t_8beed4c850ac8b 14,28-41,44-46,51-59,63
+  s_14c93d0b67ccde::t_199123ab0c04b7 42-43,47-50,60-62
+tests/ut/kv_offload/mooncake_v2/test_v2_dispatch_cpu.py
+  s_14c93d0b67ccde::t_7b986dcc13efe9 47-48
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/a2_a5.py
+  s_14c93d0b67ccde::t_199123ab0c04b7 24-27,131-133,146-154,158-165,194-197,202-207
+  s_14c93d0b67ccde::t_7b986dcc13efe9 15-17,19-23,28,100,103-104,124-125,135,193,208-209,230-231,240-242
+  s_14c93d0b67ccde::t_8beed4c850ac8b 18,99,145,155-157,166,198-201
+  s_14c93d0b67ccde::t_cde354f24d32ce 243,245
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v41.py
+  s_14c93d0b67ccde::t_565b9f2de4b3d6 1-45
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/staging.py
+  s_14c93d0b67ccde::t_8beed4c850ac8b 1-33,35-42,45-57,63-91
+  s_14c93d0b67ccde::t_76ca2863c91a8a 34,43-44,58-62
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/__init__.py
+  s_14c93d0b67ccde::t_b265cdc7947d4e 1-3
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_14c93d0b67ccde::t_199123ab0c04b7 67-70
+  s_14c93d0b67ccde::t_7b986dcc13efe9 84
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/layout.py
+  s_14c93d0b67ccde::t_db83e53dcde094 1-31,42-59,61-62,71-77,82-105,107-133,140,144-169,174,177-178
+  s_14c93d0b67ccde::t_199123ab0c04b7 32-41,63-68,79-81,106,134-139,141-143,170-173,175-176
+  s_14c93d0b67ccde::t_19a8cb73c4990a 60,69-70,78
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_14c93d0b67ccde::t_8beed4c850ac8b 267-268,313-314
+  s_14c93d0b67ccde::t_199123ab0c04b7 78-80
+  s_14c93d0b67ccde::t_7b986dcc13efe9 77,81-83,382
+tests/ut/kv_offload/mooncake_v2/test_connector.py
+  s_14c93d0b67ccde::t_956373d8e3c1c3 15,134,160-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "61b2eb364ee1023535778c812b823080da2a8008",
+  "prompts": {},
+  "sessions": {
+    "s_14c93d0b67ccde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28916-7133-7692-9133-acfa32fcdb69",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_042ee7d9ded7e2": 11,
+    "t_0f22ea5caef206": 11,
+    "t_199123ab0c04b7": 7,
+    "t_1d6ba030e20d84": 10,
+    "t_1d88756d2aed95": 10,
+    "t_383afec039b3cb": 7,
+    "t_4caec79d3358e5": 11,
+    "t_565b9f2de4b3d6": 7,
+    "t_5e383f390ec101": 14,
+    "t_6519accf0acd48": 14,
+    "t_69b4d41b2ef421": 11,
+    "t_767e603a7c287b": 11,
+    "t_76ca2863c91a8a": 7,
+    "t_7b986dcc13efe9": 7,
+    "t_8beed4c850ac8b": 7,
+    "t_9290c688de0e51": 7,
+    "t_9422065310cc78": 10,
+    "t_9864c975a08693": 7,
+    "t_996264d20c944e": 11,
+    "t_a4135e5200233c": 7,
+    "t_b265cdc7947d4e": 7,
+    "t_b2a9c12a39ee7f": 10,
+    "t_bfe6c29fbda2c9": 14,
+    "t_d19a0663231e93": 10,
+    "t_db83e53dcde094": 7,
+    "t_dc3b1263e96dcc": 7,
+    "t_dcacdfa62d3743": 7,
+    "t_e3e8334ad5ce66": 11,
+    "t_f2d3c93273dea2": 12,
+    "t_fda1b82a78e06f": 10
+  }
+}

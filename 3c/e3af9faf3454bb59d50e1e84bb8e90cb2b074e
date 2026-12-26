@@ -1,0 +1,25 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/slot_control.py
+  s_806c754fa7d3cb::t_04c6673c4c8050 1-89,93-101,103-108,110,112-113,115-117,119-121,123,126-134,138-149,152,160-174
+  s_806c754fa7d3cb::t_641042bd8aec46 90-92,102,109,111,114,118,122,124-125,135-137,150-151,153-159
+tests/ut/kv_offload/mooncake_v2/test_slot_control.py
+  s_806c754fa7d3cb::t_c260951d474df5 1-304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "3ce3af9faf3454bb59d50e1e84bb8e90cb2b074e",
+  "prompts": {},
+  "sessions": {
+    "s_806c754fa7d3cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298d8-e4e5-7710-8a4d-8227ff2b4b5f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_04c6673c4c8050": 32
+  }
+}

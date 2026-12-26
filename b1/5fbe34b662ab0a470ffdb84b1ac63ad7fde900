@@ -1,0 +1,22 @@
+docs/source/tutorials/features/pd_disaggregation_mooncake_multi_node.md
+  s_806c754fa7d3cb::t_26f1205797c400 559
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "b15fbe34b662ab0a470ffdb84b1ac63ad7fde900",
+  "prompts": {},
+  "sessions": {
+    "s_806c754fa7d3cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298d8-e4e5-7710-8a4d-8227ff2b4b5f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_26f1205797c400": 27
+  }
+}

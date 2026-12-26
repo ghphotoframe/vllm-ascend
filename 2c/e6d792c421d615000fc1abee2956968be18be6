@@ -1,0 +1,91 @@
+tests/ut/test_platform.py
+  s_be6baa0f4c2999::t_8d2bc62eb6397b 3258-3264
+  h_7d8f0cc284521e 3258-3264
+vllm_ascend/distributed/eplb/eplb_state.py
+  h_7d8f0cc284521e 219-222,226
+docs/source/user_guide/configuration/additional_config.md
+  h_7d8f0cc284521e 47,48,48-49,203
+  s_be6baa0f4c2999::t_6a2809c750b8ff 47
+  s_be6baa0f4c2999::t_f6a9310059e790 49,203
+  s_be6baa0f4c2999::t_92a227644b47f2 45-46
+vllm_ascend/ops/fused_moe/routed_experts.py
+  h_7d8f0cc284521e 577-592,599,604-607,741-771,782-791,786-793,798-800,803-809
+  s_be6baa0f4c2999::t_96b3b5e0013828 577-592,604-607,725,741-781,741-771,786-792,792,804,809
+  s_be6baa0f4c2999::t_4c31681b67b6c8 793-795,801-803
+  s_be6baa0f4c2999::t_c73e37c59475e4 805-807
+  h_7d8f0cc284521e 53,442,796-800,808-809,846,870
+vllm_ascend/platform.py
+  h_7d8f0cc284521e 117,117-126,126,205-207
+  s_be6baa0f4c2999::t_8d2bc62eb6397b 205-207
+  s_be6baa0f4c2999::t_31517eca897795 118-125
+vllm_ascend/ops/triton/compressor/compressor_triton.py
+  s_be6baa0f4c2999::t_c93993d559a3bd 100,120,233,285,335,373,398-399,582,605,708,722,742,771-780,790-791,818,842
+  h_7d8f0cc284521e 100,120,233,285,335,373,398-399,582,605,771-780,790-791,818,842
+vllm_ascend/ascend_config.py
+  s_be6baa0f4c2999::t_d67f7f852bc212 747
+  s_be6baa0f4c2999::t_50b55ff6f95622 302,312-313
+  h_7d8f0cc284521e 302-303,303,310-311,310-313,747
+  h_7d8f0cc284521e 696-698
+vllm_ascend/models/deepseek_v41/model.py
+  s_be6baa0f4c2999::t_0d1ccf892b2f1b 1450-1458,1450-1451,1452,1454,1456-1458,1557-1565
+  h_7d8f0cc284521e 126,1450-1451,1452,1454,1456-1458,1557-1565
+docs/source/tutorials/models/dsv41_a2_prefill/README.md
+  h_7d8f0cc284521e 1-103
+docs/source/tutorials/models/dsv41_a2_prefill/balanced.json
+  h_7d8f0cc284521e 1
+docs/source/tutorials/models/dsv41_a2_prefill/kvpool.json
+  h_7d8f0cc284521e 1-9
+docs/source/tutorials/models/dsv41_a2_prefill/start-p.sh
+  h_7d8f0cc284521e 1-111
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_compressor_triton.py
+  h_7d8f0cc284521e 96,98,104-106,158-159
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_engram_gate.py
+  h_7d8f0cc284521e 191-218
+tests/ut/models/test_engram.py
+  h_7d8f0cc284521e 29,732-774
+tests/ut/ops/test_prepare_finalize.py
+  h_7d8f0cc284521e 528-567
+tests/ut/ops/test_routed_experts.py
+  h_7d8f0cc284521e 444-510
+tests/ut/ops/test_token_dispatcher.py
+  h_7d8f0cc284521e 1357-1395
+vllm_ascend/models/deepseek_v41/engram/common.py
+  h_7d8f0cc284521e 16-18,106-116,132-202,237-242,246-247
+vllm_ascend/ops/fused_moe/dataclass/token_dispatcher.py
+  h_7d8f0cc284521e 75,98
+vllm_ascend/ops/fused_moe/prepare_finalize.py
+  h_7d8f0cc284521e 18,413-421,461-462,492-519
+vllm_ascend/ops/fused_moe/token_dispatcher.py
+  h_7d8f0cc284521e 437-440
+vllm_ascend/ops/triton/docs/engram_pointwise.md
+  h_7d8f0cc284521e 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "2ce6d792c421d615000fc1abee2956968be18be6",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    },
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

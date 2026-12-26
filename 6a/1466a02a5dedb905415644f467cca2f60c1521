@@ -1,0 +1,19 @@
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/layerwise/planes/gva.py
+  s_fe39fca2ded3e2::t_95848739e207fb 103-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6a1466a02a5dedb905415644f467cca2f60c1521",
+  "prompts": {},
+  "sessions": {
+    "s_fe39fca2ded3e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2821a-b58f-7aa3-842d-4adac4f5f5d8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

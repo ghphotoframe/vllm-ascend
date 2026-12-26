@@ -1,0 +1,25 @@
+vllm_ascend/models/deepseek_v41/engram/edp_buffer.py
+  s_4c7ab0f14e842d::t_5e024501e09a98 12-17,34-35
+vllm_ascend/models/deepseek_v41/engram/embedding.py
+  s_4c7ab0f14e842d::t_23ae0be0adaa01 199-201,204
+vllm_ascend/worker/v2/model_runner.py
+  s_4c7ab0f14e842d::t_7a7e68d5000da1 385,389-391
+tests/ut/models/test_engram_row_sharding.py
+  s_4c7ab0f14e842d::t_4728af7034aae1 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8c79d87fc01c6fc62414fe8251f43d82e91801f0",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

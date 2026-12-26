@@ -1,0 +1,21 @@
+vllm_ascend/attention/dsa_v41.py
+  s_fe39fca2ded3e2::t_743d7db6a620e4 797-821
+vllm_ascend/models/deepseek_v41/mqa_c2.py
+  s_fe39fca2ded3e2::t_0b7445599629e9 347-412
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "be2368a7f8c8de30df8aa3074e947e6654cd36b6",
+  "prompts": {},
+  "sessions": {
+    "s_fe39fca2ded3e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2821a-b58f-7aa3-842d-4adac4f5f5d8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

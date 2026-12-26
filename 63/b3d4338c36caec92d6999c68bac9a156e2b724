@@ -1,0 +1,28 @@
+tests/ut/test_platform.py
+  h_7d8f0cc284521e 3258-3264
+  s_be6baa0f4c2999::t_8d2bc62eb6397b 3258-3264
+vllm_ascend/platform.py
+  h_7d8f0cc284521e 196-198
+  s_be6baa0f4c2999::t_8d2bc62eb6397b 196-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "63b3d4338c36caec92d6999c68bac9a156e2b724",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+tests/ut/quantization/methods/w4a8/test_w4a8_mxfp4.py
+  s_c3a3df07f3a649::t_d1dcdba3db925c 50-68
+vllm_ascend/quantization/methods/w4a8/w4a8_mxfp4.py
+  s_c3a3df07f3a649::t_66379f0c94d9fa 150-155,168-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "07935dcaa8cf5eef670d3725375136d6b0c8162b",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

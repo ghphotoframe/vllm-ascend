@@ -1,0 +1,31 @@
+docs/source/tutorials/models/dsv41_a5_prefill/README.md
+  s_fe39fca2ded3e2::t_c01cc760ab973c 130-137
+docs/source/tutorials/models/dsv41_a5_prefill/start-p.sh
+  s_fe39fca2ded3e2::t_204d3f9329a2af 69
+tests/ut/ops/fused_moe/test_deepgemm_mega_moe.py
+  s_fe39fca2ded3e2::t_2a46d3dfebd465 732-759
+vllm_ascend/distributed/eplb/eplb_state.py
+  s_fe39fca2ded3e2::t_4818c91c50a97b 220-226
+vllm_ascend/ops/fused_moe/deepgemm_mega_moe.py
+  s_fe39fca2ded3e2::t_30324fb17a0b7e 261-273,275,278,292,300,302,330,353-367,375-376
+vllm_ascend/ops/fused_moe/fused_moe.py
+  s_fe39fca2ded3e2::t_e35f7fd236ab18 230-231,696-699
+vllm_ascend/ops/fused_moe/routed_experts.py
+  s_fe39fca2ded3e2::t_27882eca32075a 782,790-791
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fd534056d2a2b89627fac4fda7d7b3e5c7baf875",
+  "prompts": {},
+  "sessions": {
+    "s_fe39fca2ded3e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2821a-b58f-7aa3-842d-4adac4f5f5d8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

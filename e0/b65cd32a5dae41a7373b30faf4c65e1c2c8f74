@@ -1,0 +1,39 @@
+vllm_ascend/models/bailing_moe_v3/indexer.py
+  s_c6457310f7d3d2::t_009aa76dc5e209 5,391-393,396-398,413-414,433-449
+  s_c6457310f7d3d2::t_037b58418b78f7 42,403,432
+  s_c6457310f7d3d2::t_1c19e52376e509 450
+vllm_ascend/worker/v2/spec_decode/dspark/speculator.py
+  s_c6457310f7d3d2::t_b902e7c691f351 444,446-447,456-461,472-483
+  s_c6457310f7d3d2::t_3bd7ce0420f382 445
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_bailing_csa_prefill.py
+  s_c6457310f7d3d2::t_e64d3d0f82eb35 5,162-163,170,197
+  s_c6457310f7d3d2::t_a598a2f44de31b 154-161,164-169,171-196,198-214
+tests/ut/spec_decode/test_ling_dspark_prefill.py
+  s_c6457310f7d3d2::t_3bd7ce0420f382 154,190-191
+  s_c6457310f7d3d2::t_41de15a18e04f9 100,105-108,116-120,139-140,143-144,146-153,155,161-164,167,169,182,184,192-193,199,206-211,215-216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e0b65cd32a5dae41a7373b30faf4c65e1c2c8f74",
+  "prompts": {},
+  "sessions": {
+    "s_c6457310f7d3d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a22f-1505-7072-9937-47fea2c16c3f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Ahri lee <lee@MacBook-Pro.local>"
+    }
+  },
+  "trace_turns": {
+    "t_009aa76dc5e209": 6,
+    "t_037b58418b78f7": 6,
+    "t_3bd7ce0420f382": 20,
+    "t_41de15a18e04f9": 6,
+    "t_a598a2f44de31b": 6,
+    "t_b902e7c691f351": 6,
+    "t_e64d3d0f82eb35": 6
+  }
+}

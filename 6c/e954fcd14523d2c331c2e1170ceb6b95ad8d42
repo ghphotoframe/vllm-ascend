@@ -1,0 +1,25 @@
+docs/source/tutorials/models/dsv41_a5_prefill/README.md
+  s_fe39fca2ded3e2::t_0d9a411e82ceaf 124-129
+docs/source/tutorials/models/dsv41_a5_prefill/start-p.sh
+  s_fe39fca2ded3e2::t_f71e3789cc5387 68
+tests/ut/distributed/eplb/test_state.py
+  s_fe39fca2ded3e2::t_53b8a9c719d339 152-153,214-217,219,243-247,250-251
+vllm_ascend/distributed/eplb/eplb_state.py
+  s_fe39fca2ded3e2::t_35d8716fa55172 7,378-383
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6ce954fcd14523d2c331c2e1170ceb6b95ad8d42",
+  "prompts": {},
+  "sessions": {
+    "s_fe39fca2ded3e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2821a-b58f-7aa3-842d-4adac4f5f5d8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

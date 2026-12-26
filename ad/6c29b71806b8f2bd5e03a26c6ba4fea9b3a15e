@@ -1,0 +1,28 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/native.py
+  s_ea8baab9e31830::t_f6728ec0c6fe36 92
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v41.py
+  s_ea8baab9e31830::t_bb7129999b28cc 215
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_data.py
+  s_ea8baab9e31830::t_8c2a2c1bd6faa0 47-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "ad6c29b71806b8f2bd5e03a26c6ba4fea9b3a15e",
+  "prompts": {},
+  "sessions": {
+    "s_ea8baab9e31830": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e5b-ffeb-7412-b3fd-08fa323bdeed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_8c2a2c1bd6faa0": 37,
+    "t_bb7129999b28cc": 37,
+    "t_f6728ec0c6fe36": 37
+  }
+}

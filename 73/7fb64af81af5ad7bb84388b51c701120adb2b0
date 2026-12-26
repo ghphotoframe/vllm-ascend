@@ -1,0 +1,88 @@
+docs/source/tutorials/models/dsv41_a2_prefill/matrix.json
+  s_df4276b3220ad5::t_8ce561a641dcb3 1
+docs/source/tutorials/models/dsv41_a2_prefill/check_output.py
+  s_df4276b3220ad5::t_8ce561a641dcb3 6-7,10-31
+  s_df4276b3220ad5::t_bf6e62143433c8 2-5
+  s_df4276b3220ad5::t_15f7b8425cf732 1,8-9
+docs/source/tutorials/models/dsv41_a2_prefill/README.md
+  s_df4276b3220ad5::t_0be7eadcab6029 1-29,31-44
+  s_df4276b3220ad5::t_be72c8d99aa273 30
+docs/source/tutorials/models/dsv41_a2_prefill/patches/devices.patch
+  s_df4276b3220ad5::t_0be7eadcab6029 5,12
+  s_df4276b3220ad5::t_8ce561a641dcb3 1-4,6-11,13
+docs/source/tutorials/models/dsv41_a2_prefill/server.sh.in
+  s_df4276b3220ad5::t_be72c8d99aa273 27
+  s_df4276b3220ad5::t_691e3ff8de35b7 1-26,28-62
+docs/source/tutorials/models/dsv41_a2_prefill/start-p.sh
+  s_df4276b3220ad5::t_be72c8d99aa273 39,42
+  s_df4276b3220ad5::t_8ce561a641dcb3 1-38,40-41,43
+docs/source/tutorials/models/dsv41_a2_prefill/validate.py
+  s_df4276b3220ad5::t_8ce561a641dcb3 2-3,8-94
+  s_df4276b3220ad5::t_bf6e62143433c8 4-7
+  s_df4276b3220ad5::t_83568342434fae 1
+docs/source/tutorials/models/dsv41_a2_prefill/pack.py
+  s_df4276b3220ad5::t_be72c8d99aa273 27-29
+  s_df4276b3220ad5::t_8ce561a641dcb3 1-7,9-26,30-44,46-55
+  s_df4276b3220ad5::t_bf6e62143433c8 8
+  s_df4276b3220ad5::t_d26dc1c873d259 45
+docs/source/tutorials/models/dsv41_a2_prefill/ep8.json
+  s_df4276b3220ad5::t_8ce561a641dcb3 1
+docs/source/tutorials/models/dsv41_a2_prefill/purep.py
+  s_df4276b3220ad5::t_8ce561a641dcb3 12,16-145,147-336
+  s_df4276b3220ad5::t_bf6e62143433c8 2-11,13-15
+  s_df4276b3220ad5::t_6fef1d39be16c7 1,146
+docs/source/tutorials/models/dsv41_a2_prefill/profiles.json
+  s_df4276b3220ad5::t_691e3ff8de35b7 1-16
+docs/source/tutorials/models/dsv41_a2_prefill/report.py
+  s_df4276b3220ad5::t_be72c8d99aa273 1-270
+docs/source/tutorials/models/dsv41_a2_prefill/kvpool.json
+  s_df4276b3220ad5::t_8ce561a641dcb3 1-9
+docs/source/tutorials/models/dsv41_a2_prefill/verify.py
+  s_df4276b3220ad5::t_bf6e62143433c8 2-6
+  s_df4276b3220ad5::t_8ce561a641dcb3 7-101,103-119
+  s_df4276b3220ad5::t_be72c8d99aa273 102
+  s_df4276b3220ad5::t_cdbb6369ff2fe8 1
+docs/source/tutorials/models/dsv41_a2_prefill/prepare.py
+  s_df4276b3220ad5::t_691e3ff8de35b7 1-2,4-16,18,21,23,25,28-31,34,37,39-40,42,47-49,54,62-63,68,70,99,109-110,112,114,120,123,151
+  s_df4276b3220ad5::t_be72c8d99aa273 131
+  s_df4276b3220ad5::t_bf6e62143433c8 3,17,19-20,22,24,26-27,32-33,35-36,38,41,43-46,50-53,55-61,64-67,69,71-98,100-108,111,113,115-119,121-122,124-130,132-150,152-157
+docs/source/tutorials/models/dsv41_a2_prefill/trial.py
+  s_df4276b3220ad5::t_8ce561a641dcb3 9-135,137-208,210-214,216-217,220-239
+  s_df4276b3220ad5::t_bf6e62143433c8 2-8,136
+  s_be6baa0f4c2999::t_ac80507de15d63 209,215,218
+  s_df4276b3220ad5::t_be29446e596434 1,219
+docs/source/tutorials/models/DeepSeek-V4.1-Flash.md
+  s_df4276b3220ad5::t_8fddee23acf903 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "737fb64af81af5ad7bb84388b51c701120adb2b0",
+  "prompts": {},
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    },
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0be7eadcab6029": 34,
+    "t_691e3ff8de35b7": 34,
+    "t_8ce561a641dcb3": 34,
+    "t_ac80507de15d63": 25,
+    "t_be72c8d99aa273": 34,
+    "t_bf6e62143433c8": 34
+  }
+}

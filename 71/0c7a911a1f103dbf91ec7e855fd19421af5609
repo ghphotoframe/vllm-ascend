@@ -1,0 +1,38 @@
+tests/ut/ops/test_mla.py
+  s_c3a3df07f3a649::t_069d07490068d8 551-567,570-600
+vllm_ascend/models/__init__.py
+  s_c3a3df07f3a649::t_1dd87a73974a34 9-10,20-22
+  s_c3a3df07f3a649::t_fa569069cfcbc5 1-2,5,7-8,21
+vllm_ascend/models/bailing_moe_v3.py
+  s_c3a3df07f3a649::t_358c78d1b3b662 1-2,4,8,13,16,17,25
+vllm_ascend/ops/mla.py
+  s_c3a3df07f3a649::t_96856cf07e698f 38,219-221,223,304
+tests/ut/attention/test_mla_prolog_v3_route.py
+  s_c3a3df07f3a649::t_1ec07d77c13cfc 1596-1624,1627-1628,1630-1631,1688-1702
+vllm_ascend/attention/mla_v1.py
+  s_c3a3df07f3a649::t_ab435b675d393c 2233-2249,2272,2279,2295-2297
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_kda_state_copy_integration.py
+  s_c3a3df07f3a649::t_a6d527689b4871 692-735
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_d15336e2a33c79 1-10,11-22,29-127
+  s_c3a3df07f3a649::t_1e21f371da99f3 128-140
+vllm_ascend/ops/bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_a3d1d2bcad1f62 1-7,8-17,39-183,185-201
+  s_c3a3df07f3a649::t_ab813bf626232e 18-38,184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "710c7a911a1f103dbf91ec7e855fd19421af5609",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

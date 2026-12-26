@@ -1,0 +1,32 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_kda_state_copy_integration.py
+  s_c3a3df07f3a649::t_01fb11c333353e 692-735
+  s_c3a3df07f3a649::t_a6d527689b4871 692-705,707-731,733-735
+tests/ut/core/test_utils.py
+  s_c3a3df07f3a649::t_14c75904582679 47,51-52,54-55,66-82
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_d619b4fdbaf99e 1-196
+  s_c3a3df07f3a649::t_d15336e2a33c79 1-2,3,5,7,10,11
+tests/ut/ops/test_fla_lazy_imports.py
+  s_c3a3df07f3a649::t_9c6f420af8c8b9 67-68
+vllm_ascend/ops/bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_96aa847ef6c092 1-146
+  s_c3a3df07f3a649::t_a3d1d2bcad1f62 1-2,4-7,10-16,18,20-22,24-33,41,59,61-83,85-88,90,93-104,105,108,110,112-117,122-130,132-135,137-142,144,146
+vllm_ascend/utils.py
+  s_c3a3df07f3a649::t_a290c1e804ffbb 1274,1286-1293
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "8e5ec46ecaa9c35fc1f0fcb93ff62e1292a71f20",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+vllm_ascend/models/__init__.py
+  s_c3a3df07f3a649::t_1dd87a73974a34 13-19
+  s_c3a3df07f3a649::t_71ee8d2a4fbf1e 11-12,24-27
+tests/ut/worker/v2/test_speculator.py
+  s_c3a3df07f3a649::t_dd4fb7ee0ce44b 385-405
+vllm_ascend/attention/mla_v1.py
+  s_c3a3df07f3a649::t_a0e50ca4054880 514-520
+  s_c3a3df07f3a649::t_92bd33abbe19b8 464,822,927-936,958,1028,1156
+vllm_ascend/models/bailing_moe_v3.py
+  s_c3a3df07f3a649::t_a13810d9f639b5 3,5,7-10,12-13
+  s_c3a3df07f3a649::t_add942aae1df1e 16-23,28-32,35-37,42,44-51,67-99
+  s_c3a3df07f3a649::t_40c006516751e2 24-27,33-34,38-41,52-66
+vllm_ascend/worker/v2/spec_decode/mtp/speculator.py
+  s_c3a3df07f3a649::t_c8aa5b173fe82b 17-20,27-51
+tests/ut/attention/test_mla_v1.py
+  s_c3a3df07f3a649::t_0263622766df1d 19,1292-1315,1317-1318,1321-1333,1345-1347,1349-1356,1364-1396,1399-1433,1435-1456
+  s_c3a3df07f3a649::t_a0e50ca4054880 1358-1362
+  s_c3a3df07f3a649::t_f8c97ae2a09af5 1289-1291,1316,1319-1320,1334-1344,1348,1357,1363,1434
+  s_c3a3df07f3a649::t_b54893edf44337 1397-1398
+  s_c3a3df07f3a649::t_f99b1e1b7e5191 1275-1279,1465
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "39d1e37fe3b3186c5c33440605231df9a7719812",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_40c006516751e2": 11,
+    "t_a0e50ca4054880": 15,
+    "t_b54893edf44337": 18,
+    "t_f8c97ae2a09af5": 11,
+    "t_f99b1e1b7e5191": 18
+  }
+}

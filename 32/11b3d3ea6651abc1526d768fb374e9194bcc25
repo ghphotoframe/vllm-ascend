@@ -1,0 +1,31 @@
+tests/ut/kv_offload/mooncake_v2/test_kv_negotiation.py
+  s_806c754fa7d3cb::t_5998d7d79ebdbf 248,316,319-324
+tests/ut/kv_offload/mooncake_v2/conftest.py
+  s_806c754fa7d3cb::t_5998d7d79ebdbf 38-44
+tests/ut/kv_offload/mooncake_v2/transfer_fixtures.py
+  s_806c754fa7d3cb::t_5998d7d79ebdbf 1-53
+tests/ut/kv_offload/mooncake_v2/test_transfer_contract.py
+  s_806c754fa7d3cb::t_5998d7d79ebdbf 1-74
+  s_806c754fa7d3cb::t_1b75c74e59a662 75-95
+tests/ut/kv_offload/mooncake_v2/TRANSFER_REVIEW.md
+  s_806c754fa7d3cb::t_c8f61ccddf53c9 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "3211b3d3ea6651abc1526d768fb374e9194bcc25",
+  "prompts": {},
+  "sessions": {
+    "s_806c754fa7d3cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298d8-e4e5-7710-8a4d-8227ff2b4b5f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_5998d7d79ebdbf": 30
+  }
+}

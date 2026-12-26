@@ -1,0 +1,56 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/binding.py
+  s_806c754fa7d3cb::t_5706ec72acd53f 27-30,46,50
+tests/ut/kv_offload/mooncake_v2/test_transfer_contract.py
+  s_806c754fa7d3cb::t_5706ec72acd53f 77-79,95
+tests/ut/kv_offload/mooncake_v2/test_a2_a5_push.py
+  s_806c754fa7d3cb::t_221d798836b323 33,196,663,975,1015
+tests/ut/kv_offload/mooncake_v2/test_connector.py
+  s_806c754fa7d3cb::t_d1bba8a3f5e294 205-208
+tests/ut/kv_offload/mooncake_v2/test_hisparse_pd.py
+  s_806c754fa7d3cb::t_84b0bac93199f3 63-67,110-114,311-315,356-360,373-375,384-386
+tests/ut/kv_offload/mooncake_v2/test_joint_pd.py
+  s_806c754fa7d3cb::t_eec7e60f3d4908 322-325,329
+tests/ut/kv_offload/mooncake_v2/test_push_sending.py
+  s_806c754fa7d3cb::t_98d4253b2a2613 1810-1813
+tests/ut/kv_offload/mooncake_v2/test_transport_adapters.py
+  s_806c754fa7d3cb::t_88cdaefea664f5 1-92
+vllm_ascend/distributed/kv_transfer/kv_p2p/hisparse_pd.py
+  s_806c754fa7d3cb::t_c650b14ff2c046 28,373,381
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/a2_a5_push.py
+  s_806c754fa7d3cb::t_c078eb0c1036b0 30,783-784,786,792-793,796
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_worker.py
+  s_806c754fa7d3cb::t_80e739f99a364b 7,67,69,388-390,397-400,402,405
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_806c754fa7d3cb::t_d1c275f7e3d0d2 60,409
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/glm_export.py
+  s_806c754fa7d3cb::t_afa1d95a4a54e4 13,136
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/pairing.py
+  s_806c754fa7d3cb::t_39d11753300892 38,47,72-73
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/transport.py
+  s_806c754fa7d3cb::t_b7a6659424a7f4 7,12-13,15,82-91,93-127
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_806c754fa7d3cb::t_2cb7d69360bb30 49,1539-1542,1769
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/push_worker.py
+  s_806c754fa7d3cb::t_07998829dd7990 60,973
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/transport.py
+  s_806c754fa7d3cb::t_e614c7162cd349 3,5-9,17-77,79-82,84-147,149,152-159,161-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "f22aa51c0309888a9a2f6e5af3ec0e8b2d8f85e6",
+  "prompts": {},
+  "sessions": {
+    "s_806c754fa7d3cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298d8-e4e5-7710-8a4d-8227ff2b4b5f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_5706ec72acd53f": 32
+  }
+}

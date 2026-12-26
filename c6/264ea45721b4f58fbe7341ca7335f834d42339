@@ -1,0 +1,19 @@
+vllm_ascend/ops/packaged_attention.py
+  s_fa755745e9ef0c::t_c373d663725c04 16,34-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c6264ea45721b4f58fbe7341ca7335f834d42339",
+  "prompts": {},
+  "sessions": {
+    "s_fa755745e9ef0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f42-a04c-7cc1-9077-7cda8b9b2e7d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

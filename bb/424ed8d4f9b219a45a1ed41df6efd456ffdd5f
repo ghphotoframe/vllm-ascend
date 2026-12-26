@@ -1,0 +1,29 @@
+tests/ut/worker/test_worker_v1.py
+  s_7146a6a3548939::t_52e5df401629f7 2,1944-1982
+  s_7146a6a3548939::t_399ccfa47bc116 1983
+vllm_ascend/envs.py
+  s_7146a6a3548939::t_52e5df401629f7 83-85
+docs/source/user_guide/configuration/env_vars.md
+  s_7146a6a3548939::t_52e5df401629f7 8-21
+vllm_ascend/worker/worker.py
+  s_7146a6a3548939::t_52e5df401629f7 1093-1098
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "bb424ed8d4f9b219a45a1ed41df6efd456ffdd5f",
+  "prompts": {},
+  "sessions": {
+    "s_7146a6a3548939": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2777b-b770-7b92-a5fa-39d47064167f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "聂临风 <nlf02300129@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_52e5df401629f7": 356
+  }
+}

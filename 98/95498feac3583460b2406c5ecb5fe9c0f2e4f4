@@ -1,0 +1,27 @@
+examples/disaggregated_prefill_v1/load_balance_proxy_layerwise_server_example.py
+  s_98f699a9597b07::t_9fab600cf0eb67 1214-1215,1265,1270
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push.py
+  s_98f699a9597b07::t_75cb8ad81a12b7 1-160
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_control.py
+  s_98f699a9597b07::t_3e520de2e68d49 1-229
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_schedule.py
+  s_98f699a9597b07::t_1e907da6da2ae9 1-289
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/utils.py
+  s_98f699a9597b07::t_bfd5f44ba33319 82-84,108-111,132-135,139-151,165-168,173,175,181-184,190-203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "9895498feac3583460b2406c5ecb5fe9c0f2e4f4",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

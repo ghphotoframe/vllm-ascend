@@ -1,0 +1,28 @@
+image/a2-a5-pd/Dockerfile.a5-mooncake
+  s_257af261887c14::t_b34989114280d7 1-10
+Dockerfile
+  s_257af261887c14::t_b34989114280d7 96-99
+image/a2-a5-pd/mooncake_kvpool.json
+  s_257af261887c14::t_1e371fe5dfc3ae 1-8
+image/a2-a5-pd/mooncake_kvpool_ssd.json
+  s_257af261887c14::t_c36bfd5df711ad 1-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "08c45b9e14f2e0d27996f0ceb66b04dab7545008",
+  "prompts": {},
+  "sessions": {
+    "s_257af261887c14": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27fa2-22ea-7e23-86a1-e4f80c792d93",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "缪若琳 <mrl02488572@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b34989114280d7": 8
+  }
+}

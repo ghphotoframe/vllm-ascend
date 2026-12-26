@@ -1,0 +1,22 @@
+tests/ut/attention/test_mla_cp.py
+  s_c3a3df07f3a649::t_f690af84042cb9 103-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bf028ecef0e59b213c3c68f549f23627861711b0",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f690af84042cb9": 15
+  }
+}

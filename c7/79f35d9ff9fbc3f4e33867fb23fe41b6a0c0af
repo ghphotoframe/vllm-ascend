@@ -1,0 +1,23 @@
+docs/source/user_guide/configuration/additional_config.md
+  s_be6baa0f4c2999::t_6a2809c750b8ff 45
+vllm_ascend/ascend_config.py
+  s_be6baa0f4c2999::t_d67f7f852bc212 738
+vllm_ascend/models/deepseek_v41/model.py
+  s_be6baa0f4c2999::t_0d1ccf892b2f1b 1450-1460,1559-1567
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c779f35d9ff9fbc3f4e33867fb23fe41b6a0c0af",
+  "prompts": {},
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

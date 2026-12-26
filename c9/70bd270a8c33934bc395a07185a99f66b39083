@@ -1,0 +1,19 @@
+tests/ut/kv_offload/mooncake_v2/s2_acceptance/test_lifecycle07d.py
+  s_98f699a9597b07::t_42bd78f4f25399 156-161,165-166,173-182,217,223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c970bd270a8c33934bc395a07185a99f66b39083",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

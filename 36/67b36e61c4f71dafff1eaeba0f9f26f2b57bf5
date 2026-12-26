@@ -1,0 +1,26 @@
+docs/source/user_guide/configuration/additional_config.md
+  s_c3a3df07f3a649::t_bac15a6e34e260 584,590-591
+  s_c3a3df07f3a649::t_382a03847fb4d3 584,590-591
+tests/ut/ops/test_kimi_kda.py
+  s_c3a3df07f3a649::t_074335ed9c3b37 70,76,83-84,513-518,804,1223-1287
+  s_c3a3df07f3a649::t_29566620c95c8c 70,76,83-84,513-518,804,1223-1287
+vllm_ascend/ops/kimi_kda.py
+  s_c3a3df07f3a649::t_491fa5d9454751 51-52,293,508,885-886,888-891,913-941,1168,1173-1176,1243-1244
+  s_c3a3df07f3a649::t_733226367e53ca 51-52,293,508,885-886,888-891,913-941,1168,1173-1176,1243-1244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "3667b36e61c4f71dafff1eaeba0f9f26f2b57bf5",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

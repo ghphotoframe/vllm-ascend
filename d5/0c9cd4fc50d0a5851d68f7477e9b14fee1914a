@@ -1,0 +1,21 @@
+tests/ut/attention/test_flashmla_auto_select.py
+  s_c3a3df07f3a649::t_68c786d184d7a0 73-75,103-109
+vllm_ascend/attention/mla_v1.py
+  s_c3a3df07f3a649::t_91cb81b5f38cb3 20,1321-1324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d50c9cd4fc50d0a5851d68f7477e9b14fee1914a",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

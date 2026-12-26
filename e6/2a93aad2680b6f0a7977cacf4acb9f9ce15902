@@ -1,0 +1,53 @@
+tests/ut/distributed/kv_transfer/kv_p2p/mooncake/test_pull_range_connector.py
+  s_7a5de505c2a403::t_8dd6bd08091bb9 1-85
+tests/ut/kv_offload/mooncake_v2/test_joint_pd.py
+  s_14c93d0b67ccde::t_1beaf90067b566 141-152,164,168,177-181,188-189,191,434-442
+tests/ut/kv_offload/mooncake_v2/test_pull_ranges.py
+  s_7a5de505c2a403::t_8aec8bc7033daa 1-692
+tests/ut/kv_offload/mooncake_v2/test_pull_scheduler.py
+  s_7a5de505c2a403::t_c6fc579cbf032e 88,759
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_7a5de505c2a403::t_00f73dcec8cb2b 405
+tests/ut/kv_offload/test_ascend_multi_connector.py
+  s_7a5de505c2a403::t_44229cb9549d13 473-566
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_7a5de505c2a403::t_ae06ee195970fb 7,12,16-17,90-92,195,257,261-271,487-535,538-541,543-556,576-579,589,603,607-636,660-661,663-670,672
+vllm_ascend/distributed/kv_transfer/joint_load.py
+  s_7a5de505c2a403::t_8ed6522d78cbb0 46,56-60,108-117
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_7a5de505c2a403::t_4b8215289c8d08 286-307,360-394
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/plan.py
+  s_14c93d0b67ccde::t_8c346833cc8e39 44-46
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/metadata.py
+  s_7a5de505c2a403::t_29b1585e3b9328 14,154-161,178,245,248
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  s_7a5de505c2a403::t_d29b3cd565057b 5,10-12,24,26,28-30,34,47,57,409-410,427-428,430,470-478,498-500,573-785,788-791,794-796,798-804,806-809,811-816,819-821,824-850,853,856-862,885,887-889,919
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_7a5de505c2a403::t_0e5daece5e0381 20,799-806,857,911,925-964,971-979
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_sfa/scheduler.py
+  s_7a5de505c2a403::t_f3e0315d295b32 13-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e62a93aad2680b6f0a7977cacf4acb9f9ce15902",
+  "prompts": {},
+  "sessions": {
+    "s_14c93d0b67ccde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28916-7133-7692-9133-acfa32fcdb69",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    },
+    "s_7a5de505c2a403": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29141-fc48-7573-9dc1-2d16a0ea3198",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

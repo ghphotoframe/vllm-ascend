@@ -1,0 +1,23 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/backends/base.py
+  s_98f699a9597b07::t_484dc384902e4d 1-154
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/binding.py
+  s_98f699a9597b07::t_676f16d3632377 1-207
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/slots.py
+  s_98f699a9597b07::t_c7798aeb94458c 1-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "162bb04acd244ccae710021f1623026c2a57147e",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

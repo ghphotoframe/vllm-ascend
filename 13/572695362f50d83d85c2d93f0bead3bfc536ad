@@ -1,0 +1,63 @@
+tests/ut/kv_offload/mooncake_v2/s4_dev/test_chain.py
+  s_98f699a9597b07::t_02ddf81941403d 1-211
+tests/ut/kv_offload/mooncake_v2/s4_dev/test_joint.py
+  s_98f699a9597b07::t_1d8059b7c7e1a2 99-101
+tests/ut/kv_offload/mooncake_v2/s4_dev/test_store.py
+  s_98f699a9597b07::t_2824d2137a18fe 1-131
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_98f699a9597b07::t_7632cd93565adb 42-50,422,435,491,503,509,517,551
+vllm_ascend/distributed/kv_transfer/joint_load.py
+  s_98f699a9597b07::t_f842e19449ef77 36,217,222-228
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_b1db87af354554::t_fc110ea02f26a4 181-255,280-284,341-346,395-396
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/dispatch.py
+  s_98f699a9597b07::t_e4303b686f058d 267,369
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/exchange.py
+  s_b1db87af354554::t_85adc1cea962f7 246-248,257-258,264,270
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/lease.py
+  s_b1db87af354554::t_99cb1ec599f810 200-210,212-215,218-240
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/projection.py
+  s_b1db87af354554::t_4f2054152860fd 45-50,172-173,182
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_schedule.py
+  s_b1db87af354554::t_0201cc0d270462 181,297,299-300,312-335,466-467
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/receive.py
+  s_b1db87af354554::t_6f47a6d3c345f2 55,157,221,224,229,245
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/ascend_store_connector.py
+  s_b1db87af354554::t_39b19cbfb117a1 169-171,337-377,509-510,624-627,686-692
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/kv_transfer.py
+  s_b1db87af354554::t_67460076ee7c74 1183-1190,1223-1235
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/lookup_key.py
+  s_b1db87af354554::t_afbfea08f0970b 40-42,85-86,92-93,98,100,114-115,181,192
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/metadata.py
+  s_b1db87af354554::t_789e52fa226fe1 908-909,1418,1431
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_scheduler.py
+  s_b1db87af354554::t_f354eb2b556a6b 636-645,686,712-713,1085-1107
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_worker.py
+  s_98f699a9597b07::t_d81f73d53a645e 1343-1344,1351-1356,1586,1615-1620
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/range_load.py
+  s_98f699a9597b07::t_fe0c68c5beab1b 1-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "13572695362f50d83d85c2d93f0bead3bfc536ad",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    },
+    "s_b1db87af354554": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a184-1070-7583-afc3-536c9f23ba97",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

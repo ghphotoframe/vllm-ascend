@@ -1,0 +1,18 @@
+vllm_ascend/ops/fused_moe/fused_moe.py
+  h_7d8f0cc284521e 22,356-358
+vllm_ascend/ops/fused_moe/moe_comm_method.py
+  h_7d8f0cc284521e 23,179-183,197-198,205-206
+vllm_ascend/ops/fused_moe/moe_mlp.py
+  h_7d8f0cc284521e 19,78-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "bde48b6db537b18cd0591dd009efbb3eb4c14553",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+.aci/0.32.0_nightly.aci.yml
+  s_9b565eb5616d64::t_fb761a154ee4d3 44-49
+  s_9b565eb5616d64::t_6f6b915dda3162 165-169,288-292
+.aci/0.30.0_ut.aci.yml
+  s_9b565eb5616d64::t_fb761a154ee4d3 25-30
+  s_9b565eb5616d64::t_6f6b915dda3162 141-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "f673b7ec94b5803d81b73d72a92f82415e777f12",
+  "prompts": {},
+  "sessions": {
+    "s_9b565eb5616d64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d069-2d8d-73d3-a68f-22a06e8a88c2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengyoufu <zhengyoufu.zyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6f6b915dda3162": 62,
+    "t_947b757728cc39": 54,
+    "t_fb761a154ee4d3": 58
+  }
+}

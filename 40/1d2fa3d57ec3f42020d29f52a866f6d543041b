@@ -1,0 +1,31 @@
+tests/ut/kv_offload/mooncake_v2/s1_dev/test_control.py
+  s_98f699a9597b07::t_516807b6d8ddda 6,153,167,670-890
+tests/ut/kv_offload/mooncake_v2/s1_dev/transport05a.py
+  s_98f699a9597b07::t_a70c070906b282 44,53,60-61,113,159,184-185
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/admission.py
+  s_98f699a9597b07::t_78eb6ee355fb48 104-112
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/backends/base.py
+  s_98f699a9597b07::t_7c25d60238944b 66-68,87,94,110-124,137-153
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/binding.py
+  s_98f699a9597b07::t_da8bc4f6101792 184-185
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/control.py
+  s_98f699a9597b07::t_3bd261d9894eae 13,17,48,51,61-76,99,101,121,140-149,155,160,164,261,308,337,339,343,347,351,366-367,371,380,382-384,391,398
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/transfer.py
+  s_98f699a9597b07::t_b3f95d6aa42693 29-30,82,104,107-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "401d2fa3d57ec3f42020d29f52a866f6d543041b",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

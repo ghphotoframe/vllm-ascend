@@ -1,0 +1,22 @@
+release_notes/fragments/1473.yaml
+  s_14c93d0b67ccde::t_19a56c0d5d85ac 7-8,11-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8f1f0de3a70b948fa10d18c89ce9a2c01566819a",
+  "prompts": {},
+  "sessions": {
+    "s_14c93d0b67ccde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28916-7133-7692-9133-acfa32fcdb69",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_19a56c0d5d85ac": 53
+  }
+}

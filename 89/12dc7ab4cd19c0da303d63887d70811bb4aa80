@@ -1,0 +1,29 @@
+tests/ut/models/test_glm5next_kda_contracts.py
+  s_c3a3df07f3a649::t_3af0d112c16de8 156-157
+  s_c3a3df07f3a649::t_6213f7264a85ac 156-157
+tests/ut/ops/test_kda.py
+  s_c3a3df07f3a649::t_3af0d112c16de8 1-39
+vllm_ascend/ops/kda.py
+  s_c3a3df07f3a649::t_954d73f19e6e3b 89-98,110-111
+  s_c3a3df07f3a649::t_113ac95faae7ed 92-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8912dc7ab4cd19c0da303d63887d70811bb4aa80",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3af0d112c16de8": 94,
+    "t_954d73f19e6e3b": 94
+  }
+}

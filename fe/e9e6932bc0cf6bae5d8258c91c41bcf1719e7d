@@ -1,0 +1,29 @@
+examples/disaggregated_prefill_v1/load_balance_proxy_layerwise_server_example.py
+  s_8dfcf528a8c82b::t_a75ebc8765f280 885-918,1059
+tests/ut/kv_offload/mooncake_v2/s3_dev/test_proxy_result.py
+  s_98f699a9597b07::t_b2229f7109ca7a 16-35,81-95,106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "fee9e6932bc0cf6bae5d8258c91c41bcf1719e7d",
+  "prompts": {},
+  "sessions": {
+    "s_8dfcf528a8c82b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a291-775d-7f73-9488-e9217edd5fef",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    },
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

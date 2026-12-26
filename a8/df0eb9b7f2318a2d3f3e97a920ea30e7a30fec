@@ -1,0 +1,27 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_folded_mxfp4_write.py
+  s_fa755745e9ef0c::t_d062a95e3ec5d9 1-25
+vllm_ascend/models/deepseek_v41/indexer.py
+  s_fa755745e9ef0c::t_8a8a70b8f2ffb7 158-163
+vllm_ascend/models/deepseek_v41/mixed_quant_attention.py
+  s_fa755745e9ef0c::t_c009d6b62c5903 328-329,331
+vllm_ascend/ops/triton/fold_indexer_cache.py
+  s_fa755745e9ef0c::t_e4f5aa005ebe2a 57,62,74-85
+vllm_ascend/ops/triton/quantize_mxfp4_indexer.py
+  s_fa755745e9ef0c::t_c5e120c1b932f7 10-11,116-119,191-198,232-233,248-249,256-259
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a8df0eb9b7f2318a2d3f3e97a920ea30e7a30fec",
+  "prompts": {},
+  "sessions": {
+    "s_fa755745e9ef0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f42-a04c-7cc1-9077-7cda8b9b2e7d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

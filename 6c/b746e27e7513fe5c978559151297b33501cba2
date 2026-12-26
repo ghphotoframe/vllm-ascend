@@ -1,0 +1,26 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/slots.py
+  s_806c754fa7d3cb::t_9f06aa5098eff0 6,11-12,14-18,49-50,65,67-69,92-102,104,111,117,120,145-147,164,166,175,177,179,183,185,189,194,198,201,205
+  s_806c754fa7d3cb::t_34b5dc1bbd88f0 1-5,7-10,13,19-48,51-64,66,70-91,103,105-110,112-116,118-119,121-144,148-163,165,167-174,176,178,180-182,184,186-188,190-193,195-197,199-200,202-204
+tests/ut/kv_offload/mooncake_v2/test_conversion_slots.py
+  s_806c754fa7d3cb::t_2ccbb6267c0091 1-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "6cb746e27e7513fe5c978559151297b33501cba2",
+  "prompts": {},
+  "sessions": {
+    "s_806c754fa7d3cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298d8-e4e5-7710-8a4d-8227ff2b4b5f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_34b5dc1bbd88f0": 32,
+    "t_9f06aa5098eff0": 32
+  }
+}

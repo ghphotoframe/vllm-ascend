@@ -1,0 +1,141 @@
+vllm_ascend/patch/platform/patch_mamba_config.py
+  s_36bf17a7eacba3::t_639d112f633daa 15-20
+vllm_ascend/attention/mla_v1.py
+  s_36bf17a7eacba3::t_da3941fd13fe57 394,398
+vllm_ascend/patch/__init__.py
+  s_36bf17a7eacba3::t_9bf818a5213dd7 1067-1086
+vllm_ascend/models/ling_dspark.py
+  s_8bf236288ebc6a::t_f74ddab988083e 30-32
+  s_8bf236288ebc6a::t_623e41db0fb9fa 408-416
+  s_8bf236288ebc6a::t_1854cbcb7137d6 570-571
+  s_8bf236288ebc6a::t_c9046cc8ec5315 93-95
+  s_8bf236288ebc6a::t_698456bb65631c 1-29,33-92,96-407,417-569
+vllm_ascend/attention/sfa_v1.py
+  s_36bf17a7eacba3::t_f0c6d8807862bc 795-796
+  s_36bf17a7eacba3::t_4ef3e2cc69ac46 758-761
+  s_36bf17a7eacba3::t_240abe89095f15 439-440,445-447
+  s_36bf17a7eacba3::t_6a43a8b6499ed8 798-802
+  s_36bf17a7eacba3::t_98fb3ddbe74032 1115-1118
+  s_36bf17a7eacba3::t_a135a546f3a806 530-558
+  s_36bf17a7eacba3::t_16f6690451c411 903-904
+  s_36bf17a7eacba3::t_1cf7eea5ed42db 575-617
+  s_8bf236288ebc6a::t_be7a15842e2958 797
+  s_8bf236288ebc6a::t_1391f337070e4e 443-444
+vllm_ascend/worker/model_runner_v1.py
+  s_36bf17a7eacba3::t_3fd65b5ca44e94 3564-3571
+  s_8bf236288ebc6a::t_113007d5f46f4d 712,717
+  s_36bf17a7eacba3::t_9c58c122ca972a 3468-3512,3517,3521-3522,3524,3526-3527,3529,3531-3533,3535
+  s_36bf17a7eacba3::t_41f40b77a8b3e5 3534
+  s_36bf17a7eacba3::t_e1a0895883d9ff 3781-3787,3790-3798
+  s_36bf17a7eacba3::t_0a9735591da859 225
+  s_8bf236288ebc6a::t_debd2f95be8b16 3799-3801
+  s_36bf17a7eacba3::t_6f0ab910a725b4 706-711,713-716,718
+  s_8bf236288ebc6a::t_e044890eb7e121 3513-3516,3518-3520,3523,3525,3528,3530
+  s_8bf236288ebc6a::t_c8ba0e84478224 6501-6506,6516
+vllm_ascend/ops/bailing_rotary_embedding.py
+  s_36bf17a7eacba3::t_bb0408b51a3f83 20,26-38
+vllm_ascend/patch/worker/__init__.py
+  s_36bf17a7eacba3::t_3bcb90137f7c1c 57
+vllm_ascend/patch/worker/patch_ling_csa.py
+  s_36bf17a7eacba3::t_4dc672873be474 1-19
+vllm_ascend/attention/ling_csa.py
+  s_8bf236288ebc6a::t_83f6fbaea72bda 347-352,354-398
+  s_36bf17a7eacba3::t_fcf6d5483961d5 1-346,353,399-450,457-719,1012-1045,1068-1078
+  s_36bf17a7eacba3::t_22ebf6f40129e1 994-1011
+  s_8bf236288ebc6a::t_a65bedf3e47525 720-993
+  s_8bf236288ebc6a::t_9221ddbc1ccf52 1046-1067
+  s_8bf236288ebc6a::t_f87dffd765b211 451-456
+vllm_ascend/utils.py
+  s_36bf17a7eacba3::t_31c90886da73cc 196-209,216-219,221-222
+vllm_ascend/ops/mla.py
+  s_36bf17a7eacba3::t_df60e68ae58bfb 54-62,70-79
+  s_36bf17a7eacba3::t_ff126f8eb08912 246-249
+  s_36bf17a7eacba3::t_0a4bf34348f1f7 63-69
+  s_36bf17a7eacba3::t_3af8e24935bec3 116-120
+vllm_ascend/attention/utils.py
+  s_36bf17a7eacba3::t_03428350f2b965 390-391
+  s_8bf236288ebc6a::t_2167d3e9565dda 392-394
+vllm_ascend/models/__init__.py
+  s_8bf236288ebc6a::t_413db3a3420023 32-34
+  s_a8e4f0bcdd43eb::t_19bbd7407939fc 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "3f5fc7201bd2cc2f7f5dbc29d16134010898a848",
+  "prompts": {},
+  "sessions": {
+    "s_36bf17a7eacba3": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "a9e1f59d-fc42-4ec3-9515-20873a3d226d",
+        "model": "antchat/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "zhenghaojiang@antgroup.com <zhenghaojiang@antgroup.com>"
+    },
+    "s_8bf236288ebc6a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f5147e50-3193-477d-82ce-e50c55a75ae6",
+        "model": "antchat/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "zhenghaojiang@antgroup.com <zhenghaojiang@antgroup.com>"
+    },
+    "s_a8e4f0bcdd43eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2915c-ebf4-7511-b697-12c10dee9207",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhenghaojiang@antgroup.com <zhenghaojiang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_03428350f2b965": 1,
+    "t_0a4bf34348f1f7": 1,
+    "t_0a9735591da859": 1,
+    "t_113007d5f46f4d": 6,
+    "t_1391f337070e4e": 6,
+    "t_16f6690451c411": 1,
+    "t_1854cbcb7137d6": 6,
+    "t_1cf7eea5ed42db": 1,
+    "t_2167d3e9565dda": 6,
+    "t_22ebf6f40129e1": 1,
+    "t_240abe89095f15": 1,
+    "t_31c90886da73cc": 1,
+    "t_3af8e24935bec3": 1,
+    "t_3bcb90137f7c1c": 1,
+    "t_3fd65b5ca44e94": 1,
+    "t_413db3a3420023": 6,
+    "t_41f40b77a8b3e5": 1,
+    "t_4dc672873be474": 1,
+    "t_4ef3e2cc69ac46": 1,
+    "t_623e41db0fb9fa": 6,
+    "t_639d112f633daa": 1,
+    "t_698456bb65631c": 6,
+    "t_6a43a8b6499ed8": 1,
+    "t_6f0ab910a725b4": 1,
+    "t_83f6fbaea72bda": 6,
+    "t_908acb6d26cb2a": 6,
+    "t_9221ddbc1ccf52": 6,
+    "t_98fb3ddbe74032": 1,
+    "t_9bf818a5213dd7": 1,
+    "t_9c58c122ca972a": 1,
+    "t_a135a546f3a806": 1,
+    "t_a65bedf3e47525": 6,
+    "t_bb0408b51a3f83": 1,
+    "t_be7a15842e2958": 6,
+    "t_c8ba0e84478224": 8,
+    "t_c9046cc8ec5315": 6,
+    "t_da3941fd13fe57": 1,
+    "t_debd2f95be8b16": 6,
+    "t_df60e68ae58bfb": 1,
+    "t_e044890eb7e121": 6,
+    "t_e1a0895883d9ff": 1,
+    "t_f0c6d8807862bc": 1,
+    "t_f74ddab988083e": 6,
+    "t_f87dffd765b211": 6,
+    "t_fcf6d5483961d5": 1,
+    "t_ff126f8eb08912": 1
+  }
+}

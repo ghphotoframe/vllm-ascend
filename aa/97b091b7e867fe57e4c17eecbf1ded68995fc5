@@ -1,0 +1,40 @@
+tests/ut/attention/test_quant_flashmla_writer_workspace.py
+  s_c3a3df07f3a649::t_37bb6b023cc5f3 119
+tests/ut/attention/test_mla_prolog_v3_route.py
+  s_c3a3df07f3a649::t_cf17b3c7c4d26f 124,261,1119,1123-1124,1157,1161-1162,1524,1530-1544,1597-1598,1621,1645,1648,1693,1725-1735,1745-1746,1750,1767-1768,1791
+  s_c3a3df07f3a649::t_c37e24df46e7f0 1564
+  s_c3a3df07f3a649::t_bc2597ecdc0d81 1737-1739
+  s_c3a3df07f3a649::t_fd9ceddf842fdf 1545-1550,1599,1649,1741,1829-1833,1840,1842,1846,1851-1852
+  s_c3a3df07f3a649::t_02fb74fdd45cfd 1807
+  s_c3a3df07f3a649::t_1ec07d77c13cfc 1620,1622-1644,1651-1652,1709-1724,1736,1740,1742-1744,1747-1749,1751-1766,1769-1790,1792-1806,1808
+vllm_ascend/attention/mla_v1.py
+  s_c3a3df07f3a649::t_e8b6cac88f8fe3 2286,2292,2299-2300,3083-3086
+  s_c3a3df07f3a649::t_37bb6b023cc5f3 2228-2234
+  s_c3a3df07f3a649::t_ab435b675d393c 2239-2244,2247,2251,2253-2255,2262,2269,2276-2277,2279-2281
+  s_c3a3df07f3a649::t_815c950db2bdcc 2084,2226-2227,2235-2238
+tests/ut/attention/test_mla_v1.py
+  s_c3a3df07f3a649::t_37bb6b023cc5f3 205,315-316,365-366,543,623,3767
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "aa97b091b7e867fe57e4c17eecbf1ded68995fc5",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_37bb6b023cc5f3": 2,
+    "t_bc2597ecdc0d81": 2,
+    "t_c37e24df46e7f0": 2,
+    "t_cf17b3c7c4d26f": 2,
+    "t_fd9ceddf842fdf": 2
+  }
+}

@@ -1,0 +1,28 @@
+tests/ut/quantization/configs/test_modelslim_config.py
+  s_c3a3df07f3a649::t_cb83704e115db6 58-85,88-94,96-102,118-123
+  s_c3a3df07f3a649::t_fcc07415245c6b 86-87,95,103-117
+vllm_ascend/quantization/configs/modelslim_config.py
+  s_c3a3df07f3a649::t_cb83704e115db6 49,56,975-982,1291-1326,1333
+vllm_ascend/ops/linear.py
+  s_c3a3df07f3a649::t_cb83704e115db6 170-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d6612301511bda2b8dff4debd6b2cf68e4455185",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_cb83704e115db6": 5,
+    "t_fcc07415245c6b": 5
+  }
+}

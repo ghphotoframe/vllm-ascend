@@ -1,0 +1,29 @@
+docs/source/tutorials/models/dsv41_a5_prefill/README.md
+  s_fe39fca2ded3e2::t_81b54aa9fa8ca9 161-168
+docs/source/tutorials/models/dsv41_a5_prefill/start-p.sh
+  s_fe39fca2ded3e2::t_29960f78909c82 72-75
+tests/ut/ops/test_dsv41_deepgemm_mhc.py
+  s_fe39fca2ded3e2::t_2823953cd56e61 118-142
+vllm_ascend/ops/deepgemm.py
+  s_fe39fca2ded3e2::t_190bc8cdad77fe 43,50-51
+vllm_ascend/ops/dsv41_deepgemm_mhc.py
+  s_fe39fca2ded3e2::t_1561e45a010bc2 104,109-125
+vllm_ascend/worker/v2/model_runner.py
+  s_fe39fca2ded3e2::t_5fc035dd9b6ceb 636-639
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "402fbf8baf706ebb307b83e9f4e58695232fd3ce",
+  "prompts": {},
+  "sessions": {
+    "s_fe39fca2ded3e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2821a-b58f-7aa3-842d-4adac4f5f5d8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

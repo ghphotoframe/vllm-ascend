@@ -1,0 +1,16 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/staging.py
+  h_7d8f0cc284521e 142
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/trace_1p.py
+  h_7d8f0cc284521e 27,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "0467b60bed3746fc09d3b0429ffb2c94b7f8070d",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

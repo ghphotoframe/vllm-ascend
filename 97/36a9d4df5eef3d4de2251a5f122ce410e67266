@@ -1,0 +1,27 @@
+tests/ut/kv_offload/mooncake_v2/s3_acceptance/__init__.py
+  s_98f699a9597b07::t_aeaea04fc1f6e4 1
+tests/ut/kv_offload/mooncake_v2/s3_acceptance/actor09.py
+  s_98f699a9597b07::t_d167139a7f20d9 1-166
+tests/ut/kv_offload/mooncake_v2/s3_acceptance/harness09.py
+  s_98f699a9597b07::t_a9ef54f0867ac1 1-159
+tests/ut/kv_offload/mooncake_v2/s3_acceptance/test_closed_loop09.py
+  s_98f699a9597b07::t_1b65ffa02af520 1-243
+tests/ut/kv_offload/mooncake_v2/s3_acceptance/test_proxy09.py
+  s_98f699a9597b07::t_cb88be75bd1133 1-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "9736a9d4df5eef3d4de2251a5f122ce410e67266",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

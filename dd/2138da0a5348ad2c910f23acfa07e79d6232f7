@@ -1,0 +1,14 @@
+examples/disaggregated_prefill_v1/a2_a5_pp2/make_nospec.py
+  h_7d8f0cc284521e 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "dd2138da0a5348ad2c910f23acfa07e79d6232f7",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

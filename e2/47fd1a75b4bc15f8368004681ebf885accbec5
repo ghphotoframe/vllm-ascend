@@ -1,0 +1,16 @@
+docs/source/tutorials/models/dsv41_a2_prefill/rejected/SWA.patch
+  h_7d8f0cc284521e 1-28
+docs/source/tutorials/models/dsv41_a2_prefill/screening.md
+  h_7d8f0cc284521e 208-212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e247fd1a75b4bc15f8368004681ebf885accbec5",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

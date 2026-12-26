@@ -1,0 +1,27 @@
+tests/ut/ops/test_kda_checkpoint.py
+  s_c3a3df07f3a649::t_5b4e0046416009 1-72
+  s_c3a3df07f3a649::t_6e76371e95ea07 1-25,32-33,36-43,45-47,49-66,68-72
+  s_c3a3df07f3a649::t_5d903b76a34981 26-31,34-35,44,48,67
+  s_c3a3df07f3a649::t_86eff749b5b35f 1-15,17-25,33,36-37,49-66,68-72
+vllm_ascend/ops/kda_checkpoint.py
+  s_c3a3df07f3a649::t_7f21ec05990b51 1-86
+  s_c3a3df07f3a649::t_6e76371e95ea07 1-19,21-27,29-33,38-58,62-74,76-86
+  s_c3a3df07f3a649::t_f55ce94009f289 20,28,34-37,59-61,75
+  s_c3a3df07f3a649::t_897becec1de862 1-19,21-27,29-30,33,38-44,46-51,52-58,62-74,76-86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "007b75755ffdc932e2bb603ce897e75689cb17ed",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

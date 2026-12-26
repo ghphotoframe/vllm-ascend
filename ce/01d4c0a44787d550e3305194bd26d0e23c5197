@@ -1,0 +1,22 @@
+release_notes/fragments/1492.yaml
+  s_7146a6a3548939::t_a2c76a5ce2b548 1-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "ce01d4c0a44787d550e3305194bd26d0e23c5197",
+  "prompts": {},
+  "sessions": {
+    "s_7146a6a3548939": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2777b-b770-7b92-a5fa-39d47064167f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "聂临风 <nlf02300129@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a2c76a5ce2b548": 360
+  }
+}

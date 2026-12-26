@@ -1,0 +1,19 @@
+tests/ut/kv_offload/mooncake_v2/test_v2_dispatch_cpu.py
+  s_7503fe3bf723a2::t_210f21d51a9e06 16,150-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "983b02ade82fbdf452c944eade97fd6467db0cba",
+  "prompts": {},
+  "sessions": {
+    "s_7503fe3bf723a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29eac-e766-7963-a22e-b40d8a2eb62d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

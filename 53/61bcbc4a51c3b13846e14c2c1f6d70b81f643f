@@ -1,0 +1,19 @@
+tests/ut/models/test_engram_row_sharding.py
+  s_4c7ab0f14e842d::t_8770688deaa9de 3-7,19-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5361bcbc4a51c3b13846e14c2c1f6d70b81f643f",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

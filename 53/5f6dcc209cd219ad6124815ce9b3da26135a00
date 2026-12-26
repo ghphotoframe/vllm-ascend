@@ -1,0 +1,23 @@
+docs/source/tutorials/models/dsv41_a2_prefill/README.md
+  s_df4276b3220ad5::t_38e436c1b5685d 101-104
+docs/source/tutorials/models/dsv41_a2_prefill/patches/EGCHECK.patch
+  s_df4276b3220ad5::t_f378a8f30e8708 1-16
+docs/source/tutorials/models/dsv41_a2_prefill/profiles.json
+  s_df4276b3220ad5::t_fead8d971d7ce6 104-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "535f6dcc209cd219ad6124815ce9b3da26135a00",
+  "prompts": {},
+  "sessions": {
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

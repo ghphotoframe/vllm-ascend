@@ -1,0 +1,21 @@
+tests/ut/kv_offload/mooncake_v2/s3_dev/test_layer_push.py
+  s_98f699a9597b07::t_3ec722f0bd8349 84-85,215-220,244-254,258-262,272,283-285,288-290,294-296,354,396,398-406
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_source.py
+  s_98f699a9597b07::t_71433de36ff264 11,62,122,230-239
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3c2a048a5a4e51d10b2e03598a5224878418f4f7",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

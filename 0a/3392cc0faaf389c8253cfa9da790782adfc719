@@ -1,0 +1,56 @@
+tests/ut/kv_offload/mooncake_v2/test_joint_pd.py
+  h_7d8f0cc284521e 835-853
+  s_be6baa0f4c2999::t_dac79701dd7f0b 835-853
+tests/ut/kv_offload/test_a2_a5_decode_store_cpu.py
+  h_7d8f0cc284521e 1-148
+  s_be6baa0f4c2999::t_e7f77d3b935b92 1-16,18-148
+  s_be6baa0f4c2999::t_ce217debcc25a7 17
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  h_7d8f0cc284521e 883-890,1021-1045
+vllm_ascend/distributed/kv_transfer/__init__.py
+  h_7d8f0cc284521e 126-131
+  s_be6baa0f4c2999::t_e7f77d3b935b92 127-131
+  s_be6baa0f4c2999::t_5a2379eb0e458d 126
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  h_7d8f0cc284521e 69-81,84-85,167-174,311-313
+  s_be6baa0f4c2999::t_e7f77d3b935b92 69-83,311-313
+  s_be6baa0f4c2999::t_dac79701dd7f0b 84-87,167-174
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  h_7d8f0cc284521e 321-324
+  s_be6baa0f4c2999::t_e7f77d3b935b92 321-324
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/converted_scheduler.py
+  h_7d8f0cc284521e 1-66
+  s_be6baa0f4c2999::t_e7f77d3b935b92 1-66
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/decode_store.py
+  h_7d8f0cc284521e 1-138
+  s_be6baa0f4c2999::t_e7f77d3b935b92 1-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "0a3392cc0faaf389c8253cfa9da790782adfc719",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    },
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+tests/ut/attention/test_mla_prolog_v3_route.py
+  s_c3a3df07f3a649::t_1ec07d77c13cfc 1596-1624,1627-1628,1630-1631,1688-1702
+vllm_ascend/attention/mla_v1.py
+  s_c3a3df07f3a649::t_ab435b675d393c 2226-2242,2265,2272,2288-2290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "284234bdadbc9d46fde186ab989d491ddc21b98e",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

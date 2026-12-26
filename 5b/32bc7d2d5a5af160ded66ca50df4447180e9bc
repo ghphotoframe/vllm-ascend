@@ -1,0 +1,65 @@
+vllm_ascend/models/deepseek_v41/engram/shared_routeb.py
+  s_ae878733767172::t_a007cda44b6627 371-377
+  s_ae878733767172::t_ecd64e21567018 985-987
+  s_ae878733767172::t_9041bc1792c67e 603,606
+  s_ae878733767172::t_d5fdc30a363534 1025
+tests/ut/models/test_engram_routeb_cpu.py
+  s_ae878733767172::t_cab601e15561dd 272-278
+vllm_ascend/envs.py
+  s_ae878733767172::t_b5961f8a82f99d 82-84
+csrc/engram_routeb/routeb_ra_common.h
+  s_ae878733767172::t_a8c6e41a16d3f6 26-29
+csrc/engram_routeb/routeb_reader_backend.cpp
+  s_ae878733767172::t_a1767498bd9e38 12-13
+  s_ae878733767172::t_f53f84403c236f 36-44,47-86,90-95
+  s_ae878733767172::t_2629e36abe9b8a 45-46
+  s_ae878733767172::t_2699d05efc938a 87-89
+  s_ae878733767172::t_70040f8ee532b2 356-359,362-370
+  s_ae878733767172::t_69528304f5fb35 360-361
+csrc/engram_routeb/routeb_ra_common.cpp
+  s_ae878733767172::t_d95175ed4c1af7 190,192-193,195-197,203,206-209,212-213,216-218
+  s_ae878733767172::t_8e7eef0db300ff 152-165,170-189,191,194,198-202,204-205,210-211,214-215,219-221
+csrc/engram_routeb/routeb_owner_server.cpp
+  s_ae878733767172::t_ac315487ccb314 146-182
+  s_ae878733767172::t_3001ff69084685 583-588
+  s_ae878733767172::t_b0304f725dccdf 39
+csrc/engram_routeb/README.md
+  s_ae878733767172::t_5900e41833984c 124-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5b32bc7d2d5a5af160ded66ca50df4447180e9bc",
+  "prompts": {},
+  "sessions": {
+    "s_ae878733767172": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "300c0aea-1854-45c9-925a-13d1c32c978c",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2629e36abe9b8a": 304,
+    "t_2699d05efc938a": 304,
+    "t_3001ff69084685": 304,
+    "t_5900e41833984c": 304,
+    "t_69528304f5fb35": 304,
+    "t_70040f8ee532b2": 304,
+    "t_8e7eef0db300ff": 304,
+    "t_9041bc1792c67e": 304,
+    "t_a007cda44b6627": 304,
+    "t_a1767498bd9e38": 304,
+    "t_a8c6e41a16d3f6": 304,
+    "t_ac315487ccb314": 304,
+    "t_b0304f725dccdf": 304,
+    "t_b5961f8a82f99d": 304,
+    "t_cab601e15561dd": 304,
+    "t_d5fdc30a363534": 304,
+    "t_d95175ed4c1af7": 304,
+    "t_ecd64e21567018": 304,
+    "t_f53f84403c236f": 304
+  }
+}

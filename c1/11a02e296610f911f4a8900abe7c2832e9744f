@@ -1,0 +1,37 @@
+tests/ut/kv_offload/mooncake_v2/s4_dev/test_chain.py
+  s_98f699a9597b07::t_7e8ffd1438372b 8,10,22,47-49,71,88,90-92,99,107-113,130-132,143-160,168-183,187-188,212,214-222,224-226,228-244,248,250,278-289,291-307
+tests/ut/kv_offload/mooncake_v2/s4_dev/test_store.py
+  s_98f699a9597b07::t_fcf58ab0fe6977 42,47,105,125-128
+vllm_ascend/distributed/kv_transfer/joint_load.py
+  s_98f699a9597b07::t_33ebc52edad97a 50-51,173-176,183,222,227-228,232
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_98f699a9597b07::t_ec9136081f59d1 77-81,186-191,194,198,204,212,238-242,246,255,257-259,262-266,299,360,388-391,416
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_schedule.py
+  s_98f699a9597b07::t_739f2b79320386 181,327-336,338,340-345,429-430
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/ascend_store_connector.py
+  s_98f699a9597b07::t_790d080d9a9407 172-175,341-347,350,354-355,358,376,387,403-406,524,639,702
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/metadata.py
+  s_98f699a9597b07::t_d6345d9fdbb7f4 910
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_scheduler.py
+  s_98f699a9597b07::t_79ba70ba3e29ba 636,641,1100-1114
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_worker.py
+  s_98f699a9597b07::t_c523f621cf633e 1615
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/range_load.py
+  s_98f699a9597b07::t_f911a3575ffcfb 25-27,34,106,108-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c111a02e296610f911f4a8900abe7c2832e9744f",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+tests/ut/core/test_utils.py
+  s_c3a3df07f3a649::t_0d27b177a7fbcc 51,60,63-68
+  s_c3a3df07f3a649::t_e6687c20a29f7e 69
+  s_c3a3df07f3a649::t_ce1d93f86f67de 70
+tests/ut/ops/test_fla_lazy_imports.py
+  s_c3a3df07f3a649::t_575ff1d3cb60fa 67
+vllm_ascend/utils.py
+  s_c3a3df07f3a649::t_bd427efe4dbd06 1276
+  s_c3a3df07f3a649::t_b69715d89a0604 1144,1206
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_bd427efe4dbd06 4,15,28
+  s_c3a3df07f3a649::t_c5eb33cd526e45 9,12,18-21,24-25
+  s_c3a3df07f3a649::t_0eed37b6af93c6 13-14,22-23,49,63-64,66-67,75,78-79,118-119,130-131,163
+tests/ut/quantization/configs/test_modelslim_config.py
+  s_c3a3df07f3a649::t_0eed37b6af93c6 548-549,552-555,559-560,563-564,567-568,572-578
+tests/ut/attention/test_mla_output_gate.py
+  s_c3a3df07f3a649::t_89e13b0d153433 14,65,81,99
+tests/ut/ops/test_mla.py
+  s_c3a3df07f3a649::t_df61bf112241fb 9,529,548-552,560-561,565-569
+tests/ut/attention/test_mla_v1.py
+  s_c3a3df07f3a649::t_989adf4a1aaeed 1205-1206,1209,1215-1216,1219-1221,1223-1225,1230-1232,1234,1236,1238-1239,1256-1262,1271,1273,1275-1276,1279,1282-1283,1285-1287,1291,1298-1308,1310-1312,1314-1323
+tests/ut/attention/test_mla_prolog_v3_route.py
+  s_c3a3df07f3a649::t_89e13b0d153433 1510-1511,1513,1521,1534,1541-1545,1547,1549,1552-1556,1559-1560,1562-1569,1580-1581,1599-1600,1602-1616,1639-1641,1683,1719-1725,1727,1729,1736,1745-1750
+  s_c3a3df07f3a649::t_df61bf112241fb 1561
+  s_c3a3df07f3a649::t_1ec07d77c13cfc 1641
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "58242fa4c2963a64193851f00cb2a0f8d56efa9a",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c1ca4bc1af5af": 2,
+    "t_0d27b177a7fbcc": 61,
+    "t_0fcee1613ce6ae": 2,
+    "t_31849e4207fb7a": 2,
+    "t_575ff1d3cb60fa": 61,
+    "t_7ec9bad3b71152": 61,
+    "t_8cbfcffd36947c": 58,
+    "t_8d594b68163088": 61,
+    "t_94558871cc1121": 2,
+    "t_b1c0f9da814a7b": 58,
+    "t_bb60e0949aa11e": 2,
+    "t_d62d228f04671c": 2,
+    "t_dfe84d0a822c9e": 2,
+    "t_e6687c20a29f7e": 58
+  }
+}

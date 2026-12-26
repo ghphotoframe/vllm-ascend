@@ -1,0 +1,20 @@
+CD_long_seq_guian.aci.yml
+  h_1bd2a65caf2e0b 343
+CD_long_seq_guian_api.aci.yml
+  h_1bd2a65caf2e0b 324
+CD_long_seq_no_deploy_guian.aci.yml
+  h_1bd2a65caf2e0b 233
+CD_long_seq_no_deploy_guian_api.aci.yml
+  h_1bd2a65caf2e0b 213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3934bf9432b4027814e55f19edbc983bc7d761b2",
+  "prompts": {},
+  "humans": {
+    "h_1bd2a65caf2e0b": {
+      "author": "he1pa <zz307326@antgroup.com>"
+    }
+  }
+}

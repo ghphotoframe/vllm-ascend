@@ -1,0 +1,24 @@
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_be6baa0f4c2999::t_dac79701dd7f0b 84-87,167-174
+tests/ut/kv_offload/mooncake_v2/test_joint_pd.py
+  s_be6baa0f4c2999::t_dac79701dd7f0b 835-853
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "9ee4cbab67e1115b476f9e3ea4e684543cf751df",
+  "prompts": {},
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_dac79701dd7f0b": 27
+  }
+}

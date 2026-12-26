@@ -1,0 +1,23 @@
+docs/source/tutorials/features/pd_disaggregation_mooncake_multi_node.md
+  s_aa796f8ae80904::t_13dceda1b6d8a2 478-482
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_aa796f8ae80904::t_96544423852fda 10,15,102,104-110,236-342
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/a2_a5.py
+  s_aa796f8ae80904::t_ae8251c4b2cac3 63,70,157,161,167-171,181-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b8ead262e27beaa0aef2f6138619835b5bb38daf",
+  "prompts": {},
+  "sessions": {
+    "s_aa796f8ae80904": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2851e-207e-74a0-a269-d6fad52ad75d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

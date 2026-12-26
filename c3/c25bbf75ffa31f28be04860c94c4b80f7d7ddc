@@ -1,0 +1,48 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/exchange.py
+  s_b1db87af354554::t_8e6cc5d8d866fe 174-183
+  s_98f699a9597b07::t_1389f18a831128 16,146-147,166-167,189-192,294-296,305-309,347
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/operation.py
+  s_b1db87af354554::t_8e6cc5d8d866fe 8,11,125,127,129-140,142-155
+  s_98f699a9597b07::t_a8b88f23488aea 157-162,168-170,172,196-197,199
+tests/ut/kv_offload/mooncake_v2/s2_dev/test_r3_provider.py
+  s_98f699a9597b07::t_a47872b50640e9 1-35
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/backends/channel.py
+  s_98f699a9597b07::t_ad43e9aa97e611 32,49,90-94,117,120-122,126,128,133,135,150-151,154,168,185
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/backends/engine.py
+  s_98f699a9597b07::t_054da1bd7f4b0f 11-13,54-55,104-107,120-143,163-171,183,185-186,192-201,232-233,239-241,266-311
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/backends/stream.py
+  s_98f699a9597b07::t_f634f34138610b 1-126
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/builtins.py
+  s_98f699a9597b07::t_b3b17c638cb62e 19,21,23-24
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/dispatch.py
+  s_98f699a9597b07::t_683266f6435276 98,501,543,546-550,582,642,660,669
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/receive.py
+  s_98f699a9597b07::t_1da9456bf9f6f3 12,47-48,67-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c3c25bbf75ffa31f28be04860c94c4b80f7d7ddc",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    },
+    "s_b1db87af354554": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a184-1070-7583-afc3-536c9f23ba97",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_8e6cc5d8d866fe": 23
+  }
+}

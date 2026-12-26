@@ -1,0 +1,33 @@
+vllm_ascend/ops/bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_415c8c89cc1070 83-93
+  s_c3a3df07f3a649::t_1e2117859457cd 15-16,29-30,39,68,81-82,94-108,168
+vllm_ascend/ops/kda_checkpoint.py
+  s_c3a3df07f3a649::t_1e2117859457cd 9-10,12,14-33,110-153
+docs/source/user_guide/configuration/additional_config.md
+  s_c3a3df07f3a649::t_1e2117859457cd 555,568,584-592
+  s_c3a3df07f3a649::t_32640e6afa5231 593
+tests/ut/ops/test_kda_checkpoint.py
+  s_c3a3df07f3a649::t_415c8c89cc1070 5,74-104
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_415c8c89cc1070 29,155,186-250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "56ca7dc54701f09fafb20a315022634e5b35e016",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1e2117859457cd": 5,
+    "t_415c8c89cc1070": 5
+  }
+}

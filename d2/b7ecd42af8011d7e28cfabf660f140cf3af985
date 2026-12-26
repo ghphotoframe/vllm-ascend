@@ -1,0 +1,26 @@
+vllm_ascend/ops/bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_941849f10b3d04 9,18-30,41-51
+  s_c3a3df07f3a649::t_78d55477987aaa 53
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_941849f10b3d04 38,45,55-87
+  s_c3a3df07f3a649::t_060f37388c1011 88-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d2b7ecd42af8011d7e28cfabf660f140cf3af985",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_941849f10b3d04": 94
+  }
+}

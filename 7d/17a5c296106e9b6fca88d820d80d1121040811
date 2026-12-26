@@ -1,0 +1,21 @@
+tests/ut/ops/test_prepare_prequant.py
+  s_1ca3cc9a501d06::t_f5e8f2bc461a04 130,281-283,547-558,573-574,584-597,605-606,612-613,615-616
+vllm_ascend/ops/fused_moe/prepare_finalize.py
+  s_1ca3cc9a501d06::t_2420f9100cdf82 34,50-52,56,64-66,70-78,477-480,482-483,486,488,494,539-540,552-555
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7d17a5c296106e9b6fca88d820d80d1121040811",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

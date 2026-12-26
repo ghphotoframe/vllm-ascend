@@ -1,0 +1,30 @@
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_03ee0a8c2fb7d9::t_d9ac40c11471cb 392-396,414-417,427,441,447-452,492
+  s_03ee0a8c2fb7d9::t_dd4666ccf435bc 453
+  s_03ee0a8c2fb7d9::t_0420267b8a3376 490-491
+tests/ut/kv_offload/test_ascend_multi_connector.py
+  s_03ee0a8c2fb7d9::t_809d681e9be958 473-566
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  s_03ee0a8c2fb7d9::t_4d821d55857852 683-685
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "1fe745207b9104279140447a07e2171b635e1eb6",
+  "prompts": {},
+  "sessions": {
+    "s_03ee0a8c2fb7d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28852-ae71-7c91-83a2-ad69bdb89565",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Levi-JQ <jinqiyuu@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_809d681e9be958": 53,
+    "t_d9ac40c11471cb": 53,
+    "t_dd4666ccf435bc": 53
+  }
+}

@@ -1,0 +1,19 @@
+ci/0.32.0_nightly.aci.yml
+  s_9b565eb5616d64::t_83ab2e90767f54 3-10,13-19,22,27-31,34-57,65,76,82,110,124-125,127-128,130-132,140-142,151,159-192,194,204,215,221,261,275-276,278-279,281-283,291-293,302,310-343,345
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "65d00891d6fb04d0450e2cc2eac0b05761548c50",
+  "prompts": {},
+  "sessions": {
+    "s_9b565eb5616d64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d069-2d8d-73d3-a68f-22a06e8a88c2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengyoufu <zhengyoufu.zyf@antgroup.com>"
+    }
+  }
+}

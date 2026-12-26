@@ -1,0 +1,19 @@
+examples/disaggregated_prefill_v1/a2_a5_pp2/serve-decode.sh
+  s_9d32d92d210771::t_73d801760f4ae1 30,33-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1b7db78578a2c94f89e5f933565430f2353797a3",
+  "prompts": {},
+  "sessions": {
+    "s_9d32d92d210771": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6ce-6824-7c01-b5b7-2a020b979a64",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

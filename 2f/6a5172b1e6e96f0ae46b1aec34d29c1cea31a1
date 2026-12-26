@@ -1,0 +1,41 @@
+docs/source/tutorials/models/dsv41_a5_prefill/README.md
+  s_fe39fca2ded3e2::t_86d3b7743c0bdc 38,69-105
+  s_fa755745e9ef0c::t_97d74fe0527e6d 25,29,38,87-94
+  s_fa755745e9ef0c::t_8da3010a991400 18-19
+  s_fe39fca2ded3e2::t_370ce2b5e5fb59 95-105
+docs/source/tutorials/models/dsv41_a5_prefill/start-p.sh
+  s_fe39fca2ded3e2::t_4edf9f9ad75677 66
+  s_fa755745e9ef0c::t_82a08bfffd12b5 66
+  s_fa755745e9ef0c::t_f5899273ecb7eb 3-5,7-12,14,17-24,27,29-31,33-42,44-45,47-62,68,70-89,91-99,103-104
+tests/ut/ops/test_packaged_attention.py
+  s_fe39fca2ded3e2::t_4eb43018fcd5d3 151-178
+  s_fa755745e9ef0c::t_eb253c468d86e4 151-178
+vllm_ascend/ops/packaged_attention.py
+  s_fe39fca2ded3e2::t_5e5c2c9f490039 16,34-36
+docs/source/tutorials/models/DeepSeek-V4.1-Flash.md
+  s_fa755745e9ef0c::t_1ac480d85d976c 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2f6a5172b1e6e96f0ae46b1aec34d29c1cea31a1",
+  "prompts": {},
+  "sessions": {
+    "s_fa755745e9ef0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f42-a04c-7cc1-9077-7cda8b9b2e7d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    },
+    "s_fe39fca2ded3e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2821a-b58f-7aa3-842d-4adac4f5f5d8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

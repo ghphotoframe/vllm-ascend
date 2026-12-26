@@ -1,0 +1,26 @@
+tests/ut/ops/fused_moe/test_deepgemm_delivery.py
+  s_b662b16c72c215::t_c3c302bb9c485b 35,59-62,104-127,129-130,133
+vllm_ascend/ops/fused_moe/deepgemm_mega_moe.py
+  s_b662b16c72c215::t_c3c302bb9c485b 60-61
+  s_b662b16c72c215::t_61a7b123b15aff 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "55c3ff4fbd27f171aba2aafcd1762afd43756ca8",
+  "prompts": {},
+  "sessions": {
+    "s_b662b16c72c215": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29947-8f49-7aa0-8bc1-a197915cbdb1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fangyongfu <fyf02367500@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_61a7b123b15aff": 30,
+    "t_c3c302bb9c485b": 30
+  }
+}

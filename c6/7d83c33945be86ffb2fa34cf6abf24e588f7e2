@@ -1,0 +1,19 @@
+examples/disaggregated_prefill_v1/a2_a5_pp2/stage_native_ops.py
+  s_be6baa0f4c2999::t_907e4093581dca 27-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "c67d83c33945be86ffb2fa34cf6abf24e588f7e2",
+  "prompts": {},
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

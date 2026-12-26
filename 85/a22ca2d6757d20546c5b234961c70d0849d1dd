@@ -1,0 +1,27 @@
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_be6baa0f4c2999::t_c0c9096884472c 883-890,1021-1045
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "85a22ca2d6757d20546c5b234961c70d0849d1dd",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c0c9096884472c": 27
+  }
+}

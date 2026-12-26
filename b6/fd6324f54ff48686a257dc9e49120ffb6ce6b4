@@ -1,0 +1,30 @@
+examples/disaggregated_prefill_v1/a16/proxy/gate_proxy.py
+  s_1c1806c07872d7::t_8536fbe72c0ecb 678
+  s_1c1806c07872d7::t_b97d39911e20a3 308,472-475,849,854-855,1033,1037-1038,1257
+examples/disaggregated_prefill_v1/a16/api_port_map.py
+  s_1c1806c07872d7::t_23b5351c2adffa 1-49
+examples/disaggregated_prefill_v1/a16/README.md
+  s_1c1806c07872d7::t_1d8f2511e356bb 80-103
+examples/disaggregated_prefill_v1/a16/launch_gate.sh
+  s_1c1806c07872d7::t_569b3e1014abce 5
+examples/disaggregated_prefill_v1/a16/make_core.py
+  s_1c1806c07872d7::t_4316bb4d90f907 11-13,16
+examples/disaggregated_prefill_v1/a16/proxy/fifo.py
+  s_1c1806c07872d7::t_f569d45d51157c 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "b6fd6324f54ff48686a257dc9e49120ffb6ce6b4",
+  "prompts": {},
+  "sessions": {
+    "s_1c1806c07872d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2897a-29c9-7b41-81e9-dc938fc42335",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

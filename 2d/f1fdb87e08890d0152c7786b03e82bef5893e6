@@ -1,0 +1,36 @@
+examples/disaggregated_prefill_v1/load_balance_proxy_server_example.py
+  s_257af261887c14::t_d5c22131147883 1157,1159-1161
+  s_257af261887c14::t_d3fdc92299f945 1450-1452
+  s_257af261887c14::t_563c443e584c9d 127,143,371-372,376,382-383,678-690,692,694,731,734,736,759-760,764-765,780,782-785,831-835,873-874,936,992-996,1027,1053,1154-1156,1158,1162,1167-1168,1535
+  s_257af261887c14::t_f4b0baf817a4f3 1163-1166
+examples/disaggregated_prefill_v1/decode_relay.py
+  s_257af261887c14::t_d9a671e6892b29 1-6,8-32,37-87
+  s_257af261887c14::t_d5c22131147883 7,33-36
+examples/disaggregated_prefill_v1/README.md
+  s_257af261887c14::t_d5c22131147883 3-32
+examples/disaggregated_prefill_v1/proxy.sh
+  s_257af261887c14::t_d9a671e6892b29 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2df1fdb87e08890d0152c7786b03e82bef5893e6",
+  "prompts": {},
+  "sessions": {
+    "s_257af261887c14": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27fa2-22ea-7e23-86a1-e4f80c792d93",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "缪若琳 <mrl02488572@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_563c443e584c9d": 13,
+    "t_d3fdc92299f945": 13,
+    "t_d5c22131147883": 13,
+    "t_d9a671e6892b29": 13,
+    "t_f4b0baf817a4f3": 13
+  }
+}

@@ -1,0 +1,23 @@
+vllm_ascend/ops/fused_moe/routed_experts.py
+  s_e836048171a01a::t_5dd87dfee2dd7b 598,780-789
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "dfcddc6d029320031eb0c0dca1a871456079af5e",
+  "prompts": {},
+  "sessions": {
+    "s_e836048171a01a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6c4-fc9c-7053-9d26-4c5f98a3e452",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5dd87dfee2dd7b": 2,
+    "t_a62d26c6a1e48d": 2
+  }
+}

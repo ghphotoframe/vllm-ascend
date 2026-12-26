@@ -1,0 +1,21 @@
+docs/source/tutorials/models/dsv41_a2_prefill/profiles.json
+  s_df4276b3220ad5::t_a7e7c972ae1f50 299-306
+docs/source/tutorials/models/dsv41_a2_prefill/screening.md
+  s_df4276b3220ad5::t_8ab1e7c0c4dc4a 157-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "7a69faa7bd90f3c8a360fa5dd5242a1aac3fa1c1",
+  "prompts": {},
+  "sessions": {
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_9d32d92d210771::t_4223b813a2a847 883
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_9d32d92d210771::t_17e50eb69d038a 71,153-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "50c2f28207f478cb48f3bb113d62144bf0d43c1d",
+  "prompts": {},
+  "sessions": {
+    "s_9d32d92d210771": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6ce-6824-7c01-b5b7-2a020b979a64",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

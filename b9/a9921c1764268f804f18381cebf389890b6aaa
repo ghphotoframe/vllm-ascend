@@ -1,0 +1,37 @@
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  h_7d8f0cc284521e 1046-1064
+  s_e836048171a01a::t_b07e6df64c8ddf 1046-1064
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/pull.py
+  h_7d8f0cc284521e 72
+  s_e836048171a01a::t_b07e6df64c8ddf 72
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/transport.py
+  h_7d8f0cc284521e 127-136,140
+  s_e836048171a01a::t_b07e6df64c8ddf 127-136,140
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  h_7d8f0cc284521e 501
+  s_e836048171a01a::t_b07e6df64c8ddf 501
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  h_7d8f0cc284521e 1658,1692-1697
+  s_e836048171a01a::t_b07e6df64c8ddf 1658,1692-1697
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "b9a9921c1764268f804f18381cebf389890b6aaa",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_e836048171a01a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6c4-fc9c-7053-9d26-4c5f98a3e452",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

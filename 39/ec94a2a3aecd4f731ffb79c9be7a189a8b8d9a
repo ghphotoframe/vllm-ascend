@@ -1,0 +1,19 @@
+docs/source/tutorials/models/dsv41_a2_prefill/patches/KG4.patch
+  s_df4276b3220ad5::t_10626f0e0d1935 1-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "39ec94a2a3aecd4f731ffb79c9be7a189a8b8d9a",
+  "prompts": {},
+  "sessions": {
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

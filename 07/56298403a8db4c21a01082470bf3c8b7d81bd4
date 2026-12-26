@@ -1,0 +1,227 @@
+docs/source/tutorials/models/DeepSeek-V4.1-Flash.md
+  s_df4276b3220ad5::t_94cf2f75f467ec 3-4
+  s_df4276b3220ad5::t_8fddee23acf903 3-4
+docs/source/tutorials/models/dsv41_a2_prefill/README.md
+  s_df4276b3220ad5::t_ef5572d1fb747e 1-221
+  s_df4276b3220ad5::t_0be7eadcab6029 1-4,50-51,53-54,56-63,74-84,88-96,99-103
+  s_be6baa0f4c2999::t_e6c2aee73c857e 104-107
+  s_be6baa0f4c2999::t_dfd4e737ebdbdb 112-115
+  s_be6baa0f4c2999::t_e23ea6f864e730 124-127
+  h_7d8f0cc284521e 128-131,132-135,136-139,140-143,144-147,148-151,178-181,182-185,186-189
+  s_df4276b3220ad5::t_13422b62c501af 152-155
+  s_df4276b3220ad5::t_c9d2f958bfbc0b 156-159
+  s_df4276b3220ad5::t_38e436c1b5685d 160-163
+  s_df4276b3220ad5::t_972a54539ae705 164-167
+  s_df4276b3220ad5::t_09f6b1aad66bc8 196-201
+docs/source/tutorials/models/dsv41_a2_prefill/VERSION
+  s_df4276b3220ad5::t_561cefb58e8c2e 1
+docs/source/tutorials/models/dsv41_a2_prefill/balanced.json
+  s_df4276b3220ad5::t_6b24244d802eed 1
+  s_df4276b3220ad5::t_bc43c7e2333526 1
+docs/source/tutorials/models/dsv41_a2_prefill/check_output.py
+  s_df4276b3220ad5::t_4a3c4f7ddee2f0 1-31
+  s_df4276b3220ad5::t_8ce561a641dcb3 6-7,10-31
+  s_df4276b3220ad5::t_bf6e62143433c8 2-5
+  s_df4276b3220ad5::t_15f7b8425cf732 1,8-9
+docs/source/tutorials/models/dsv41_a2_prefill/check_paths.py
+  s_df4276b3220ad5::t_4e469f614d4205 1-47
+docs/source/tutorials/models/dsv41_a2_prefill/compare.py
+  s_df4276b3220ad5::t_e3897fd64c3c6d 1-132
+docs/source/tutorials/models/dsv41_a2_prefill/encode.py
+  s_df4276b3220ad5::t_44e8048b2d58a6 1-50
+docs/source/tutorials/models/dsv41_a2_prefill/ep8.json
+  s_df4276b3220ad5::t_088d99eaa1f101 1
+  s_df4276b3220ad5::t_8ce561a641dcb3 1
+docs/source/tutorials/models/dsv41_a2_prefill/kvpool.json
+  s_df4276b3220ad5::t_aaae1b41068f6a 1-9
+  s_df4276b3220ad5::t_8ce561a641dcb3 1-9
+docs/source/tutorials/models/dsv41_a2_prefill/matrix.json
+  s_df4276b3220ad5::t_11854b71357d61 1
+  s_df4276b3220ad5::t_8ce561a641dcb3 1
+docs/source/tutorials/models/dsv41_a2_prefill/pack.py
+  s_df4276b3220ad5::t_f0cf59e26573b9 1-55
+  s_df4276b3220ad5::t_be72c8d99aa273 27-29
+  s_df4276b3220ad5::t_8ce561a641dcb3 1-7,9-26,30-44,46-55
+  s_df4276b3220ad5::t_bf6e62143433c8 8
+  s_df4276b3220ad5::t_d26dc1c873d259 45
+docs/source/tutorials/models/dsv41_a2_prefill/patches/D.patch
+  s_df4276b3220ad5::t_6483a9ace07581 1-35
+  h_7d8f0cc284521e 1-35
+docs/source/tutorials/models/dsv41_a2_prefill/patches/EGCHECK.patch
+  s_df4276b3220ad5::t_e6c287f3121741 1-16
+  s_df4276b3220ad5::t_f378a8f30e8708 1-16
+docs/source/tutorials/models/dsv41_a2_prefill/patches/EGRES.patch
+  s_df4276b3220ad5::t_791cde3bcc14fd 1-71
+  s_df4276b3220ad5::t_42f7c5eda4c516 1-71
+docs/source/tutorials/models/dsv41_a2_prefill/patches/H1.patch
+  s_df4276b3220ad5::t_0bcc5df08badee 1-33
+  h_7d8f0cc284521e 1-33
+docs/source/tutorials/models/dsv41_a2_prefill/patches/KG3.patch
+  s_df4276b3220ad5::t_16549efb96438d 1-72
+  s_be6baa0f4c2999::t_01ddc09afa1e2f 1-72
+docs/source/tutorials/models/dsv41_a2_prefill/patches/KG4.patch
+  s_df4276b3220ad5::t_2313513d1fb3fa 1-111
+  s_df4276b3220ad5::t_10626f0e0d1935 1-111
+docs/source/tutorials/models/dsv41_a2_prefill/patches/KG6.patch
+  s_df4276b3220ad5::t_cbeb6a1b257aec 1-43
+  s_df4276b3220ad5::t_f6110e22dcfa18 1-43
+docs/source/tutorials/models/dsv41_a2_prefill/patches/O.patch
+  s_df4276b3220ad5::t_4172b78905adea 1-10
+  h_7d8f0cc284521e 1-10
+docs/source/tutorials/models/dsv41_a2_prefill/patches/OVER.patch
+  s_df4276b3220ad5::t_70c4c55c8eeef2 1-84
+docs/source/tutorials/models/dsv41_a2_prefill/patches/PACK.patch
+  s_df4276b3220ad5::t_a00321445847bf 1-39
+  h_7d8f0cc284521e 1-39
+docs/source/tutorials/models/dsv41_a2_prefill/patches/PERIOD.patch
+  s_df4276b3220ad5::t_a4f11e3e804d92 1-44
+  s_df4276b3220ad5::t_2f77728c3a6d84 1-44
+docs/source/tutorials/models/dsv41_a2_prefill/patches/PHASE.patch
+  s_df4276b3220ad5::t_c2f875b52985df 1-70
+  h_7d8f0cc284521e 1-70
+docs/source/tutorials/models/dsv41_a2_prefill/patches/QUANT.patch
+  s_df4276b3220ad5::t_ec576b68489dcd 1-112
+docs/source/tutorials/models/dsv41_a2_prefill/patches/R.patch
+  s_df4276b3220ad5::t_4ecdf2c01ea4c1 1-70
+docs/source/tutorials/models/dsv41_a2_prefill/patches/REUSE.patch
+  s_df4276b3220ad5::t_0476318e24b3f3 1-128
+  h_7d8f0cc284521e 1-128
+docs/source/tutorials/models/dsv41_a2_prefill/patches/ROTARY.patch
+  s_df4276b3220ad5::t_81eca0763ad32c 1-30
+  s_be6baa0f4c2999::t_3679e2836eef59 1-30
+docs/source/tutorials/models/dsv41_a2_prefill/patches/VIEW.patch
+  s_df4276b3220ad5::t_19e6ddd980bda6 1-31
+  s_df4276b3220ad5::t_de66fc71a4cd9a 1-31
+docs/source/tutorials/models/dsv41_a2_prefill/patches/ZERO.patch
+  s_df4276b3220ad5::t_2952dd967ebea7 1-18
+  h_7d8f0cc284521e 1-18
+docs/source/tutorials/models/dsv41_a2_prefill/patches/devices.patch
+  s_df4276b3220ad5::t_0455195b84152b 1-13
+  s_df4276b3220ad5::t_0be7eadcab6029 5,12
+  s_df4276b3220ad5::t_8ce561a641dcb3 1-4,6-11,13
+docs/source/tutorials/models/dsv41_a2_prefill/patches/namespace.patch
+  s_df4276b3220ad5::t_2b007e8f927da7 1-33
+  s_df4276b3220ad5::t_cf6d030482fbd1 1-33
+docs/source/tutorials/models/dsv41_a2_prefill/patches/owners.patch
+  s_df4276b3220ad5::t_42921d9366c538 1-135
+docs/source/tutorials/models/dsv41_a2_prefill/prepare.py
+  s_df4276b3220ad5::t_c5f5646fd99fb2 1-178
+  s_df4276b3220ad5::t_691e3ff8de35b7 1-2,4-16,18,21,23,25,28-31,34,37,39-40,42,47-49,54,62-63,68,70,99,128-129,131,133,139,142,172
+  s_df4276b3220ad5::t_be72c8d99aa273 151
+  s_df4276b3220ad5::t_bf6e62143433c8 3,17,19-20,22,24,26-27,32-33,35-36,38,41,43-46,50-53,55-61,64-67,69,71-98,100-105,125-127,130,132,134-138,140-141,143-148,150,152-153,155-171,173-178
+  s_df4276b3220ad5::t_296799f524eda3 112-115
+docs/source/tutorials/models/dsv41_a2_prefill/profiles.json
+  s_df4276b3220ad5::t_05a3cae4f4ecbd 1-358
+  s_df4276b3220ad5::t_691e3ff8de35b7 1-14,357-358
+  s_be6baa0f4c2999::t_f428094ec3a0f9 15-18
+  s_be6baa0f4c2999::t_7d7f4358de0dd9 23-31
+  s_be6baa0f4c2999::t_e23ea6f864e730 50-53
+  h_7d8f0cc284521e 54-60,61-71,72-79,80-85,86-89,90-93,126-131,132-135,167-174,175-182,183-186,187-190,203-206,213-218,225-230,231-238,239-262,287-292
+  s_df4276b3220ad5::t_04eacd4c7b55cc 94-97
+  s_df4276b3220ad5::t_6ce6be14e8940c 98-103
+  s_df4276b3220ad5::t_fead8d971d7ce6 104-109
+  s_df4276b3220ad5::t_c5ccaea54ed7da 110-113
+  s_df4276b3220ad5::t_658a991a918c75 136-142
+  s_df4276b3220ad5::t_044479dd8873ae 143-152
+  s_df4276b3220ad5::t_0419baa7f081aa 153
+  s_df4276b3220ad5::t_e8fe93a0427fff 161-166
+  s_be6baa0f4c2999::t_8ec4c5ffd170d2 191-196
+  s_be6baa0f4c2999::t_f9c924cbdda7cd 197-202
+  s_be6baa0f4c2999::t_bb826e2d7b32a8 219-224
+  s_be6baa0f4c2999::t_4d9a2ef5be6cdc 293-298
+  s_df4276b3220ad5::t_a7e7c972ae1f50 299-306
+  s_be6baa0f4c2999::t_825ee715b39711 307-314
+  s_df4276b3220ad5::t_d90d51c6c95073 315-326
+  s_df4276b3220ad5::t_b81686ec0c897f 327-356
+docs/source/tutorials/models/dsv41_a2_prefill/purep.py
+  s_df4276b3220ad5::t_211b6fd753e3f0 1-336
+  s_df4276b3220ad5::t_8ce561a641dcb3 12,16-145,147-336
+  s_df4276b3220ad5::t_bf6e62143433c8 2-11,13-15
+  s_df4276b3220ad5::t_6fef1d39be16c7 1,146
+docs/source/tutorials/models/dsv41_a2_prefill/readback.py
+  s_df4276b3220ad5::t_57cb051d7cc489 1-91
+docs/source/tutorials/models/dsv41_a2_prefill/rejected/C2.patch
+  s_df4276b3220ad5::t_c711faaf085a7e 1-27
+  h_7d8f0cc284521e 1-27
+docs/source/tutorials/models/dsv41_a2_prefill/rejected/EARLY.patch
+  s_df4276b3220ad5::t_0ba9f826267f00 1-108
+  h_7d8f0cc284521e 1-108
+docs/source/tutorials/models/dsv41_a2_prefill/rejected/NZ.patch
+  s_df4276b3220ad5::t_27861f12189a0d 1-55
+  h_7d8f0cc284521e 1-55
+docs/source/tutorials/models/dsv41_a2_prefill/rejected/SWA.patch
+  s_df4276b3220ad5::t_c12088ee971823 1-28
+  h_7d8f0cc284521e 1-28
+docs/source/tutorials/models/dsv41_a2_prefill/report.py
+  s_df4276b3220ad5::t_1f62dcb5ecb4b6 1-270
+  s_df4276b3220ad5::t_be72c8d99aa273 1-270
+docs/source/tutorials/models/dsv41_a2_prefill/screening.md
+  s_df4276b3220ad5::t_e8b45dcf2385ad 1-217
+  s_df4276b3220ad5::t_044479dd8873ae 8-17
+  s_df4276b3220ad5::t_bbaadfa3294543 26-33
+  h_7d8f0cc284521e 34-40,41-46,47-52,53-60,73-80,89-96,105-110,111-118,119-127,145-150,193-197,198-202,208-212
+  s_be6baa0f4c2999::t_55c9b4975f8001 61-66
+  s_be6baa0f4c2999::t_e1f128dbc6ba4b 67-72
+  s_be6baa0f4c2999::t_bb826e2d7b32a8 97-104
+  s_be6baa0f4c2999::t_ff51c87002d10e 151-156
+  s_df4276b3220ad5::t_8ab1e7c0c4dc4a 157-163
+  s_be6baa0f4c2999::t_825ee715b39711 164-172
+  s_df4276b3220ad5::t_82692ebe8e4f53 173-180
+  s_df4276b3220ad5::t_b81686ec0c897f 181-192
+docs/source/tutorials/models/dsv41_a2_prefill/server.sh.in
+  s_df4276b3220ad5::t_99fefcfbed40c3 1-62
+  s_df4276b3220ad5::t_be72c8d99aa273 27
+  s_df4276b3220ad5::t_691e3ff8de35b7 1-26,28-62
+docs/source/tutorials/models/dsv41_a2_prefill/smoke.py
+  s_df4276b3220ad5::t_ef9971dcd4f58d 1-67
+docs/source/tutorials/models/dsv41_a2_prefill/start-p.sh
+  s_df4276b3220ad5::t_d24b09943976c3 1-53
+  s_df4276b3220ad5::t_be72c8d99aa273 48,52
+  s_df4276b3220ad5::t_8ce561a641dcb3 1-14,24-47,49,51,53
+docs/source/tutorials/models/dsv41_a2_prefill/trial.py
+  s_df4276b3220ad5::t_dab9ded19e4151 1-242
+  s_df4276b3220ad5::t_8ce561a641dcb3 9-135,137-208,210-214,216-217,220-227,231-242
+  s_df4276b3220ad5::t_bf6e62143433c8 2-8,136
+  s_be6baa0f4c2999::t_ac80507de15d63 209,215,218
+  s_df4276b3220ad5::t_be29446e596434 1,219
+docs/source/tutorials/models/dsv41_a2_prefill/validate.py
+  s_df4276b3220ad5::t_7d93a48c122dae 1-138
+  s_df4276b3220ad5::t_8ce561a641dcb3 2-3,9-27,52-53,72-109,111-138
+  s_df4276b3220ad5::t_bf6e62143433c8 4-5,7-8
+  s_df4276b3220ad5::t_83568342434fae 1
+docs/source/tutorials/models/dsv41_a2_prefill/verify.py
+  s_df4276b3220ad5::t_4d6c451dacbd80 1-119
+  s_df4276b3220ad5::t_bf6e62143433c8 2-6
+  s_df4276b3220ad5::t_8ce561a641dcb3 7-101,103-119
+  s_df4276b3220ad5::t_be72c8d99aa273 102
+  s_df4276b3220ad5::t_cdbb6369ff2fe8 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "0756298403a8db4c21a01082470bf3c8b7d81bd4",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    },
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

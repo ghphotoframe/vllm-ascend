@@ -1,0 +1,65 @@
+examples/disaggregated_prefill_v1/a2_a5_pp2/README.md
+  h_7d8f0cc284521e 36-60,76-136
+  s_be6baa0f4c2999::t_70d03862663e2b 35-52,58-59
+  s_be6baa0f4c2999::t_65b88cdde43d38 60-65
+  s_be6baa0f4c2999::t_3a6dbd85d026dd 66-75
+  s_be6baa0f4c2999::t_0224a293f67ca7 53-57
+  s_be6baa0f4c2999::t_27ecc45c2e5bea 76-85
+  s_be6baa0f4c2999::t_3086293a5ff905 86-94
+  s_be6baa0f4c2999::t_1d870f35e93a90 95-136
+examples/disaggregated_prefill_v1/a2_a5_pp2/probe.py
+  h_7d8f0cc284521e 1-243
+  s_be6baa0f4c2999::t_4c160dca9881c8 1,3-17,26-54,56-68,74-101,106-107,109-117,119-133,144,148-157,160-182,184-199,206-217,221-227,231-236
+  s_be6baa0f4c2999::t_02a332e2771c04 237-243
+  s_be6baa0f4c2999::t_5b9cd58d4846c6 183
+  s_be6baa0f4c2999::t_0224a293f67ca7 108,118,134-143,145-147,158-159
+  s_be6baa0f4c2999::t_69e3ae2b88b1e5 228-230
+  s_be6baa0f4c2999::t_b296bcc6e9e35f 2,21-25,55,69-73,200-203,219-220
+  s_be6baa0f4c2999::t_7a0f2addb2f6ca 18-20,102-105,204-205,218
+examples/disaggregated_prefill_v1/decode_relay.py
+  h_7d8f0cc284521e 10,21-23,49-53,56-59
+examples/disaggregated_prefill_v1/a2_a5_pp2/stage_native_ops.py
+  s_be6baa0f4c2999::t_07e4e78fb70d89 1-26,29-48
+  s_be6baa0f4c2999::t_907e4093581dca 27-28
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_be6baa0f4c2999::t_c0c9096884472c 883-890,1021-1045
+examples/disaggregated_prefill_v1/a2_a5_pp2/serve-prefill.sh
+  s_be6baa0f4c2999::t_7297d112f64a2a 7-12,72,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "020850a2f51e966253798649804dde5b1445d477",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    },
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    },
+    "s_e836048171a01a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6c4-fc9c-7053-9d26-4c5f98a3e452",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

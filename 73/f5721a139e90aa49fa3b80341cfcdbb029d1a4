@@ -1,0 +1,30 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_e836048171a01a::t_b07e6df64c8ddf 1658,1692-1697
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/pull.py
+  s_e836048171a01a::t_b07e6df64c8ddf 72
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  s_e836048171a01a::t_b07e6df64c8ddf 501
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/transport.py
+  s_e836048171a01a::t_b07e6df64c8ddf 127-136,140
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_e836048171a01a::t_b07e6df64c8ddf 1016-1032
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "73f5721a139e90aa49fa3b80341cfcdbb029d1a4",
+  "prompts": {},
+  "sessions": {
+    "s_e836048171a01a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6c4-fc9c-7053-9d26-4c5f98a3e452",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b07e6df64c8ddf": 2
+  }
+}

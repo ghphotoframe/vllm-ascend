@@ -1,0 +1,55 @@
+tests/ut/kv_offload/mooncake_v2/s5_dev/test_geometry.py
+  s_98f699a9597b07::t_e421f95a8ff737 32,154
+tests/ut/kv_offload/mooncake_v2/s5_dev/test_pcp.py
+  s_98f699a9597b07::t_12626df9a55010 192-193
+tests/ut/kv_offload/mooncake_v2/s5_dev/test_pull.py
+  s_98f699a9597b07::t_27075b83392359 26-27,57-61,120
+tests/ut/kv_offload/mooncake_v2/s5_dev/test_push_r14.py
+  s_98f699a9597b07::t_bb4102cfeaaf28 1-249
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/backends/channel.py
+  s_98f699a9597b07::t_16f716ba744dc4 49,216-224
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/backends/stream.py
+  s_98f699a9597b07::t_d8f4603514fbce 107-114
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/conversion.py
+  s_98f699a9597b07::t_c56a46da0ffc4c 182,202-209
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v41.py
+  s_98f699a9597b07::t_d78d8a9b2266dc 205-211,214
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/dispatch.py
+  s_98f699a9597b07::t_4b6aed8fed98bc 33,629-638
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/exchange.py
+  s_98f699a9597b07::t_e0f4602f40f9ea 151
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/native.py
+  s_98f699a9597b07::t_e2fa5c09a42220 121,125,152-172,236-254
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/operation.py
+  s_98f699a9597b07::t_406f89153d6ed9 92-93,95-104,136-141,176,211-219,221
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/projection.py
+  s_98f699a9597b07::t_88491171996b74 165,195-197,342,358-360,372-380,420
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/publication.py
+  s_98f699a9597b07::t_07df120d34a72b 33-62,159-178,185
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/pull.py
+  s_98f699a9597b07::t_ec4e02a014a868 15,113-114,233-242
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push.py
+  s_98f699a9597b07::t_f860ce49d174af 149,162-175,232-234
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_data.py
+  s_98f699a9597b07::t_9db5621fcdd574 21,59,67-73,208-214,229-232,243,261-275,368-370,569,832,836-839,851,895,905-906,913-914
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_schedule.py
+  s_98f699a9597b07::t_686669bf89ca57 13,228,287-293,300,479-491
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/transfer.py
+  s_98f699a9597b07::t_59106ddc7b5e28 133-144,159-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7099b94b6febb7a58a36ea3031c354e508caa4d8",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

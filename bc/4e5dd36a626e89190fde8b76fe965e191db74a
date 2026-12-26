@@ -1,0 +1,25 @@
+tests/ut/ops/test_mla.py
+  s_c3a3df07f3a649::t_069d07490068d8 551-567,570-600
+vllm_ascend/models/__init__.py
+  s_c3a3df07f3a649::t_1dd87a73974a34 11-17
+vllm_ascend/models/bailing_moe_v3.py
+  s_c3a3df07f3a649::t_add942aae1df1e 21-23
+vllm_ascend/ops/mla.py
+  s_c3a3df07f3a649::t_96856cf07e698f 38,219-221,223,304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bc4e5dd36a626e89190fde8b76fe965e191db74a",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

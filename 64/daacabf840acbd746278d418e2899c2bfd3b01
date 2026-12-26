@@ -1,0 +1,23 @@
+csrc/moe/hc_pre/op_host/hc_pre_tiling.cpp
+  s_1ca3cc9a501d06::t_a5f5581ede93a3 263-264
+  s_1ca3cc9a501d06::t_30dd7a6ab3eb09 553-555
+tests/ut/ops/test_hc_pre_tiling.py
+  s_1ca3cc9a501d06::t_df903c1e3d850b 1-435
+  s_1ca3cc9a501d06::t_10af863c1b2fed 436-438
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "64daacabf840acbd746278d418e2899c2bfd3b01",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}
