@@ -1,0 +1,24 @@
+INTEGRATION.md
+  s_1ca3cc9a501d06::t_97203983de388e 1-92,94-140
+  s_1ca3cc9a501d06::t_aea8a7f7b73770 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6bc5271b1497dc847a6ab8272f140429611e4aee",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_97203983de388e": 638,
+    "t_aea8a7f7b73770": 638
+  }
+}

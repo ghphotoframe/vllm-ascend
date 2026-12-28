@@ -1,0 +1,32 @@
+vllm_ascend/patch/platform/patch_kv_ready_early_drain.py
+  s_1ca3cc9a501d06::t_9d68ca3e4b376d 68-113
+  s_1ca3cc9a501d06::t_eef41479baf803 179-197,199,203-205
+  s_1ca3cc9a501d06::t_703d922dabdd70 137-138
+  s_1ca3cc9a501d06::t_6810941bcd00ed 172-178
+  s_1ca3cc9a501d06::t_14513d6d63eed5 159-171,198,200-202
+tests/ut/patch/platform/test_patch_kv_ready_early_drain.py
+  s_1ca3cc9a501d06::t_ee48cb48154307 78-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d2b297f77fed0bc2b48c0cfcf80df8b4d65a641f",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_14513d6d63eed5": 673,
+    "t_6810941bcd00ed": 673,
+    "t_703d922dabdd70": 673,
+    "t_9d68ca3e4b376d": 673,
+    "t_eef41479baf803": 673
+  }
+}

@@ -1,0 +1,19 @@
+examples/disaggregated_prefill_v1/decode_relay.py
+  s_be6baa0f4c2999::t_aa86d1fd96015f 10,21,47-51,54-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "f2b7a33e678b00ed623e8ee753261dfa60826a0a",
+  "prompts": {},
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

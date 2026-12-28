@@ -1,0 +1,28 @@
+tests/ut/kv_offload/mooncake_v2/HOST_TCP_VALIDATION.md
+  s_806c754fa7d3cb::t_590710b4acd7ab 1-25,27-149,163-174
+  s_806c754fa7d3cb::t_8b754303eb27d3 26,150-162
+tests/ut/kv_offload/mooncake_v2/TRANSFER_REVIEW.md
+  s_806c754fa7d3cb::t_33e3032d896c49 211-231,233,235-236,238-241,245-296
+  s_806c754fa7d3cb::t_8b754303eb27d3 232,234,237,242-244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "523238fd22438b574619061e01013af70fa44fb4",
+  "prompts": {},
+  "sessions": {
+    "s_806c754fa7d3cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298d8-e4e5-7710-8a4d-8227ff2b4b5f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_33e3032d896c49": 32,
+    "t_590710b4acd7ab": 32,
+    "t_8b754303eb27d3": 32
+  }
+}

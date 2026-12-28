@@ -1,0 +1,21 @@
+examples/disaggregated_prefill_v1/heterogeneous_push_proxy.py
+  s_98f699a9597b07::t_1a79f5f68e8525 34,56-57,621-635,637,656-657,783,938-947
+tests/ut/kv_offload/mooncake_v2/proxy/test_proxy_stream.py
+  s_98f699a9597b07::t_a1b268c47b8e25 215-283
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "646abdd34ae3757034b26afb2863b6e718592509",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

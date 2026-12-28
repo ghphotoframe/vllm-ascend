@@ -1,0 +1,34 @@
+.github/workflows/configs/test_config.yaml
+  s_ef6e8c3a5940df::t_d4c86e3b749083 69,134-136
+vllm_ascend/models/bailing_moe_v3/csa_cache.py
+  s_ef6e8c3a5940df::t_0f81949d6f78f5 130-236
+  s_ef6e8c3a5940df::t_69477906a5d9d6 129
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_a5_decode_gather.py
+  s_ef6e8c3a5940df::t_0f81949d6f78f5 1,3-8,11-84
+  s_ef6e8c3a5940df::t_7aea679d3731a0 2
+  s_ef6e8c3a5940df::t_d4af38d8ccf8ae 9-10
+vllm_ascend/models/bailing_moe_v3/attention.py
+  s_ef6e8c3a5940df::t_0f81949d6f78f5 303-306,334-348
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "716c6d59a28203cc0ddf701e77ae754db9b11484",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0f81949d6f78f5": 74,
+    "t_7aea679d3731a0": 74,
+    "t_d4af38d8ccf8ae": 74,
+    "t_d4c86e3b749083": 74
+  }
+}

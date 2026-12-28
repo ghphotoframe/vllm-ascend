@@ -1,0 +1,38 @@
+examples/disaggregated_prefill_v1/a2_a5_pp2/README.md
+  h_7d8f0cc284521e 137-220
+examples/disaggregated_prefill_v1/a2_a5_pp2/merge_probes.py
+  h_7d8f0cc284521e 1-72
+examples/disaggregated_prefill_v1/a2_a5_pp2/multi_probe.py
+  h_7d8f0cc284521e 1-108,20-21
+  s_e836048171a01a::t_daca18d5421eee 1-19,22-100
+  s_e836048171a01a::t_f703fcf677b878 101-108
+examples/disaggregated_prefill_v1/a2_a5_pp2/probe.py
+  h_7d8f0cc284521e 6,34-38,36,42,74-75,183-190,184-186,207-217
+examples/disaggregated_prefill_v1/a2_a5_pp2/serve-relay.sh
+  h_7d8f0cc284521e 1-17
+vllm_ascend/ops/fused_moe/routed_experts.py
+  s_e836048171a01a::t_5dd87dfee2dd7b 598,780-789
+examples/disaggregated_prefill_v1/decode_relay.py
+  s_e836048171a01a::t_502c3fa04aac7e 21-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "04c5e8f7c576638f17c7f4bd4061a901887ca407",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_e836048171a01a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6c4-fc9c-7053-9d26-4c5f98a3e452",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

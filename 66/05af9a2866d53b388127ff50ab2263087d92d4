@@ -1,0 +1,38 @@
+tests/ut/kv_offload/mooncake_v2/test_base_worker.py
+  s_480f842b4b95f0::t_2bc116589fd226 35,76,108,196,242,253,288,326,352,397,571,586
+vllm_ascend/distributed/kv_transfer/utils/owner_transfer.py
+  s_480f842b4b95f0::t_9284e7b524ea8e 609-634
+  s_480f842b4b95f0::t_3ce3f5951032a5 530-534
+  s_480f842b4b95f0::t_656096d70dc28a 179,183
+  s_480f842b4b95f0::t_5631e9a128737d 163-165,167-173,175,177-178,180-182,184-185
+  s_480f842b4b95f0::t_0013786b7c4acd 584-587,589-592
+tests/ut/distributed/kv_transfer/test_owner_p2p_stage.py
+  s_480f842b4b95f0::t_e7aabea646f7fb 7-8
+  s_480f842b4b95f0::t_3dd36df884a958 250-377
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_480f842b4b95f0::t_17c62b73f1a261 1636,1806,1819,1879
+  s_480f842b4b95f0::t_1d823b965e67e8 1807-1818,1820-1823
+  s_480f842b4b95f0::t_ea87450855cd17 1922,1925-1926,1928,1932,1935
+  s_480f842b4b95f0::t_ae3f054550e986 1877-1878,1880-1881
+  s_480f842b4b95f0::t_e280bf33a632bd 1930
+  s_480f842b4b95f0::t_c6c61a82d92781 1640-1642,1646-1647,1649-1650
+tests/ut/kv_offload/mooncake_v2/test_pull_worker.py
+  s_480f842b4b95f0::t_30deb695c63c47 2442-2482,2486-2514
+  s_480f842b4b95f0::t_cb2c2efa1c768c 2483-2485
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6605af9a2866d53b388127ff50ab2263087d92d4",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

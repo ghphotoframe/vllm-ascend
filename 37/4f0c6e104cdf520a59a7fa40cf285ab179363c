@@ -1,0 +1,25 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_compressor_triton.py
+  s_fa755745e9ef0c::t_c9d643af5b94bd 319-336
+tests/ut/models/test_c2_projection.py
+  s_fa755745e9ef0c::t_1ed18b42b26fc6 12,20,22
+vllm_ascend/models/deepseek_v41/c2_projection.py
+  s_fa755745e9ef0c::t_98eaceff8b4043 46-47
+vllm_ascend/ops/triton/compressor/compressor_triton.py
+  s_fa755745e9ef0c::t_01fd1ea356398b 107-108,136,160,184,201,244-245,294-295,302-304,309-311,315-317,327,351-352,386-387,407-408,787-790,820-821,845-846
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "374f0c6e104cdf520a59a7fa40cf285ab179363c",
+  "prompts": {},
+  "sessions": {
+    "s_fa755745e9ef0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f42-a04c-7cc1-9077-7cda8b9b2e7d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

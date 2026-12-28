@@ -1,0 +1,53 @@
+tests/ut/kv_offload/mooncake_v2/device/test_device_install.py
+  s_ea8baab9e31830::t_76de64af30a24e 15
+tests/ut/kv_offload/mooncake_v2/device/test_geometry.py
+  s_ea8baab9e31830::t_ddf4221ebe3620 14
+tests/ut/kv_offload/mooncake_v2/device/test_numeric.py
+  s_ea8baab9e31830::t_9ad56c107b778c 17
+tests/ut/kv_offload/mooncake_v2/device/test_projection.py
+  s_ea8baab9e31830::t_041f0802574ca9 14
+tests/ut/kv_offload/mooncake_v2/pull/test_lease.py
+  s_ea8baab9e31830::t_d4e8936d657c53 464,506,508
+tests/ut/kv_offload/mooncake_v2/push/test_push_admission.py
+  s_ea8baab9e31830::t_a00c3093f2a895 11-16,30
+tests/ut/kv_offload/mooncake_v2/test_instance_recovery.py
+  s_98f699a9597b07::t_47997d223fc554 36
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/binding.py
+  s_ea8baab9e31830::t_fe49a062f43312 66
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/publication.py
+  s_98f699a9597b07::t_aa5866135f2d68 361
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_schedule.py
+  s_98f699a9597b07::t_7ce4a418a526af 28,56,83
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/registration.py
+  s_ea8baab9e31830::t_2388b8a8a425cd 99
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/registry.py
+  s_ea8baab9e31830::t_97ca94f1b3272f 318
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/v41_layout.py
+  s_ea8baab9e31830::t_2c79629aa4d96c 337
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/worker_registration.py
+  s_98f699a9597b07::t_ff0c0cc873f4b2 20-21,43,56-57,96,159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "fb9dfff080ee97e76a391ba2b25ac31294e405a9",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    },
+    "s_ea8baab9e31830": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e5b-ffeb-7412-b3fd-08fa323bdeed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

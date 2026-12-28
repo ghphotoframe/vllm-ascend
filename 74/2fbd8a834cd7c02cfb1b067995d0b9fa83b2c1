@@ -1,0 +1,19 @@
+image/dev-v0.32.0.1111/image.kvhandoff.aci.yml
+  s_1ca3cc9a501d06::t_b0acc5f1eec4fd 20,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "742fbd8a834cd7c02cfb1b067995d0b9fa83b2c1",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

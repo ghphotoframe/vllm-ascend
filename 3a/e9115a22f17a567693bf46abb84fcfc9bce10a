@@ -1,0 +1,32 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/transport.py
+  s_be6baa0f4c2999::t_7329eed86554de 46-71,111-121,153,209-220
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/a2_a5_push.py
+  s_be6baa0f4c2999::t_7329eed86554de 30
+tests/ut/kv_offload/mooncake_v2/test_pp2_host_pull.py
+  s_be6baa0f4c2999::t_7329eed86554de 28,75-94
+  s_be6baa0f4c2999::t_e5b781305ee13e 95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3ae9115a22f17a567693bf46abb84fcfc9bce10a",
+  "prompts": {},
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    },
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+tests/ut/distributed/ascend_store/_mock_deps.py
+  s_98f699a9597b07::t_8c966ef174c8b4 562-564
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5e34c8453e9ceec26d97fa1c37a92cf88a4a4937",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

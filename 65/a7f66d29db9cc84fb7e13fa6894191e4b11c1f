@@ -1,0 +1,135 @@
+docs/source/user_guide/configuration/additional_config.md
+  s_cff34878fe2110::t_402f38757ccd4d 72-78
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_v41_dense_index_keys.py
+  s_cff34878fe2110::t_2938c5be3f0b13 1-58
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_v41_folded_index_writer.py
+  s_cff34878fe2110::t_4d6ce80da4d7af 1-146
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_v41_mqa_page_rows.py
+  s_cff34878fe2110::t_5ddcadf900f3ae 1-62
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_v41_packed_slot_producers.py
+  s_cff34878fe2110::t_95dba0630399b8 1-298
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_v41_sparse_long_rows.py
+  s_cff34878fe2110::t_5b887abcef5920 1-115
+tests/ut/attention/test_deepgemm_qkv_projection.py
+  s_cff34878fe2110::t_2abbfdb6fb90fa 1-57
+tests/ut/attention/test_deepgemm_wo_projection.py
+  s_cff34878fe2110::t_5e0127664f6723 1-74
+tests/ut/attention/test_dsa_v1.py
+  s_cff34878fe2110::t_34b470eaeb3005 202-224
+tests/ut/attention/test_dsa_v41.py
+  s_cff34878fe2110::t_61d71acb130bb7 5,20-58,235
+tests/ut/attention/test_dsa_v41_cp.py
+  s_cff34878fe2110::t_f46ef58796a6a5 915-924,1259,1584
+tests/ut/attention/test_dsa_v41_shared_metadata.py
+  s_cff34878fe2110::t_335b46e9b08742 16,248-252,254-256,270
+tests/ut/attention/test_dsv41_c1_sparse_route.py
+  s_cff34878fe2110::t_08cddb4e7101f8 1-141
+tests/ut/attention/test_dsv41_long_native_writer.py
+  s_cff34878fe2110::t_a2fe2f6cc8dbdb 1-129
+tests/ut/attention/test_dsv41_swa_native_writer.py
+  s_cff34878fe2110::t_50bd84f6f9d1e7 1-49
+tests/ut/distributed/kv_transfer/kv_p2p/test_mooncake_hybrid_cache_layout.py
+  s_cff34878fe2110::t_b405d500b98b38 1-35
+tests/ut/models/test_deepseek_v41_cache.py
+  s_cff34878fe2110::t_f92d7e42a89e7c 59,98-107,405-469,1388-1389
+tests/ut/models/test_deepseek_v41_dspark.py
+  s_cff34878fe2110::t_ee442b594582b5 160-165,527-530,545
+tests/ut/models/test_deepseek_v41_preprocess.py
+  s_cff34878fe2110::t_ceb782f216e907 47-48
+tests/ut/test_ascend_config.py
+  s_cff34878fe2110::t_06106400731986 228-243
+vllm_ascend/ascend_config.py
+  s_cff34878fe2110::t_f5eaacfee78269 730,732-741
+vllm_ascend/attention/deepgemm_wo_projection.py
+  s_cff34878fe2110::t_2f5378305bdf56 1-128
+vllm_ascend/attention/dsa_v1.py
+  s_cff34878fe2110::t_4f50e3743cba54 590,599-600,633,636-638,698-701,2287-2289,2360-2366,2432-2435
+vllm_ascend/attention/dsa_v41.py
+  s_cff34878fe2110::t_2843073d4f3870 19,36,73,81,86-89,96,151-159,249-252,315,389-391,395-396,438-445,457-481,507-536,540,553,563-567,570-571,574-575,652-658,661,673-679,681-701,703-716,721,723-724,727-735,737-740,744-747,760-766,769,793-795,803-824,826-828,836-861,864-869,873,881,885-908,917-919,926-1004,1031,1035-1062,1144,1171-1176,1184-1204,1273,1276-1286,1289,1307-1315,1561,1564-1628,1644-1647,1650-1659,1769-1775,1785-1788,2034-2038,2229,2239-2264,2494-2495,2497
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_hybrid_connector.py
+  s_cff34878fe2110::t_0e156a1585f26f 85,109,425-431,503,516,1163-1164,1166-1167,1169-1170,1977-1981,2022
+vllm_ascend/models/deepseek_v41/cache_config.py
+  s_cff34878fe2110::t_1021b7695d2894 20,46-70,77-81,95,103-104,116-118,146-157,216-217,223,227,230,235-257,263,268,270-271,274-288,370-373,384-387,397-403,408-410
+vllm_ascend/models/deepseek_v41/compressor.py
+  s_cff34878fe2110::t_7f3d7ee1781118 79,96
+vllm_ascend/models/deepseek_v41/deepgemm_lmhead.py
+  s_cff34878fe2110::t_dfdddafe0bfb36 1-37
+vllm_ascend/models/deepseek_v41/dspark.py
+  s_cff34878fe2110::t_6f09d90c388a28 91-94,270-276,341-346,436-438,648-650
+vllm_ascend/models/deepseek_v41/flashmla_native/flashmla_batch_swa.py
+  s_cff34878fe2110::t_88521801c4db1f 1-146
+vllm_ascend/models/deepseek_v41/flashmla_native/flashmla_builder_indices.py
+  s_cff34878fe2110::t_3c5c015bee0e2b 1-292
+vllm_ascend/models/deepseek_v41/flashmla_native/flashmla_c1_indexer.py
+  s_cff34878fe2110::t_5423458be822aa 1-201
+vllm_ascend/models/deepseek_v41/flashmla_native/flashmla_c2_indexer.py
+  s_cff34878fe2110::t_85d094d99b7629 1-440
+vllm_ascend/models/deepseek_v41/flashmla_native/flashmla_decode_metadata.py
+  s_cff34878fe2110::t_9fad462858ba8c 1-179
+vllm_ascend/models/deepseek_v41/flashmla_native/native_attention.py
+  s_cff34878fe2110::t_8a2468c5904e8a 1-332
+vllm_ascend/models/deepseek_v41/flashmla_native/native_kv.py
+  s_cff34878fe2110::t_cdd3d9a87d0b7b 1-120
+vllm_ascend/models/deepseek_v41/flashmla_native/native_vendor.py
+  s_cff34878fe2110::t_a61f6bdd7a3538 1-70
+vllm_ascend/models/deepseek_v41/flashmla_native/writer_warmup.py
+  s_cff34878fe2110::t_a7fe5d8e3f783f 1-36
+vllm_ascend/models/deepseek_v41/front_qkv_handoff.py
+  s_cff34878fe2110::t_bf9c45cc88d35e 1-164
+vllm_ascend/models/deepseek_v41/indexer.py
+  s_cff34878fe2110::t_c2702320148c3d 14,21,24,67-75,77,133-141,170,174-200,205-220
+vllm_ascend/models/deepseek_v41/mixed_quant_attention.py
+  s_cff34878fe2110::t_6ac4d50e567f87 328-335
+vllm_ascend/models/deepseek_v41/model.py
+  s_cff34878fe2110::t_d923ffc9f8ddfc 116,648-652,656-662,757-762,843-847,856,890-892,907,921,1008,1053,1055,1198-1205,1218,1248,1259-1261,1264-1267,1318,1321,2389,2527-2529
+vllm_ascend/ops/deepgemm.py
+  s_cff34878fe2110::t_cc2aff3ca7947a 5-6,8,18-37
+vllm_ascend/ops/rope_dsv4.py
+  s_cff34878fe2110::t_1df74824204c56 244-245,304-309
+vllm_ascend/ops/triton/block_table/compute_slot_mappings.py
+  s_cff34878fe2110::t_c73b1c0cf6dd77 7-8,16-31,51-54,60-62,68-71,83-86,151-212
+vllm_ascend/ops/triton/block_table/packed_slots.py
+  s_cff34878fe2110::t_f5c937781d78e5 1-16
+vllm_ascend/ops/triton/dense_index_keys.py
+  s_cff34878fe2110::t_4a81bdb7daa3a5 1-158
+vllm_ascend/ops/triton/docs/compute_slot_mappings.md
+  s_cff34878fe2110::t_83066f3d1bcc45 93-108
+vllm_ascend/ops/triton/docs/prepare_dflash_inputs.md
+  s_cff34878fe2110::t_5bbaf61a0c1943 199-208
+vllm_ascend/ops/triton/fold_indexer_cache.py
+  s_cff34878fe2110::t_cb0fda93f027e5 57-64,78,96-210
+vllm_ascend/ops/triton/quantize_mxfp4_indexer.py
+  s_cff34878fe2110::t_86a24c6e41da8d 10-11,116-122,127-130,136-143,206-218,252-256,270-301,308-314,319-322,327
+vllm_ascend/ops/triton/spec_decode/dspark_swa_indices.py
+  s_cff34878fe2110::t_416f2352efd010 53-54,57-71
+vllm_ascend/ops/triton/spec_decode/prepare_dflash_inputs.py
+  s_cff34878fe2110::t_9b31fc14b5a21a 24,135-138,230-240,315-316,394-398,442-445,447-448
+vllm_ascend/ops/vocab_parallel_embedding.py
+  s_cff34878fe2110::t_81b6230531b66f 590-603
+vllm_ascend/quantization/methods/w8a8/w8a8_mxfp8.py
+  s_cff34878fe2110::t_fb2ab04170575e 29,917-924
+vllm_ascend/worker/v2/attn_utils.py
+  s_cff34878fe2110::t_dc5ff05788db97 441,616,653-656
+vllm_ascend/worker/v2/block_table.py
+  s_cff34878fe2110::t_d7d7f901d56eb9 25,37-38,96-104,119-175
+vllm_ascend/worker/v2/model_runner.py
+  s_cff34878fe2110::t_9d7c35379e3cea 594-611,645-652
+vllm_ascend/worker/v2/packed_slots.py
+  s_cff34878fe2110::t_78185aa1872464 1-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "65a7f66d29db9cc84fb7e13fa6894191e4b11c1f",
+  "prompts": {},
+  "sessions": {
+    "s_cff34878fe2110": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27793-c234-74f3-ad53-7f6a4c32237f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  }
+}

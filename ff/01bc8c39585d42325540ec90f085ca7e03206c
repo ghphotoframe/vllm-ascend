@@ -1,0 +1,23 @@
+tests/ut/test_a5_pd_compat.py
+  s_99fc3e31c2c2f2::t_7c1dba4bb5ea53 1-40
+vllm_ascend/a5_pd_compat.py
+  s_99fc3e31c2c2f2::t_92be06d0e0bf39 1-41
+vllm_ascend/ascend_config.py
+  s_99fc3e31c2c2f2::t_86470f4b1d5d0f 2156-2161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ff01bc8c39585d42325540ec90f085ca7e03206c",
+  "prompts": {},
+  "sessions": {
+    "s_99fc3e31c2c2f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27919-b290-7b22-b971-89321ee16c00",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

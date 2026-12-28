@@ -1,0 +1,30 @@
+tests/ut/spec_decode/test_ling_dspark_prefill.py
+  s_ef6e8c3a5940df::t_d0e49fbd5a1c47 189
+  s_ef6e8c3a5940df::t_b98c3b4bb78c09 14,163
+tests/ut/models/bailing_moe_v3/test_mrope_v2.py
+  s_ef6e8c3a5940df::t_5d600981c5a941 52
+vllm_ascend/core/ling_dspark_scheduler.py
+  s_ef6e8c3a5940df::t_752565ad4e7d68 41-55
+tests/ut/core/test_ling_dspark_scheduler.py
+  s_ef6e8c3a5940df::t_752565ad4e7d68 53-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8aaecb09aa9c736938c9c8f5252a3bd02b15f077",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_b98c3b4bb78c09": 114,
+    "t_d0e49fbd5a1c47": 114
+  }
+}

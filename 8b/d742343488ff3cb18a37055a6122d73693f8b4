@@ -1,0 +1,67 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/transport.py
+  s_7503fe3bf723a2::t_7a888e0afa7e20 125-137
+  s_7503fe3bf723a2::t_c1322d902e41a0 28,138-140,174
+docs/source/developer_guide/Design_Documents/disaggregated_prefill.md
+  s_806c754fa7d3cb::t_c7c1cf1909128d 221-225,294-314
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_plan.py
+  s_7503fe3bf723a2::t_7a888e0afa7e20 15
+  s_7503fe3bf723a2::t_f976df329f5273 7-14,21,23-24,26,28,82,91
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_7503fe3bf723a2::t_7a888e0afa7e20 1837
+  s_7503fe3bf723a2::t_2332cb793a00b1 1714-1715,1835-1836
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_7503fe3bf723a2::t_7a888e0afa7e20 444-447,451,618,754,986-990
+  s_7503fe3bf723a2::t_c0802b2f638ff8 29,141,327,345,991,996
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v41.py
+  s_7503fe3bf723a2::t_7a888e0afa7e20 9
+  s_7503fe3bf723a2::t_cdb707c489afdd 54
+tests/ut/kv_offload/mooncake_v2/TRANSFER_REVIEW.md
+  s_806c754fa7d3cb::t_c7c1cf1909128d 31,73-74,110-136
+tests/ut/kv_offload/mooncake_v2/test_kv_negotiation.py
+  s_7503fe3bf723a2::t_7a888e0afa7e20 191,201-203
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v4.py
+  s_7503fe3bf723a2::t_7a888e0afa7e20 8
+  s_7503fe3bf723a2::t_c4dffc409b8cdf 64
+tests/ut/kv_offload/mooncake_v2/test_joint_pd.py
+  s_7503fe3bf723a2::t_9316569f0e22d6 295
+tests/ut/kv_offload/mooncake_v2/test_pull_ranges.py
+  s_7503fe3bf723a2::t_2d2349aa4f7a2c 184,795-833
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/plan.py
+  s_7503fe3bf723a2::t_45a02b9b7bc0e8 46-54,216-219,268
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/profiles.py
+  s_7503fe3bf723a2::t_fc68f200efdfc3 16
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/windows.py
+  s_7503fe3bf723a2::t_14fd404ea5282d 53,65
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/host_dispatch.py
+  s_7503fe3bf723a2::t_516962fc578ce4 22,69
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  s_7503fe3bf723a2::t_e6579a1ea66d30 439,441
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "8bd742343488ff3cb18a37055a6122d73693f8b4",
+  "prompts": {},
+  "sessions": {
+    "s_7503fe3bf723a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29eac-e766-7963-a22e-b40d8a2eb62d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    },
+    "s_806c754fa7d3cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298d8-e4e5-7710-8a4d-8227ff2b4b5f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_7a888e0afa7e20": 3,
+    "t_c7c1cf1909128d": 32
+  }
+}

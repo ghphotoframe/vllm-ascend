@@ -1,0 +1,43 @@
+examples/disaggregated_prefill_v1/load_balance_proxy_layerwise_server_example.py
+  s_98f699a9597b07::t_5b569565dd5b17 121-124,470-471
+tests/ut/kv_offload/mooncake_v2/s3_dev/test_proxy_result.py
+  s_98f699a9597b07::t_de5ce855e9fee5 141-230
+tests/ut/kv_offload/mooncake_v2/s5_dev/test_push_windows.py
+  s_98f699a9597b07::t_304b6a5922649b 1-470
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/backends/channel.py
+  s_98f699a9597b07::t_0260347d41d89c 50,79,165-168,206,231
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/backends/host_write.py
+  s_98f699a9597b07::t_fe803ec1e2bfa4 16,48,96-107,119,173-175,226-227,232-234,287-298,323
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/conversion.py
+  s_98f699a9597b07::t_34644f7eecdb55 129,146-149,181-200
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v41.py
+  s_98f699a9597b07::t_5832c8a7e88596 164-181,197-232,242-249
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/executor.py
+  s_98f699a9597b07::t_0c823ef042e6d3 87,89,93-94,99-109
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/native.py
+  s_98f699a9597b07::t_e537d0f8eed071 81-82,130,159-172,207-219
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/operation.py
+  s_98f699a9597b07::t_7303efaedadb01 5,13,15,19-101,103-104,136-139,184,193-195,221-229
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/publication.py
+  s_98f699a9597b07::t_62ddbe3f9675a4 39-41,54,184,203
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_data.py
+  s_98f699a9597b07::t_aa9e830a756360 19-20,60,63,81-84,209-222,231-232,241-249,255-258,347-384,503,509,514-515,528-533,540,545-557,559-560,575-579,729-730,736-739,820-822,837,867,931-937,959-961,983,996,1000-1001,1009
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/slots.py
+  s_98f699a9597b07::t_a9b1a9d3815424 83,111-134,136-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1f09c1e2275db3ac44dc36fe27ba9e2a03c95e20",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

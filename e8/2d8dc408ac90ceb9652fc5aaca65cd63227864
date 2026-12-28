@@ -1,0 +1,23 @@
+docs/source/user_guide/feature_guide/kv_cache_pool_ascend_store.md
+  s_98f699a9597b07::t_22acb129abef23 1125,1817-1839
+docs/source/user_guide/feature_guide/mooncake_hybrid_attention.md
+  s_98f699a9597b07::t_2bb93ed0bcc572 226-427
+docs/source/user_guide/feature_guide/mooncake_layerwise_adaptation_and_optimization.md
+  s_98f699a9597b07::t_3082e738c8df70 245-250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e82d8dc408ac90ceb9652fc5aaca65cd63227864",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

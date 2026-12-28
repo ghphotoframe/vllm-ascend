@@ -1,0 +1,47 @@
+tests/ut/kv_offload/mooncake_v2/s5_dev/test_both_pools.py
+  s_98f699a9597b07::t_637ce97f273884 18-21,69-70,84-86,137-149,151-155
+tests/ut/kv_offload/mooncake_v2/s5_dev/test_geometry.py
+  s_98f699a9597b07::t_124241b5c78acc 21,44-47,103-112
+tests/ut/kv_offload/mooncake_v2/s5_dev/test_pull.py
+  s_98f699a9597b07::t_f5ac97b4debec9 26,60-97,105,110-115,117,124-128
+vllm_ascend/core/kv_cache_config_builder.py
+  s_98f699a9597b07::t_b701fd53d1069d 119-122
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/exchange.py
+  s_98f699a9597b07::t_32d425827dd45c 16
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/projection.py
+  s_98f699a9597b07::t_11d2907d74e83a 14,202,207-208,333,335-341,343,357,362
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/publication.py
+  s_98f699a9597b07::t_e49ff0f49bf881 20,57-63,71-73,92,98-100,133,198-199,203-206,210,219-220,226
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/pull.py
+  s_98f699a9597b07::t_d23100b9469e0f 20,28-38,40-41,46-53,59,63,65-66,77,91-97,196,218-221
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push.py
+  s_98f699a9597b07::t_4dda6a713a2d21 14,132-149,152-156,158,162-164
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_control.py
+  s_98f699a9597b07::t_12bcf89a16c15a 15,29,106,157,169-177
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_data.py
+  s_98f699a9597b07::t_1e7b7b2dbba973 36,69-70,81,420-421,433
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_schedule.py
+  s_98f699a9597b07::t_1ab40538cbd751 15-26,36,68,142-143,215-220,298-303,315,323,329-330,338,345
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_source.py
+  s_98f699a9597b07::t_e3c38e16089ff1 197-203,213-214
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/v41_layout.py
+  s_98f699a9597b07::t_b1bd7082d5c81f 119-153,190,222,227-228,268-281,284-285,287-288,343-344,347,351,356-357
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_scheduler.py
+  s_98f699a9597b07::t_7d2ec5f28adb64 59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "4d6493bca48eb9b280afe5d425d8358d04b8280c",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+tests/ut/distributed/ascend_store/test_shared_source_hooks.py
+  s_98f699a9597b07::t_459bcadcd9fdbf 131
+tests/ut/kv_offload/mooncake_v2/device/test_push_stream.py
+  s_98f699a9597b07::t_caa630279ac377 156-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "87e486308c617405b37575bb4d46c17f7c52cb90",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

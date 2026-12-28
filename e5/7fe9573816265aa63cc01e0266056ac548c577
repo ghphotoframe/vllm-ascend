@@ -1,0 +1,24 @@
+tests/ut/distributed/ascend_store/test_pool_worker.py
+  s_480f842b4b95f0::t_bbc7a8e238dd5a 1568,1587,1589,1607,1609
+tests/ut/attention/test_dsa_v41_cp.py
+  s_480f842b4b95f0::t_bfc2c8b8a20076 836
+  s_480f842b4b95f0::t_47470e8be9d0a2 909-912
+tests/ut/kv_offload/mooncake_v2/test_pull_worker.py
+  s_480f842b4b95f0::t_c7bfe98c189332 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e57fe9573816265aa63cc01e0266056ac548c577",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+tests/ut/kv_offload/mooncake_v2/s2_acceptance/actor07c.py
+  s_98f699a9597b07::t_f1586626a60cc5 8,63,65,69,84-91,97-103,121-128,142-143,147,150-154,166-167,184
+tests/ut/kv_offload/mooncake_v2/s2_acceptance/driver07c.py
+  s_98f699a9597b07::t_d3e7157e264deb 76-78
+tests/ut/kv_offload/mooncake_v2/s2_acceptance/oracle07c.py
+  s_98f699a9597b07::t_316af0c5f0af4f 2,7-19,23,26-27,30-34,38-43,47-53,57-59,61-78,85-88,93-104,106-112
+tests/ut/kv_offload/mooncake_v2/s2_acceptance/registered_roles07c.py
+  s_98f699a9597b07::t_93b28c43725246 26-28,31-33
+tests/ut/kv_offload/mooncake_v2/s2_acceptance/sdk07c.py
+  s_98f699a9597b07::t_d9f95ae92a958c 77-82,87
+tests/ut/kv_offload/mooncake_v2/s2_acceptance/test_engine07c.py
+  s_98f699a9597b07::t_27caff9ebcd7e1 37-40,45,47-55,77,88,104,113,119,130,134,217,221
+tests/ut/kv_offload/mooncake_v2/s2_acceptance/test_tcp07c.py
+  s_98f699a9597b07::t_3179dfff337578 5,14,27,40-44,48,63-67,71,85-94,98-100,108-112,135,143-151,156,158,161-164,166-168,170,175,189,195-196,207-209,214,216,223,231,242,253,255,272
+tests/ut/kv_offload/mooncake_v2/s2_acceptance/trace07c.py
+  s_98f699a9597b07::t_d9b656bda70a37 24,45,55,62,69,73,80,84,98,120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "7eccfaedf3f38fe255c591b8514f7ec1f518fc11",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

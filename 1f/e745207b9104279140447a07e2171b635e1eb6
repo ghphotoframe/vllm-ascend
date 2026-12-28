@@ -1,0 +1,50 @@
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_03ee0a8c2fb7d9::t_d9ac40c11471cb 392-396,414-417,427,441,447-452,492
+  s_03ee0a8c2fb7d9::t_dd4666ccf435bc 453
+  s_03ee0a8c2fb7d9::t_0420267b8a3376 490-491
+  s_14c93d0b67ccde::t_ba1e8b80aa7b0d 392,395,490-492
+tests/ut/kv_offload/test_ascend_multi_connector.py
+  s_03ee0a8c2fb7d9::t_809d681e9be958 473-566
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  s_03ee0a8c2fb7d9::t_4d821d55857852 683-685
+  s_14c93d0b67ccde::t_f3554f2ed5006c 414
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_7a5de505c2a403::t_fe486d85e35871 61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "1fe745207b9104279140447a07e2171b635e1eb6",
+  "prompts": {},
+  "sessions": {
+    "s_03ee0a8c2fb7d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28852-ae71-7c91-83a2-ad69bdb89565",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Levi-JQ <jinqiyuu@163.com>"
+    },
+    "s_14c93d0b67ccde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28916-7133-7692-9133-acfa32fcdb69",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    },
+    "s_7a5de505c2a403": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29141-fc48-7573-9dc1-2d16a0ea3198",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_809d681e9be958": 53,
+    "t_d9ac40c11471cb": 53,
+    "t_dd4666ccf435bc": 53
+  }
+}

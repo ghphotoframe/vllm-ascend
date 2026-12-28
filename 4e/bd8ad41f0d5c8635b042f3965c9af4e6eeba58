@@ -1,0 +1,18 @@
+vllm_ascend/models/deepseek_v41/model.py
+  h_7d8f0cc284521e 12,413-414,417-420,1232-1233,1249-1250,1252-1253,1291-1292,1310-1311,1313-1314
+vllm_ascend/ops/fused_moe/routed_experts.py
+  h_7d8f0cc284521e 21,821-826
+vllm_ascend/trace_1p.py
+  h_7d8f0cc284521e 1-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "4ebd8ad41f0d5c8635b042f3965c9af4e6eeba58",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}
