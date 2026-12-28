@@ -1,0 +1,14 @@
+cd_config/dsv41-2p1d-tp2.yml
+  h_84ea86c168828b 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "268f03e40fe84210af8a6c8353fe0f44d2ebcd55",
+  "prompts": {},
+  "humans": {
+    "h_84ea86c168828b": {
+      "author": "123 <123>"
+    }
+  }
+}

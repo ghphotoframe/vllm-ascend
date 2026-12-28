@@ -1,0 +1,21 @@
+tests/ut/models/test_c2_projection.py
+  s_4c7ab0f14e842d::t_2f507029431f6f 3,6,27-56
+vllm_ascend/models/deepseek_v41/c2_projection.py
+  s_4c7ab0f14e842d::t_1ceb821b03aec1 5,7,10,32-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e2fa3258f94778f9a354ce632acfd3a9fdc3d930",
+  "prompts": {},
+  "sessions": {
+    "s_4c7ab0f14e842d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2493e-6a32-7163-96fe-83324691230d",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

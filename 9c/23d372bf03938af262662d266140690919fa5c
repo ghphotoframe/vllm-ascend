@@ -1,0 +1,73 @@
+docs/source/developer_guide/Design_Documents/disaggregated_prefill.md
+  s_806c754fa7d3cb::t_f66958cbe03466 89-96,108-109,163-186,215-227
+release_notes/fragments/1491.yaml
+  s_806c754fa7d3cb::t_8d2d99b77ab4a1 26-31
+tests/ut/kv_offload/mooncake_v2/test_a2_a5_push.py
+  s_806c754fa7d3cb::t_ef5ee7c0dc9b05 23,31,124,160-163,173-175,290-292,335,352-354,1001-1003
+tests/ut/kv_offload/mooncake_v2/test_conversion_routes.py
+  s_806c754fa7d3cb::t_5fa36fb2d32c75 25,129-130,208-248
+tests/ut/kv_offload/mooncake_v2/test_joint_pd.py
+  s_806c754fa7d3cb::t_9eade052ee7fa1 216,272,274-275,336-345
+tests/ut/kv_offload/mooncake_v2/test_kv_negotiation.py
+  s_806c754fa7d3cb::t_179ea75fa61f73 1-241
+tests/ut/kv_offload/mooncake_v2/test_pull_ranges.py
+  s_806c754fa7d3cb::t_e2161e0beed10b 177
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_806c754fa7d3cb::t_889817d56c279c 58,61-62,86-87,90,105,114-118,703,715-716,718,721,780,782,786,790,808,811,826,835
+vllm_ascend/distributed/kv_transfer/kv_p2p/final_prefill.py
+  s_806c754fa7d3cb::t_3fdd1f8e62a06a 39,232,245-254,339-341,445-449,498-501
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/a2_a5_push.py
+  s_806c754fa7d3cb::t_f738d0cea2e826 29,375,476,487,517,586,588,743,746
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_worker.py
+  s_806c754fa7d3cb::t_eb4c7e349dd712 717,734-736
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/completion.py
+  s_806c754fa7d3cb::t_940fa0681e953a 64,83,120-122
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v4.py
+  s_806c754fa7d3cb::t_d9cc1ca8db5549 9,63,66-71,77,79-84,177-182,189,193,197-203,207,214
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v41.py
+  s_806c754fa7d3cb::t_31541b37b72ac4 20,28-34,39,42-46,74,76,97
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/layout.py
+  s_806c754fa7d3cb::t_cbddfa487d3ec8 76,90
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/negotiation.py
+  s_806c754fa7d3cb::t_6eeb2471890247 1-66
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/plan.py
+  s_806c754fa7d3cb::t_2bd49502cabebc 12,30,41-43,45,48,50-55,57,59-61,63-69,126-128,144-145,147,149,151-154
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/planner.py
+  s_806c754fa7d3cb::t_7c6d26f79db3ec 1-40
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_plan.py
+  s_806c754fa7d3cb::t_7fed1cf5d54ab8 9,48,64-68,79
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/registry.py
+  s_806c754fa7d3cb::t_2e4aa8797734c2 8-11,18,27-29,31,116-130,211-213,215-218,225-239
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/rows.py
+  s_806c754fa7d3cb::t_7ac26ebbb9b3ab 4,21-58,64-82,84-95,97,102-114
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/staging.py
+  s_806c754fa7d3cb::t_945bf721b8aa03 15,134-136,162-164
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/transport.py
+  s_806c754fa7d3cb::t_35aa3d6da40f98 86-106
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/host_tcp.py
+  s_806c754fa7d3cb::t_9f395207eee34c 9,101,121-128,130-132,156-163,188,193-197,204-206,220
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  s_806c754fa7d3cb::t_9d958acf295efe 709-710,714-718
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_806c754fa7d3cb::t_fdbd61ad0cc0be 1464-1476
+vllm_ascend/distributed/kv_transfer/pd_config.py
+  s_806c754fa7d3cb::t_bf6d63b9d43bd4 24-38,58-59,64,72,111-130,141,144-146
+vllm_ascend/platform.py
+  s_806c754fa7d3cb::t_eec9ca2ac16256 817
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "9c23d372bf03938af262662d266140690919fa5c",
+  "prompts": {},
+  "sessions": {
+    "s_806c754fa7d3cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298d8-e4e5-7710-8a4d-8227ff2b4b5f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

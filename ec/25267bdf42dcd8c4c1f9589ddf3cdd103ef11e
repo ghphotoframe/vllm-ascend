@@ -1,0 +1,19 @@
+tests/ut/attention/test_dsa_v41_swa_chunk_meta.py
+  s_480f842b4b95f0::t_9847fff2c9c02d 166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ec25267bdf42dcd8c4c1f9589ddf3cdd103ef11e",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

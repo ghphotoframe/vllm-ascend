@@ -1,0 +1,57 @@
+examples/disaggregated_prefill_v1/a2_a5_pp2/README.md
+  h_7d8f0cc284521e 1-50
+  s_be6baa0f4c2999::t_4f6b55ac8bb2ea 1-30
+  s_be6baa0f4c2999::t_8116dcda5064e6 31-34
+examples/disaggregated_prefill_v1/a2_a5_pp2/balanced.json
+  h_7d8f0cc284521e 1
+  s_df4276b3220ad5::t_7d18669785fdd2 1
+examples/disaggregated_prefill_v1/a2_a5_pp2/decode-store.json
+  h_7d8f0cc284521e 1-9
+  s_df4276b3220ad5::t_7d18669785fdd2 1-9
+examples/disaggregated_prefill_v1/a2_a5_pp2/kv_config.py
+  h_7d8f0cc284521e 1-61
+  s_df4276b3220ad5::t_7d18669785fdd2 1-61
+examples/disaggregated_prefill_v1/a2_a5_pp2/kvpool.json
+  h_7d8f0cc284521e 1-9
+  s_df4276b3220ad5::t_7d18669785fdd2 1-9
+examples/disaggregated_prefill_v1/a2_a5_pp2/preflight.py
+  h_7d8f0cc284521e 1-28
+  s_be6baa0f4c2999::t_22d6785a84a1e1 1-28
+examples/disaggregated_prefill_v1/a2_a5_pp2/serve-decode.sh
+  h_7d8f0cc284521e 1-72
+  s_df4276b3220ad5::t_7d18669785fdd2 1-72
+examples/disaggregated_prefill_v1/a2_a5_pp2/serve-prefill.sh
+  h_7d8f0cc284521e 1-93
+  s_df4276b3220ad5::t_7d18669785fdd2 1-6,13-71,73-74,76-93
+examples/disaggregated_prefill_v1/a2_a5_pp2/stage_native_ops.py
+  h_7d8f0cc284521e 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e184356a046167ebf02b48462746c11ef9e49558",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    },
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

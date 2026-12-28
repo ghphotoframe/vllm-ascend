@@ -1,0 +1,40 @@
+vllm_ascend/patch/platform/__init__.py
+  s_1973179e0e8f49::t_72e43f15c649ae 22
+  s_1973179e0e8f49::t_e7e71dbcf16df8 85-107
+tests/ut/patch/platform/test_patch_kv_cache_spec_promotion.py
+  s_1973179e0e8f49::t_0d8c2a3ddff77c 7
+  s_1973179e0e8f49::t_0896b4094851b5 1-6,8-80
+vllm_ascend/patch/platform/patch_kv_cache_spec_promotion.py
+  s_1973179e0e8f49::t_a91d5654a0a134 1-44,46-102
+  s_1973179e0e8f49::t_ffcd24587e8026 103-106
+  s_1973179e0e8f49::t_a41b05607fd9d7 45
+experiments/kvpp_private_034/README.md
+  s_1973179e0e8f49::t_2f783cefaab9b9 1-18
+experiments/kvpp_private_034/patch_kv_cache_spec_promotion_private.py
+  s_1973179e0e8f49::t_3439a4bd75f281 1-285
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d710b85260e881616c731cbae350a7922cf5203e",
+  "prompts": {},
+  "sessions": {
+    "s_1973179e0e8f49": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "b22b2171-77cf-4190-ad61-4757b38d6441",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0896b4094851b5": 3,
+    "t_0d8c2a3ddff77c": 3,
+    "t_72e43f15c649ae": 3,
+    "t_a41b05607fd9d7": 3,
+    "t_a91d5654a0a134": 3,
+    "t_e7e71dbcf16df8": 3,
+    "t_ffcd24587e8026": 3
+  }
+}

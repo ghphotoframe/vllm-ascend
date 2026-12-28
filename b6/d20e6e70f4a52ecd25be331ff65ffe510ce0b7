@@ -1,0 +1,24 @@
+tests/ut/test_final_prefill_platform.py
+  s_806c754fa7d3cb::t_588dcf56bbae00 77-90
+vllm_ascend/platform.py
+  s_806c754fa7d3cb::t_6df7a04006629e 1127,1132,1156-1162,1164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "b6d20e6e70f4a52ecd25be331ff65ffe510ce0b7",
+  "prompts": {},
+  "sessions": {
+    "s_806c754fa7d3cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298d8-e4e5-7710-8a4d-8227ff2b4b5f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_4c58ddf990df5b": 27
+  }
+}
