@@ -1,0 +1,19 @@
+examples/disaggregated_prefill_v1/a16/proxy/gate_proxy.py
+  s_1c1806c07872d7::t_8823c87d435a29 308,474-476,850,855-856,1786-1802,1811
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "bac54174f3becdb8715b555e52d73a19d4a10927",
+  "prompts": {},
+  "sessions": {
+    "s_1c1806c07872d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2897a-29c9-7b41-81e9-dc938fc42335",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

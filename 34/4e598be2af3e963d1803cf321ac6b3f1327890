@@ -1,0 +1,30 @@
+tests/ut/engram/test_platform_bridge.py
+  s_963f283fefd5c9::t_dde90878d24a87 136
+  s_963f283fefd5c9::t_cf1b41935febb0 150
+  s_963f283fefd5c9::t_fdb9dc382f4ec8 15
+  s_963f283fefd5c9::t_d068e395bc787e 137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "344e598be2af3e963d1803cf321ac6b3f1327890",
+  "prompts": {},
+  "sessions": {
+    "s_963f283fefd5c9": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "4f0e41ed-8473-449d-9d40-f2162b1aba7d",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1add94f75a687e": 124,
+    "t_659e48aac99e20": 124,
+    "t_cf1b41935febb0": 124,
+    "t_d068e395bc787e": 124,
+    "t_dde90878d24a87": 124,
+    "t_fdb9dc382f4ec8": 124
+  }
+}

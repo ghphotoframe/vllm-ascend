@@ -1,0 +1,24 @@
+image/dev-v0.35.0.1225/image_arm64_a5_py312_download.aci.yml
+  s_73d1f87e59762c::t_93d8df6aad9e70 8,14,22
+image/dev-v0.35.0.1225/Dockerfile_arm64_a5_py312_download
+  s_73d1f87e59762c::t_93d8df6aad9e70 1,4-6,8,11-12,14-15,21-48,52-76,79-85,88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "667516b0f71c83e20d3ec9c67f1a4874905ac7af",
+  "prompts": {},
+  "sessions": {
+    "s_73d1f87e59762c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac24-abd2-7471-bd2c-5012611208b8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_93d8df6aad9e70": 23
+  }
+}

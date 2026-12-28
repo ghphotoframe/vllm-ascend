@@ -1,0 +1,33 @@
+docs/source/user_guide/configuration/additional_config.md
+  s_be6baa0f4c2999::t_758780acf5f618 46,200
+vllm_ascend/ascend_config.py
+  s_be6baa0f4c2999::t_822c2c2ff49c9b 302,309-310
+vllm_ascend/distributed/eplb/eplb_state.py
+  s_be6baa0f4c2999::t_4693909a474664 219-222,226
+vllm_ascend/platform.py
+  s_be6baa0f4c2999::t_41eaebb4d4ebb2 117-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "2981a4ea3020d9e2c4b1346c33fce9f256c63d5c",
+  "prompts": {},
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    },
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

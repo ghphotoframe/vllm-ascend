@@ -1,0 +1,16 @@
+tests/ut/model_loader/rfork/test_load_coordinator.py
+  h_7f90d739f44eac 1-68
+vllm_ascend/model_loader/rfork/rfork_loader.py
+  h_7f90d739f44eac 90,94-105,111-118,121,125-126,133,153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "febdb29ced404ceff73eaaf8e77ba860ee5a9d77",
+  "prompts": {},
+  "humans": {
+    "h_7f90d739f44eac": {
+      "author": "shelly <shelly@U-W9NMH7QJ-2344.local>"
+    }
+  }
+}

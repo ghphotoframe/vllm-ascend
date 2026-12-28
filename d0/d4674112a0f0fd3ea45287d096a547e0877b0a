@@ -1,0 +1,19 @@
+scripts/submit_eve_vl.py
+  s_5cfdc3efffc86c::t_c92c0afb0a786c 79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d0d4674112a0f0fd3ea45287d096a547e0877b0a",
+  "prompts": {},
+  "sessions": {
+    "s_5cfdc3efffc86c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20bab-7a8c-7b52-8d85-c7b2217eb27f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  }
+}

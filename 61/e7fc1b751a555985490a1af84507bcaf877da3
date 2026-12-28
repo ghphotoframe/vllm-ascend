@@ -1,0 +1,41 @@
+docs/source/user_guide/configuration/additional_config.md
+  s_ae878733767172::t_3afbf92967203a 78
+vllm_ascend/models/deepseek_v41/model.py
+  s_ae878733767172::t_f70ed277bcd4a7 1269-1273
+  s_ae878733767172::t_a26f7071211870 1283,1294-1316
+docs/source/user_guide/feature_guide/shared_engram_cann.md
+  s_ae878733767172::t_7bf73a14d6b5a5 1-86
+tests/ut/models/test_deepseek_v41/test_shared_cann_slots.py
+  s_ae878733767172::t_6ae7fede737d3e 198-201
+  s_ae878733767172::t_80365807a83507 173-174
+  s_ae878733767172::t_d5b669debe2f7b 1-2,4-108,110-172,175-197,202-204,206-208
+  s_ae878733767172::t_1f2a1daca49d36 3,109,205,209
+vllm_ascend/shared_engram_cann.py
+  s_ae878733767172::t_1f2a1daca49d36 54,61,125
+  s_ae878733767172::t_8ca07fc0356dc0 1-53,55-60,62-124
+vllm_ascend/ascend_config.py
+  s_ae878733767172::t_54d322bcad844f 526-532
+  s_ae878733767172::t_26aa0e897f399c 861
+  s_ae878733767172::t_b4d3554fa23b85 490,496-497,508-512
+vllm_ascend/models/deepseek_v41/engram/shared_cann.py
+  s_ae878733767172::t_1f2a1daca49d36 3,78,153,181
+  s_ae878733767172::t_a3c7c52a1382b9 1-2,4-77,79-152,154-180
+docs/source/user_guide/feature_guide/index.md
+  s_ae878733767172::t_700e5b6455e8de 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "61e7fc1b751a555985490a1af84507bcaf877da3",
+  "prompts": {},
+  "sessions": {
+    "s_ae878733767172": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "300c0aea-1854-45c9-925a-13d1c32c978c",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,122 @@
+tests/ut/distributed/ascend_store/test_metrics.py
+  s_480f842b4b95f0::t_0a814aea570110 41-42,45,54,56-64,79-84,92-97
+tests/ut/attention/test_dsa_v41_cp.py
+  s_480f842b4b95f0::t_0a814aea570110 1730-1886
+release_notes/fragments/22502.yaml
+  s_480f842b4b95f0::t_0a814aea570110 1-26
+tests/ut/attention/test_pcp_owner_stage.py
+  s_480f842b4b95f0::t_0a814aea570110 1-218
+tests/ut/attention/test_pcp_owner_vmm.py
+  s_480f842b4b95f0::t_0a814aea570110 1-539
+vllm_ascend/attention/context_parallel/dsa_v41_cp.py
+  s_480f842b4b95f0::t_0a814aea570110 13,16,21-26,28,279-299,600-604,610-616,688-747,759-766,824,826-831,850-851,854,860-864,870-872
+vllm_ascend/attention/context_parallel/pcp_owner_kv.py
+  s_480f842b4b95f0::t_0a814aea570110 1-196
+tests/ut/test_ascend_config.py
+  s_480f842b4b95f0::t_0a814aea570110 44,57,144-244
+  s_480f842b4b95f0::t_79af58e68f9fb0 245-246
+tests/ut/models/test_engram_defaults.py
+  s_480f842b4b95f0::t_0a814aea570110 69-81
+vllm_ascend/attention/context_parallel/pcp_owner_timing.py
+  s_480f842b4b95f0::t_0a814aea570110 1-71
+vllm_ascend/attention/context_parallel/pcp_owner_vmm.py
+  s_480f842b4b95f0::t_0a814aea570110 1-1265
+tests/ut/distributed/ascend_store/test_owner_transfer.py
+  s_480f842b4b95f0::t_0a814aea570110 1-95
+vllm_ascend/worker/v2/attn_utils.py
+  s_480f842b4b95f0::t_0a814aea570110 841-946,1261-1282,1291,1299-1301,1310-1324,1666,1672-1679,1691,1695,1710,1740-1802,1835-1836,1840,1843,1847-1850,1853
+tests/ut/distributed/kv_transfer/test_owner_p2p_stage.py
+  s_480f842b4b95f0::t_0a814aea570110 1-157
+vllm_ascend/worker/v2/spec_decode/dspark/speculator.py
+  s_480f842b4b95f0::t_0a814aea570110 26,43-52,74-75,92-97,108-155,271-277,557-558
+vllm_ascend/core/kv_cache_config_builder.py
+  s_480f842b4b95f0::t_0a814aea570110 167-169,193-195,317
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/backend/mooncake_backend.py
+  s_480f842b4b95f0::t_0a814aea570110 437-439
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_scheduler.py
+  s_480f842b4b95f0::t_0a814aea570110 48-51,108-109,111,183-187,417,419-428,1117-1126,1130,1136-1148
+tests/ut/distributed/kv_transfer/test_mooncake_transfer_engine.py
+  s_480f842b4b95f0::t_0a814aea570110 174-214
+vllm_ascend/distributed/kv_transfer/kv_p2p/sfa_pd_rd2h/dspark_context.py
+  s_480f842b4b95f0::t_0a814aea570110 65-71
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/metrics.py
+  s_480f842b4b95f0::t_0a814aea570110 34-49,63-70,81-94,97-105,107-111,166-216,226-246
+vllm_ascend/attention/dsa_v41.py
+  s_480f842b4b95f0::t_0a814aea570110 11,33-35,253-255,282-285,368-867,877-1126,1128-1130,1142-1150,1156-1161,1171,1181,1217,1252,1377-1380,1389,1393,1547-1573,1585,1587-1592,1596-1713,1740,2037-2040,2060
+tests/ut/attention/test_pcp_owner_kv.py
+  s_480f842b4b95f0::t_0a814aea570110 1-210
+vllm_ascend/distributed/kv_transfer/utils/owner_transfer.py
+  s_480f842b4b95f0::t_0a814aea570110 1-480
+release_notes/fragments/23232.yaml
+  s_480f842b4b95f0::t_0a814aea570110 1-40
+tests/ut/distributed/ascend_store/test_timing.py
+  s_480f842b4b95f0::t_0a814aea570110 1-48
+tests/ut/models/test_engram_shared_rdma.py
+  s_480f842b4b95f0::t_0a814aea570110 449-450,455-477
+  s_480f842b4b95f0::t_756d7331aaa259 478-479
+tests/ut/models/test_deepseek_v41_owner_capacity.py
+  s_480f842b4b95f0::t_0a814aea570110 1-90
+vllm_ascend/ascend_config.py
+  s_480f842b4b95f0::t_0a814aea570110 400-492,572-582,629-631,773-785,938
+  s_480f842b4b95f0::t_abcb2b93268e7e 399
+tests/ut/attention/test_dsa_v41_swa_chunk_meta.py
+  s_480f842b4b95f0::t_0a814aea570110 1-276
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_hybrid_connector.py
+  s_480f842b4b95f0::t_0a814aea570110 65-74,116-121,359,375,463-474,479-480,505,567-570,597,837-844,846-847,884-927,930,949-954,957-961,1040-1049,1077-1085,1094-1099,1117-1121,1299-1310,1324-1358,2118-2172,2184-2187,2204
+vllm_ascend/models/deepseek_v41/cache_config.py
+  s_480f842b4b95f0::t_0a814aea570110 10,52-121,228,259-268,278,282,285-309,328-331,344-345,348,353,376,381,383,385-395,401,412-418,431-433,435-458,460-477,479-503
+vllm_ascend/models/deepseek_v41/engram/shared_rdma.py
+  s_480f842b4b95f0::t_0a814aea570110 32-61,81-85,193,282,846
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/kv_transfer.py
+  s_480f842b4b95f0::t_0a814aea570110 28-31,428-430,442-444,542-550,1051-1064,1070-1075,1079-1080,1083-1103,1139-1141,1153,1159,1289-1307,1318-1329,1335-1336
+docs/source/user_guide/configuration/additional_config.md
+  s_480f842b4b95f0::t_0a814aea570110 75,457-501
+  s_480f842b4b95f0::t_b3e691a2f0f6c6 502
+vllm_ascend/attention/context_parallel/pcp_owner_stage.py
+  s_480f842b4b95f0::t_0a814aea570110 1-550
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/ascend_store_connector.py
+  s_480f842b4b95f0::t_0a814aea570110 297-299
+tests/deepseek_v41_utils.py
+  s_480f842b4b95f0::t_0a814aea570110 269,285,290,303
+tests/ut/distributed/ascend_store/test_pool_worker.py
+  s_480f842b4b95f0::t_0a814aea570110 2416-2438
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/timing.py
+  s_480f842b4b95f0::t_0a814aea570110 1-59
+tests/ut/distributed/ascend_store/test_scheduler_device.py
+  s_480f842b4b95f0::t_0a814aea570110 1-43
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/backend/base.py
+  s_480f842b4b95f0::t_0a814aea570110 64-70,72-75,77-82,95-99
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_worker.py
+  s_480f842b4b95f0::t_0a814aea570110 88-96,142-144,152,852-877,886-890,901-908,966-974,978-985,987-993,1001-1005,1372-1399,1450-1460,1465-1474,1480-1493,1685-1687,1701-1702,1751-1760,1840-1850,1853-1871,1874,1876-1877,1929-1943,2096,2099-2103,2106,2108,2189-2192
+docs/source/user_guide/feature_guide/kv_cache_pool_ascend_store.md
+  s_480f842b4b95f0::t_0a814aea570110 85-106
+tests/ut/kv_offload/test_mooncake_hybrid_connector.py
+  s_480f842b4b95f0::t_0a814aea570110 146-188
+vllm_ascend/distributed/kv_transfer/utils/mooncake_transfer_engine.py
+  s_480f842b4b95f0::t_0a814aea570110 132-152,154-160,162-167
+vllm_ascend/worker/v2/model_runner.py
+  s_480f842b4b95f0::t_0a814aea570110 102-106,293-297,1377-1400,1406-1408,1450-1452
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_connector.py
+  s_480f842b4b95f0::t_0a814aea570110 69-78,137-143,301,317,407-418,423-426,451,525-527,561,943-978,1116-1120,1591-1603,1616-1651,2848-2901,2903-2915,2917-2918,2920-2932,2946-2949,2966
+release_notes/fragments/22958.yaml
+  s_480f842b4b95f0::t_0a814aea570110 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b1182b1bf48c495131c1991413b3c613c570652a",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a814aea570110": 556
+  }
+}

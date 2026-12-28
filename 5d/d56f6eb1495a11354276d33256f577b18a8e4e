@@ -1,0 +1,46 @@
+examples/disaggregated_prefill_v1/a16/proxy/load_balance_proxy_server_example.py
+  s_1c1806c07872d7::t_aac594865a99f0 1-1621
+examples/disaggregated_prefill_v1/a16/selftest.py
+  s_1c1806c07872d7::t_aac594865a99f0 1-146
+examples/disaggregated_prefill_v1/a16/proxy/pd_trace.py
+  s_1c1806c07872d7::t_aac594865a99f0 1-135
+examples/disaggregated_prefill_v1/a16/proxy/broker.py
+  s_1c1806c07872d7::t_aac594865a99f0 1-114
+examples/disaggregated_prefill_v1/a16/check_d.py
+  s_1c1806c07872d7::t_aac594865a99f0 1-24
+examples/disaggregated_prefill_v1/a16/proxy/fifo.py
+  s_1c1806c07872d7::t_aac594865a99f0 1-50,52-211
+  s_1c1806c07872d7::t_755b53f2333c44 51
+examples/disaggregated_prefill_v1/a16/README.md
+  s_1c1806c07872d7::t_aac594865a99f0 1-79
+examples/disaggregated_prefill_v1/a16/make_core.py
+  s_1c1806c07872d7::t_aac594865a99f0 1-12,14-94
+  s_1c1806c07872d7::t_eccce1560f8558 13
+examples/disaggregated_prefill_v1/a16/report.py
+  s_1c1806c07872d7::t_aac594865a99f0 1-118
+examples/disaggregated_prefill_v1/a16/proxy/poolprobe.py
+  s_1c1806c07872d7::t_aac594865a99f0 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "5dd56f6eb1495a11354276d33256f577b18a8e4e",
+  "prompts": {},
+  "sessions": {
+    "s_1c1806c07872d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2897a-29c9-7b41-81e9-dc938fc42335",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1d8f2511e356bb": 138,
+    "t_23b5351c2adffa": 135,
+    "t_8536fbe72c0ecb": 135,
+    "t_aac594865a99f0": 135,
+    "t_f823498a4bbc15": 139
+  }
+}

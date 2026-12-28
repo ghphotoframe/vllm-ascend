@@ -1,0 +1,172 @@
+csrc/engram_routeb/routeb_model_layout.h
+  s_ae878733767172::t_0a04ca08db855b 1-28
+csrc/engram_routeb/build_a5_routeb.sh
+  s_ae878733767172::t_bbeccedcc74035 1-84
+csrc/engram_routeb/routeb_model_direct_view.h
+  s_ae878733767172::t_eb8ff81a08372c 1-11,13-51,53,59-63,67-79
+  s_ae878733767172::t_143fbf8ec81d54 12
+  s_ae878733767172::t_39c653a9fae0b3 54-58,64-66
+  s_ae878733767172::t_2d77c1c312af2a 52
+csrc/engram_routeb/routeb_lease.h
+  s_ae878733767172::t_a5e12164cac3f7 1
+  s_ae878733767172::t_d8846b7e08298a 2-89
+vllm_ascend/ascend_config.py
+  s_ae878733767172::t_a5e12164cac3f7 419
+csrc/engram_routeb/build_cpu.sh
+  s_ae878733767172::t_ddf56f94d8db45 28-31
+csrc/engram_routeb/routeb_direct_read_abi.h
+  s_ae878733767172::t_7625e7ef582a45 12-18
+  s_ae878733767172::t_d41f9ce250da55 1-11,19-542
+vllm_ascend/models/deepseek_v41/engram/shared_routeb.py
+  s_ae878733767172::t_b323a8a8e096e3 27-30
+  s_ae878733767172::t_4554e1d9d6f65e 195,197
+  s_ae878733767172::t_a5e12164cac3f7 2,146
+  s_ae878733767172::t_ee91344e9c9149 19-20
+csrc/engram_routeb/routeb_reader_backend.h
+  s_ae878733767172::t_a4af2c86947f52 18
+  s_ae878733767172::t_fe6236e07026c5 78
+csrc/engram_routeb/routeb_model_abi.h
+  s_ae878733767172::t_a5e12164cac3f7 33
+csrc/engram_routeb/routeb_ra_common.h
+  s_ae878733767172::t_4554e1d9d6f65e 1-2
+  s_ae878733767172::t_6ed75d07169675 3-161
+csrc/engram_routeb/README.md
+  s_ae878733767172::t_4b6ea1cef0e658 1-120
+csrc/engram_routeb/native.cpp
+  s_ae878733767172::t_27ffe0fa090dd2 9,15-19
+csrc/engram_routeb/routeb_model_direct_view.cpp
+  s_ae878733767172::t_fbcfd939310383 163,166-168
+  s_ae878733767172::t_2c2012868b07ae 91-95
+  s_ae878733767172::t_67d36ab7159349 204-207
+  s_ae878733767172::t_3caca776b74b54 96-99,102-103,106-107
+  s_ae878733767172::t_91f49660967828 255-260
+  s_ae878733767172::t_f79a2a4eb2eaf8 1-90,100-101,104-105,108-162,164-165,169-203,208-254,261-278
+csrc/engram_routeb/routeb_proc_metrics.h
+  s_ae878733767172::t_a5e12164cac3f7 1
+  s_ae878733767172::t_3c53ff222cf923 2-64
+csrc/engram_routeb/routeb_control_proto.h
+  s_ae878733767172::t_2a37ef693769e2 42-47
+  s_ae878733767172::t_46f20286f39dde 56
+  s_ae878733767172::t_c35624fa480067 1-41,48-55,57-458
+csrc/engram_routeb/routeb_plan.cpp
+  s_ae878733767172::t_a5e12164cac3f7 1-198
+csrc/engram_routeb/routeb_fulltable.h
+  s_ae878733767172::t_a5e12164cac3f7 1
+  s_ae878733767172::t_2b6b8d0b7e5440 2-153
+csrc/engram_routeb/routeb_fulltable_register.cpp
+  s_ae878733767172::t_a5e12164cac3f7 1
+  s_ae878733767172::t_f5b34c3206ad3a 2-103
+csrc/engram_routeb/routeb_reader_api.h
+  s_ae878733767172::t_a68d5d9c1d6a39 4,116-122
+  s_ae878733767172::t_a5e12164cac3f7 1
+  s_ae878733767172::t_9464704cc55c80 40-41,43
+  s_ae878733767172::t_cf5ea130ffd66b 64
+csrc/engram_routeb/routeb_plan.h
+  s_ae878733767172::t_a5e12164cac3f7 1-70
+csrc/engram_routeb/routeb_direct_read_kernel.cpp
+  s_ae878733767172::t_e21c8ea8f41245 3,14-15,64,111,145
+  s_ae878733767172::t_d41f9ce250da55 1-2,4-13,16-63,65-110,112-144,146-438
+csrc/engram_routeb/routeb_layout.h
+  s_ae878733767172::t_a5e12164cac3f7 1
+  s_ae878733767172::t_86312e89a631ce 2-89
+csrc/engram_routeb/kernel/CMakeLists.txt
+  s_ae878733767172::t_7f99cd528b9eb1 1-73
+.gitignore
+  s_ae878733767172::t_4554e1d9d6f65e 241-242
+csrc/engram_routeb/routeb_control_proto.cpp
+  s_ae878733767172::t_ac0507d0f32f5e 711-713
+  s_ae878733767172::t_4006803031ac73 1-710,714-827
+csrc/engram_routeb/routeb_batch_abi.h
+  s_ae878733767172::t_f0933e8613267d 1-61
+csrc/engram_routeb/routeb_fulltable.cpp
+  s_ae878733767172::t_30aecc303b410f 1-502
+csrc/engram_routeb/routeb_identity.cpp
+  s_ae878733767172::t_17427b2cbc90b8 1-114
+csrc/engram_routeb/routeb_identity.h
+  s_ae878733767172::t_e2d458aa6ba0b1 1-27
+csrc/engram_routeb/routeb_layout.cpp
+  s_ae878733767172::t_82e181eed70eff 1-132
+csrc/engram_routeb/routeb_lease.cpp
+  s_ae878733767172::t_b6f4a4b8d96465 1-185
+csrc/engram_routeb/routeb_oracle.cpp
+  s_ae878733767172::t_bf153d239b4d36 1-241
+csrc/engram_routeb/routeb_oracle.h
+  s_ae878733767172::t_85e42e921ecb12 1-80
+csrc/engram_routeb/routeb_owner_server.cpp
+  s_ae878733767172::t_42168859f64430 1-583
+csrc/engram_routeb/routeb_owner_server_proto.cpp
+  s_ae878733767172::t_501b6c1331282a 1-425
+csrc/engram_routeb/routeb_owner_server_proto.h
+  s_ae878733767172::t_7d1265eb5ddc0a 1-88
+csrc/engram_routeb/routeb_planes.cpp
+  s_ae878733767172::t_31534085fc38fd 1-148
+csrc/engram_routeb/routeb_planes.h
+  s_ae878733767172::t_5e3424ba715f7c 1-55
+csrc/engram_routeb/routeb_proc_metrics.cpp
+  s_ae878733767172::t_8b990209f8d5af 1-193
+csrc/engram_routeb/routeb_process_common.h
+  s_ae878733767172::t_ebc59214fa2269 1-98
+csrc/engram_routeb/routeb_ra_common.cpp
+  s_ae878733767172::t_16c5eb5dfee310 1-721
+csrc/engram_routeb/routeb_sha256.cpp
+  s_ae878733767172::t_bb92313296aa8d 1-204
+csrc/engram_routeb/routeb_sha256.h
+  s_ae878733767172::t_6d7cda909b82ac 1-37
+csrc/engram_routeb/routeb_socket.cpp
+  s_ae878733767172::t_45bb6a1303a8fd 1-140
+csrc/engram_routeb/routeb_socket.h
+  s_ae878733767172::t_64a64bc532dc63 1-16
+csrc/engram_routeb/tests/test_routeb_direct_wqe_cpu.cpp
+  s_ae878733767172::t_eb4309c3ecc586 1-456
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9b5b234d009e12a1e7f4e9b4bc33ce86c44d1512",
+  "prompts": {},
+  "sessions": {
+    "s_ae878733767172": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "300c0aea-1854-45c9-925a-13d1c32c978c",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a04ca08db855b": 282,
+    "t_143fbf8ec81d54": 282,
+    "t_27ffe0fa090dd2": 282,
+    "t_2a37ef693769e2": 282,
+    "t_2c2012868b07ae": 282,
+    "t_2d77c1c312af2a": 282,
+    "t_39c653a9fae0b3": 282,
+    "t_3caca776b74b54": 282,
+    "t_4554e1d9d6f65e": 282,
+    "t_46f20286f39dde": 282,
+    "t_4b6ea1cef0e658": 282,
+    "t_67d36ab7159349": 282,
+    "t_7625e7ef582a45": 282,
+    "t_78d1a8a96bb6ef": 282,
+    "t_7f99cd528b9eb1": 282,
+    "t_91f49660967828": 282,
+    "t_9464704cc55c80": 282,
+    "t_a4af2c86947f52": 282,
+    "t_a5e12164cac3f7": 282,
+    "t_a68d5d9c1d6a39": 282,
+    "t_ac0507d0f32f5e": 282,
+    "t_b323a8a8e096e3": 282,
+    "t_bbeccedcc74035": 282,
+    "t_cf5ea130ffd66b": 282,
+    "t_d41f9ce250da55": 281,
+    "t_dd48b3a48a822a": 282,
+    "t_ddf56f94d8db45": 282,
+    "t_e21c8ea8f41245": 282,
+    "t_eb8ff81a08372c": 281,
+    "t_ee91344e9c9149": 282,
+    "t_f79a2a4eb2eaf8": 281,
+    "t_fbcfd939310383": 282,
+    "t_fe6236e07026c5": 282
+  }
+}

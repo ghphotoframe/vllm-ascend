@@ -1,0 +1,31 @@
+docs/source/tutorials/features/pd_disaggregation_mooncake_multi_node.md
+  s_14c93d0b67ccde::t_c14b6e54fb235d 519-524
+examples/disaggregated_prefill_v1/A2_A5_HOST_TCP_PUSH.md
+  s_14c93d0b67ccde::t_dd7fe3a9e84c4b 25-32
+tests/ut/kv_offload/mooncake_v2/test_a2_a5_push.py
+  s_14c93d0b67ccde::t_1a7ebf86de734c 148
+tests/ut/kv_offload/test_a2_a5_host_tcp_cpu.py
+  s_14c93d0b67ccde::t_c55e6209bd63ee 278,280,296-317,319,321,624,634,639
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/a2_a5.py
+  s_14c93d0b67ccde::t_f14a889d14bc1e 51-52,84-87,92,225,254
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/a2_a5_push.py
+  s_14c93d0b67ccde::t_8508922245f2dd 22,91,202
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/staging.py
+  s_14c93d0b67ccde::t_71e5c1380ecd2f 14,29,32-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "e407cb6f5e077e317ff1ccde142cf27a6d43699c",
+  "prompts": {},
+  "sessions": {
+    "s_14c93d0b67ccde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28916-7133-7692-9133-acfa32fcdb69",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

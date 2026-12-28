@@ -1,0 +1,38 @@
+vllm_ascend/attention/utils.py
+  s_8bf236288ebc6a::t_ac4d37664fe54b 374-377,449-453,486-495
+vllm_ascend/spec_decode/dspark_proposer.py
+  s_8bf236288ebc6a::t_8ca19f51f0e384 131-139
+  s_8bf236288ebc6a::t_ac4d37664fe54b 83-105,140-156,318-322,332,365-383,415-422,469-474
+vllm_ascend/spec_decode/dflash_proposer.py
+  s_8bf236288ebc6a::t_ac4d37664fe54b 315-320,323
+vllm_ascend/attention/mla_v1.py
+  s_8bf236288ebc6a::t_ac4d37664fe54b 744-746,748,877-882,884,937-941,948-949,998-1004,1010-1013
+vllm_ascend/attention/sfa_v1.py
+  s_8bf236288ebc6a::t_ac4d37664fe54b 448,450-451,740-744,764-766,771,774-776,804
+vllm_ascend/attention/ling_csa.py
+  s_8bf236288ebc6a::t_ac4d37664fe54b 287,369-375,393,401-407,443-460,491-494,528-570,584,590,609,631,642-643,657,692,714,720,723,725,728,746-750,764,810,852,861,864-866,873-875,883-885,899,961,982,988,995,997,1000,1018-1022,1047,1132-1142,1163,1173-1180,1184,1189-1196
+vllm_ascend/models/ling_dspark.py
+  s_8bf236288ebc6a::t_ac4d37664fe54b 80-92,94-108,123-130,150-159
+vllm_ascend/worker/model_runner_v1.py
+  s_8bf236288ebc6a::t_ac4d37664fe54b 3777-3779
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "a1a01f44d3b3464b5ab226d2544144dba63bc9e3",
+  "prompts": {},
+  "sessions": {
+    "s_8bf236288ebc6a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f5147e50-3193-477d-82ce-e50c55a75ae6",
+        "model": "antchat/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "zhenghaojiang@antgroup.com <zhenghaojiang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8ca19f51f0e384": 26,
+    "t_ac4d37664fe54b": 26
+  }
+}

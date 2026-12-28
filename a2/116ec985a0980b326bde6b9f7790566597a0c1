@@ -1,0 +1,40 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/conversion.py
+  s_ea8baab9e31830::t_be92f48de712c8 12,149-167
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/native.py
+  s_ea8baab9e31830::t_3a8d7d2f1830a3 6,49-89
+  s_ea8baab9e31830::t_52f9f572bc1203 90-91
+tests/ut/kv_offload/mooncake_v2/s5_acceptance/test_numeric13.py
+  s_ea8baab9e31830::t_be37ee19a6798b 39-53,55-75
+  s_ea8baab9e31830::t_6c42b5122d9cbf 54
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_data.py
+  s_ea8baab9e31830::t_08a3c197ff1dd6 137-140,302,324,397-408,413-415
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/operation.py
+  s_ea8baab9e31830::t_5633b3f2df5599 59,77-84,131-132,136-138
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v41.py
+  s_ea8baab9e31830::t_172965110a42e5 10,183,208-211,215-226,232-236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "a2116ec985a0980b326bde6b9f7790566597a0c1",
+  "prompts": {},
+  "sessions": {
+    "s_ea8baab9e31830": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e5b-ffeb-7412-b3fd-08fa323bdeed",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_08a3c197ff1dd6": 35,
+    "t_172965110a42e5": 35,
+    "t_3a8d7d2f1830a3": 35,
+    "t_5633b3f2df5599": 35,
+    "t_6c42b5122d9cbf": 35,
+    "t_be37ee19a6798b": 35,
+    "t_be92f48de712c8": 35
+  }
+}
