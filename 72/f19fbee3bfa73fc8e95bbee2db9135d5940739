@@ -1,0 +1,30 @@
+tests/ut/attention/test_mla_v1.py
+  s_c3a3df07f3a649::t_10cf44c03e09ce 1201-1202,1204
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_189e3dc1589b59 59-64,69,81-84,89-92,99,105,110,112,119-120,122,151,155,157-158,162,167-168
+  s_c3a3df07f3a649::t_869bf46f0cb9a2 78-80,85-88,93-98,121,148
+tests/ut/ops/test_mla.py
+  s_c3a3df07f3a649::t_69cf0e5c714d56 9,547,579-583,586-594
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "72f19fbee3bfa73fc8e95bbee2db9135d5940739",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_10cf44c03e09ce": 80,
+    "t_189e3dc1589b59": 1,
+    "t_69cf0e5c714d56": 80,
+    "t_869bf46f0cb9a2": 1
+  }
+}

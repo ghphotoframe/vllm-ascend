@@ -1,0 +1,29 @@
+tests/ut/attention/test_mla_v1.py
+  s_c3a3df07f3a649::t_a1d4b689041641 48,1210-1212
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_0d70c2d1228e34 13-18,22-25,35-37
+tests/ut/quantization/configs/test_modelslim_config.py
+  s_c3a3df07f3a649::t_23aa36b621abea 28,550-554,567
+tests/ut/worker/test_model_runner_v2.py
+  s_c3a3df07f3a649::t_0ad0b52839ad6e 983
+vllm_ascend/models/__init__.py
+  s_c3a3df07f3a649::t_703e8463db8622 26-27,55-59
+vllm_ascend/utils.py
+  s_c3a3df07f3a649::t_5bec20fb70e9fc 1203-1208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "648b818b4a5d7b8188ded4c42f0d355381e5f84b",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

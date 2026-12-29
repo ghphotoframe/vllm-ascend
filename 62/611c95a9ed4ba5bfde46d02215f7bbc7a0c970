@@ -1,0 +1,29 @@
+tests/ut/core/test_utils.py
+  s_c3a3df07f3a649::t_28aeaea99f90f6 50,52-53,67-68
+vllm_ascend/utils.py
+  s_c3a3df07f3a649::t_cc4658a58e8219 1253-1258
+  s_c3a3df07f3a649::t_670971b94cbe05 1259
+tests/ut/_310p/ops/test_mm_encoder_attention_310.py
+  s_c3a3df07f3a649::t_d751c9a00ed656 31,39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "62611c95a9ed4ba5bfde46d02215f7bbc7a0c970",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_28aeaea99f90f6": 38,
+    "t_cc4658a58e8219": 38,
+    "t_d751c9a00ed656": 38
+  }
+}

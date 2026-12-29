@@ -1,0 +1,51 @@
+tests/ut/worker/test_model_runner_v2.py
+  s_c3a3df07f3a649::t_e3ff8a0f4ad719 1069
+tests/ut/attention/test_mla_prolog_v3_route.py
+  s_c3a3df07f3a649::t_103e565b58cccd 257,780,783-784,796-797,1506,1513,1530,1532,1539,1543-1544,1550,1659,1715-1716,1719,1724,1726,1733,1735
+tests/ut/attention/test_mla_cp.py
+  s_c3a3df07f3a649::t_41e7ce9a241f31 103
+tests/ut/core/test_utils.py
+  s_c3a3df07f3a649::t_6a480d80eb0a20 67-68
+tests/ut/_310p/ops/test_mm_encoder_attention_310.py
+  s_c3a3df07f3a649::t_6a480d80eb0a20 38-39
+tests/ut/quantization/configs/test_modelslim_config.py
+  s_c3a3df07f3a649::t_e3ff8a0f4ad719 562
+tests/ut/ops/test_mla.py
+  s_c3a3df07f3a649::t_e3ff8a0f4ad719 602,604-605
+tests/ut/attention/test_mla_v1.py
+  s_c3a3df07f3a649::t_30c8734fdfa5cb 1185-1220,1281-1294,1423,1447,2931,2954
+  s_c3a3df07f3a649::t_0e184c8cb836a2 946,1141-1184
+vllm_ascend/attention/mla_v1.py
+  s_c3a3df07f3a649::t_a9620f3a3ec845 587,2398,2400-2401,4105-4107
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_a07b7610371122 14-16,48,54-57,88,93,101
+  s_c3a3df07f3a649::t_6a480d80eb0a20 32,34,45,63,65,69,72-73,82-87,89-92,94-95,97-98,100,102-106,111-113,115,119,126,128-130,132-134,138-139,144-145
+  s_c3a3df07f3a649::t_6dc9fd79912bcc 17,38-40,135,140-141
+tests/ut/attention/test_mla_output_gate.py
+  s_c3a3df07f3a649::t_e3ff8a0f4ad719 72-74,78,80-83,87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8f678cfca98bbc593bbb6c2d9d9d794cc505f344",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_103e565b58cccd": 7,
+    "t_30c8734fdfa5cb": 7,
+    "t_41e7ce9a241f31": 70,
+    "t_6a480d80eb0a20": 7,
+    "t_a07b7610371122": 70,
+    "t_a9620f3a3ec845": 70,
+    "t_e3ff8a0f4ad719": 70
+  }
+}

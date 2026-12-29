@@ -1,0 +1,63 @@
+tests/ut/attention/test_mla_prolog_v3_route.py
+  s_c3a3df07f3a649::t_1ffddb31869585 1631-1638
+vllm_ascend/models/bailing_moe_v3.py
+  s_c3a3df07f3a649::t_edc2f8a34a9d13 20,57
+  s_c3a3df07f3a649::t_aeba950ed7e367 5,9,12,14,19,21-56,58-61,99-104
+  s_c3a3df07f3a649::t_80ae9e81ca3173 63-64,71-72,82-88,93,96-98,106-107
+  s_c3a3df07f3a649::t_5165fe4cba7944 105
+vllm_ascend/worker/v2/spec_decode/mtp/speculator.py
+  s_c3a3df07f3a649::t_02acdef10994e6 17-19,26-29
+vllm_ascend/attention/mla_v1.py
+  s_c3a3df07f3a649::t_cb87497de165f3 4104
+  s_c3a3df07f3a649::t_aeba950ed7e367 3,1270,4102-4103
+  s_c3a3df07f3a649::t_906e4561a760ab 915
+  s_c3a3df07f3a649::t_effbf2e589ad37 450,1135
+  s_c3a3df07f3a649::t_34de4de33541c8 517-522
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_282a435a38496a 87
+  s_c3a3df07f3a649::t_54b68ab2d4648e 56,61-62,92-93
+  s_c3a3df07f3a649::t_1ffddb31869585 54,66
+tests/ut/quantization/configs/test_modelslim_config.py
+  s_c3a3df07f3a649::t_63c5842a7bf726 573
+  s_c3a3df07f3a649::t_1ffddb31869585 557-559,561-562,570-572
+vllm_ascend/worker/v2/model_runner.py
+  s_c3a3df07f3a649::t_bf0dc4c0086a1f 421-423
+tests/ut/attention/test_mla_layerwise_load_cpu.py
+  s_c3a3df07f3a649::t_aeba950ed7e367 160
+tests/ut/attention/test_flashmla_prolog_v3_cpu.py
+  s_c3a3df07f3a649::t_aeba950ed7e367 107,458
+tests/ut/worker/test_model_runner_v2.py
+  s_c3a3df07f3a649::t_d016990ecbcbc9 1070,1104-1105
+tests/ut/attention/test_mla_v1.py
+  s_c3a3df07f3a649::t_cac031e1d1d08c 1329,1331-1337,1339-1342
+  s_c3a3df07f3a649::t_1bd7ea7d16cb01 1231-1236,1243,1248-1255,1257,1267,1284-1297,1307,1309-1322,1325-1328,1343
+  s_c3a3df07f3a649::t_63bfe1ab018572 1345-1355
+  s_c3a3df07f3a649::t_66acf65fdf12e8 1230,1344
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c6e2de6c2c4323606fb66d7a18bd6a1f77a18017",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1bd7ea7d16cb01": 8,
+    "t_1ffddb31869585": 1,
+    "t_282a435a38496a": 1,
+    "t_54b68ab2d4648e": 1,
+    "t_906e4561a760ab": 8,
+    "t_aeba950ed7e367": 14,
+    "t_cac031e1d1d08c": 14,
+    "t_edc2f8a34a9d13": 14,
+    "t_effbf2e589ad37": 8
+  }
+}
