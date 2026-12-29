@@ -24,6 +24,7 @@ vllm_ascend/models/bailing_moe_v3.py
   },
   "trace_turns": {
     "t_7671da0b3ba99c": 80,
-    "t_8d3561c2314c7c": 80
+    "t_8d3561c2314c7c": 80,
+    "t_c8bee83b9f3f45": 88
   }
 }
