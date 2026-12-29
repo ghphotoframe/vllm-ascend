@@ -1,0 +1,35 @@
+vllm_ascend/attention/mla_v1.py
+  s_c3a3df07f3a649::t_5130319ecbb957 1,465,515-520,822,927-933,955,1025,1153
+tests/ut/attention/test_mla_v1.py
+  s_c3a3df07f3a649::t_a1794a01c65728 19,1032-1037,1280-1288,1298-1531
+  s_c3a3df07f3a649::t_6bf64b16457630 1540
+vllm_ascend/models/bailing_moe_v3.py
+  s_c3a3df07f3a649::t_add942aae1df1e 82-85
+  s_c3a3df07f3a649::t_0c6f8cf7ef9bad 3,46,65,67,90-116
+  s_c3a3df07f3a649::t_bd73990acb6d88 5,7-10,12-14,17-36,38-45,47-64,66,68-81,86-89
+vllm_ascend/models/__init__.py
+  s_c3a3df07f3a649::t_1dd87a73974a34 13-19
+  s_c3a3df07f3a649::t_265e27e0a9231a 11-12,24-27
+tests/ut/worker/v2/test_speculator.py
+  s_c3a3df07f3a649::t_d4ad230eca60a7 385-405
+vllm_ascend/ops/rotary_embedding.py
+  s_c3a3df07f3a649::t_851926118702c4 95-99
+vllm_ascend/worker/v2/spec_decode/mtp/speculator.py
+  s_c3a3df07f3a649::t_ffe571df76358f 17-20,27-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ccfe47b86c26818f88357a90c34b20264fc70128",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}

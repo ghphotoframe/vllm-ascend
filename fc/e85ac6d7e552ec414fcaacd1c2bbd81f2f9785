@@ -1,0 +1,19 @@
+vllm_ascend/models/__init__.py
+  s_c3a3df07f3a649::t_1dd87a73974a34 25,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fce85ac6d7e552ec414fcaacd1c2bbd81f2f9785",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

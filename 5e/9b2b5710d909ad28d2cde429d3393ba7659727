@@ -1,0 +1,38 @@
+image/dev-v0.35.0.1225/image_x86_a2_py312_api.aci.yml
+  s_73d1f87e59762c::t_cfd8eca3fad2b3 6,27,73,85
+image/dev-v0.35.0.1225/image_arm64_a3_py312.aci.yml
+  s_73d1f87e59762c::t_cfd8eca3fad2b3 17,58,90,102
+image/dev-v0.35.0.1225/README.md
+  s_73d1f87e59762c::t_cfd8eca3fad2b3 11-13,15,29
+image/dev-v0.35.0.1225/image_arm64_a3_py312_api.aci.yml
+  s_73d1f87e59762c::t_cfd8eca3fad2b3 6,27,73,85
+image/dev-v0.35.0.1225/image_x86_a2_py312.aci.yml
+  s_73d1f87e59762c::t_cfd8eca3fad2b3 17,58,90,102
+image/dev-v0.35.0.1225/image.aci.yml
+  s_73d1f87e59762c::t_cfd8eca3fad2b3 57,103,155,171,187,239,255,271,323,339
+image/dev-v0.35.0.1225/image_arm64_a5_py312.aci.yml
+  s_73d1f87e59762c::t_cfd8eca3fad2b3 17,58,90,102
+image/dev-v0.35.0.1225/image_api.aci.yml
+  s_73d1f87e59762c::t_cfd8eca3fad2b3 6,69,121,137,153,205,221,237,289,305
+image/dev-v0.35.0.1225/image_arm64_a5_py312_api.aci.yml
+  s_73d1f87e59762c::t_cfd8eca3fad2b3 6,27,73,85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5e9b2b5710d909ad28d2cde429d3393ba7659727",
+  "prompts": {},
+  "sessions": {
+    "s_73d1f87e59762c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac24-abd2-7471-bd2c-5012611208b8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_cfd8eca3fad2b3": 53
+  }
+}

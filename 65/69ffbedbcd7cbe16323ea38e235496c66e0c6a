@@ -1,0 +1,21 @@
+tests/ut/kv_offload/mooncake_v2/s5_acceptance/test_facade13.py
+  s_98f699a9597b07::t_e5bd1fc944679c 9
+tests/ut/kv_offload/mooncake_v2/s5_acceptance/test_numeric13.py
+  s_98f699a9597b07::t_5811812a966289 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "6569ffbedbcd7cbe16323ea38e235496c66e0c6a",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

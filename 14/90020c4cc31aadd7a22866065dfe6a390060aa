@@ -1,0 +1,114 @@
+image/dev-v0.35.0.1225/cpuinfo/build.sh
+  s_73d1f87e59762c::t_693ff239f46864 1-16
+image/dev-v0.35.0.1225/image_arm64_a5_py312_api.aci.yml
+  s_73d1f87e59762c::t_0c5b49623f3f99 9,12
+  s_73d1f87e59762c::t_693ff239f46864 1-8,10-11,13-90
+image/dev-v0.35.0.1225/a5-wheels.sha256
+  s_73d1f87e59762c::t_e58fe44d421b34 1-23
+image/dev-v0.35.0.1225/cpuinfo/README.md
+  s_73d1f87e59762c::t_693ff239f46864 1-17
+image/dev-v0.35.0.1225/vllm_production_logging_config.json
+  s_73d1f87e59762c::t_693ff239f46864 1-36
+image/dev-v0.35.0.1225/a5-constraints.txt
+  s_73d1f87e59762c::t_c90e5b590d2723 1-39
+image/dev-v0.35.0.1225/cpuinfo/filter.patch
+  s_73d1f87e59762c::t_693ff239f46864 1-5
+image/dev-v0.35.0.1225/Dockerfile_arm64_a5_py312
+  s_73d1f87e59762c::t_aa1bcd4747266b 87,92,173-175,199-201
+  s_73d1f87e59762c::t_54884e01446db3 23-32,37-40
+  s_73d1f87e59762c::t_a4ad98e86567f2 44,46-49,65,67-70,73,77-80,94,98-100,103-104,111,113-120
+  s_73d1f87e59762c::t_9711e00d0c0b30 53,55,57-58,107
+  s_73d1f87e59762c::t_64c4ed52ce7eed 1-22,33-36,41,133-172,176-198
+  s_73d1f87e59762c::t_956a040abd272e 42-43,45,50-52,54,56,59-64,66,71-72,74-76,81-86,88-91,93,95-97,101-102,105-106,108-110,112,121-132,202-210
+image/dev-v0.35.0.1225/verify_a5.py
+  s_73d1f87e59762c::t_0f8359d4f69b70 48-49,95-96
+  s_73d1f87e59762c::t_3d35bbdb206521 6,71-85,123-124
+  s_73d1f87e59762c::t_ad3ecb5f8534a1 1-5,7-47,50-70,86-94,97-122,125-131
+image/dev-v0.35.0.1225/vllm_logging_config.json
+  s_73d1f87e59762c::t_693ff239f46864 1-34
+image/dev-v0.35.0.1225/README.md
+  s_73d1f87e59762c::t_1f627f54428ceb 1-18,24
+  s_73d1f87e59762c::t_43c20d68515704 19-22
+  s_73d1f87e59762c::t_9711e00d0c0b30 23
+image/dev-v0.35.0.1225/cpuinfo/pack.py
+  s_73d1f87e59762c::t_693ff239f46864 1-16
+image/dev-v0.35.0.1225/image_arm64_a5_py312.aci.yml
+  s_73d1f87e59762c::t_693ff239f46864 1-15,19,26-27,29,35,41-52,54-63,65-69,71-107
+  s_73d1f87e59762c::t_0c5b49623f3f99 16-18,20-25,28,30-34,36-40,53,64,70
+image/dev-v0.35.0.1225/cpuinfo/cpuinfo-bc3c01e.tar.gz
+  s_73d1f87e59762c::t_6a7d8bf6b6a8ac 1-3
+image/pkg/arm64/wheels/cannbot_arena_net_ops-0.3.0-cp312-cp312-linux_aarch64.whl
+  s_73d1f87e59762c::t_bfe4df1a198da2 1-3
+image/pkg/arm64/wheels/cannbotdsl-0.8.2-cp312-cp312-linux_aarch64.whl
+  s_73d1f87e59762c::t_5fa4328e4fca7d 1-3
+image/pkg/arm64/wheels/deep/deep_ep_ascend-1.1.0+ga161447.p2.cann9.3.0.20261203200000-cp312-cp312-manylinux_2_35_aarch64.whl
+  s_73d1f87e59762c::t_68162d39c171a7 1-3
+image/pkg/arm64/wheels/deep/deep_gemm_ascend-0.1.6+gfd5d22d.p2.cann9.3.0.20261203200000-cp312-cp312-manylinux_2_35_aarch64.whl
+  s_73d1f87e59762c::t_d001c6ca8d75ba 1-3
+image/pkg/arm64/wheels/deep/deep_gemm_pod-0.1.6+gd488218.p1.cann9.3.0.20261203200000-cp312-cp312-linux_aarch64.whl
+  s_73d1f87e59762c::t_56fa1f3997744e 1-3
+image/pkg/arm64/wheels/deep/deep_jit_cache_a5-26.12.0+p2.cann9.3.0.20261203200000.tl0115-py3-none-manylinux_2_35_aarch64.whl
+  s_73d1f87e59762c::t_11fa09fbc5034c 1-3
+image/pkg/arm64/wheels/deep/deep_select_ascend-1.0.0+gbfa4507.p2.cann9.3.0.20261203200000-cp312-cp312-manylinux_2_35_aarch64.whl
+  s_73d1f87e59762c::t_bef227b84b63fe 1-3
+image/pkg/arm64/wheels/deep/flash_mla_ascend-0.1.0+gbfba1fd.p2.cann9.3.0.20261203200000-py3-none-manylinux_2_34_aarch64.manylinux_2_35_aarch64.whl
+  s_73d1f87e59762c::t_534a9e8069f0dc 1-3
+image/pkg/arm64/wheels/deep/tile_kernels-2.2.0+g370fc7f.p2.cann9.3.0.20261203200000-py3-none-any.whl
+  s_73d1f87e59762c::t_e4f47525526750 1-3
+image/pkg/arm64/wheels/flash_attn_npu-0.6.0.post2+npu950cann93torch213torchnpu2130post1apiallabitrue-cp312-cp312-linux_aarch64.whl
+  s_73d1f87e59762c::t_5888561f985f81 1-3
+image/pkg/arm64/wheels/flash_linear_attention_npu_a5-26.11.0.dev20261210+f7a61ae-py3-none-manylinux_2_34_aarch64.whl
+  s_73d1f87e59762c::t_3ab76df075c0a5 1-3
+image/pkg/arm64/wheels/memcache_hybrid-1.3.1-cp312-cp312-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl
+  s_73d1f87e59762c::t_eb7b819552d22e 1-3
+image/pkg/arm64/wheels/memfabric_hybrid-1.3.1-cp312-cp312-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl
+  s_73d1f87e59762c::t_15617b463e3969 1-3
+image/pkg/arm64/wheels/mindie_motor_coord-3.3.0.dev20261207-py3-none-linux_aarch64.whl
+  s_73d1f87e59762c::t_97f128c5873c47 1-3
+image/pkg/arm64/wheels/mooncake_transfer_engine_npu-0.3.14.post1-cp312-cp312-manylinux_2_35_aarch64.whl
+  s_73d1f87e59762c::t_afd416ccfc134f 1-3
+image/pkg/arm64/wheels/temp-torch/torch-2.13.0+cpu-cp312-cp312-manylinux_2_28_aarch64.whl
+  s_73d1f87e59762c::t_9cccf424d19d51 1-3
+image/pkg/arm64/wheels/torch_npu-2.13.0.post1+dev20261216-cp312-cp312-manylinux_2_28_aarch64.whl
+  s_73d1f87e59762c::t_3a5c093bd5e6af 1-3
+image/pkg/arm64/wheels/torchaudio-2.11.0+cpu-cp312-cp312-manylinux_2_28_aarch64.whl
+  s_73d1f87e59762c::t_9b13f3f331cea4 1-3
+image/pkg/arm64/wheels/torchvision-0.28.0+cpu-cp312-cp312-manylinux_2_28_aarch64.whl
+  s_73d1f87e59762c::t_3a76a1add3edfe 1-3
+image/pkg/arm64/wheels/triton_ascend-3.6.0+dev20261215-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_34_aarch64.whl
+  s_73d1f87e59762c::t_f3821d43fb9743 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1490020c4cc31aadd7a22866065dfe6a390060aa",
+  "prompts": {},
+  "sessions": {
+    "s_73d1f87e59762c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac24-abd2-7471-bd2c-5012611208b8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_0c5b49623f3f99": 8,
+    "t_0f8359d4f69b70": 8,
+    "t_1f627f54428ceb": 8,
+    "t_3d35bbdb206521": 8,
+    "t_43c20d68515704": 11,
+    "t_54884e01446db3": 11,
+    "t_64c4ed52ce7eed": 8,
+    "t_693ff239f46864": 7,
+    "t_956a040abd272e": 8,
+    "t_9711e00d0c0b30": 10,
+    "t_a4ad98e86567f2": 11,
+    "t_aa1bcd4747266b": 11,
+    "t_ab9ef249642cdd": 10,
+    "t_ad3ecb5f8534a1": 8,
+    "t_c90e5b590d2723": 7,
+    "t_e58fe44d421b34": 11
+  }
+}

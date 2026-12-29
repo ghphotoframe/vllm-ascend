@@ -1,0 +1,45 @@
+image/dev-v0.35.0.1225/a2-constraints.txt
+  s_73d1f87e59762c::t_aa6cf2a3aff5f3 1-29
+image/dev-v0.35.0.1225/a2-downloads.txt
+  s_73d1f87e59762c::t_aa6cf2a3aff5f3 1-10,12-13
+  s_73d1f87e59762c::t_1862da88f5a4a5 11
+image/dev-v0.35.0.1225/verify_a2.py
+  s_73d1f87e59762c::t_aa6cf2a3aff5f3 1-38
+image/dev-v0.35.0.1225/image_x86_a2_py312.aci.yml
+  s_73d1f87e59762c::t_aa6cf2a3aff5f3 1-107
+image/dev-v0.35.0.1225/image_x86_a2_py312_api.aci.yml
+  s_73d1f87e59762c::t_aa6cf2a3aff5f3 1-90
+image/dev-v0.35.0.1225/Dockerfile_x86_a2_py312
+  s_73d1f87e59762c::t_4ce5071274448d 1-211
+image/dev-v0.35.0.1225/a2-wheels.sha256
+  s_73d1f87e59762c::t_aa6cf2a3aff5f3 1-2
+image/dev-v0.35.0.1225/README.md
+  s_73d1f87e59762c::t_1862da88f5a4a5 1,3,9,13,23-32
+image/pkg/x86/libs/libmspti.so
+  s_73d1f87e59762c::t_a6b21ee50ceb53 1-3
+image/pkg/x86/wheels/mindstudio_monitor-26.2.0-cp312-cp312-linux_x86_64.whl
+  s_73d1f87e59762c::t_6e502372cf7d76 1-3
+image/pkg/x86/wheels/openyuanrong_datasystem-0.9.2-cp312-cp312-manylinux_2_28_x86_64.whl
+  s_73d1f87e59762c::t_da44133677c9ba 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "61add3ba618dddbdb6144d49a2c7a271474fb89d",
+  "prompts": {},
+  "sessions": {
+    "s_73d1f87e59762c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac24-abd2-7471-bd2c-5012611208b8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_1862da88f5a4a5": 44,
+    "t_4ce5071274448d": 44,
+    "t_aa6cf2a3aff5f3": 44
+  }
+}

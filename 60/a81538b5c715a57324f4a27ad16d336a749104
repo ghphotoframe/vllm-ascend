@@ -1,0 +1,21 @@
+tests/ut/kv_offload/mooncake_v2/s1_acceptance/fixture04.py
+  s_98f699a9597b07::t_2c1b880af78274 55,59,76,94-96
+tests/ut/kv_offload/mooncake_v2/s1_acceptance/test_select04.py
+  s_98f699a9597b07::t_659157aa8bfeef 52-66,78,81-82,91,175,198,449,476-478,693-695,698-706,750-771
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "60a81538b5c715a57324f4a27ad16d336a749104",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

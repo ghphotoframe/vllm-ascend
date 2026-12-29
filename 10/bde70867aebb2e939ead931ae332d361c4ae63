@@ -1,0 +1,14 @@
+vllm_ascend/model_loader/rfork/rfork_loader.py
+  h_1ad788e7a7a165 89,96-116,840
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "10bde70867aebb2e939ead931ae332d361c4ae63",
+  "prompts": {},
+  "humans": {
+    "h_1ad788e7a7a165": {
+      "author": "shelly <shelly@Mac.bbrouter>"
+    }
+  }
+}
