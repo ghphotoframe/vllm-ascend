@@ -71,28 +71,54 @@ _mla_preprocess() → mla_preprocess_decode() → exec_kv_decode()
 
 #### 主模型和草稿模型按图文坐标计算旋转位置编码
 
-`prepare_attn()` 构建 MLA 元数据时只有一维position，调用`get_cos_and_sin_mla(position)`查找cos/sin。Ling-3.2-flash需要使用时间、高度、宽度三个坐标通过上游自定义的`select_cos_sin(3d_position)`查找旋转所需的 cos/sin，但是三维坐标要到 `model_states.prepare_inputs()` 才能拿到，因此在`prepare_attn()` 识别新增变量`model_writes_cos_sin`，表示由模型自己写cos/sin，`model_writes_cos_sin=True`则跳过框架的一维的cos/sin获取。`models/__init__.py` 注册 `models/bailing_moe_v3.py` 中的图文模型子类，由它的 model_states子类负责在 `model_states.prepare_inputs()`阶段按照三维坐标查找cos/sin，在进入forward之前把cos/sin准备好。
+`prepare_attn()` 构建 MLA 元数据时只有一维 position，默认调用 `get_cos_and_sin_mla(position)` 查找 cos/sin。Ling-3.2-flash 需要使用时间、高度、宽度三个坐标，通过上游自定义的 `select_cos_sin(3d_position)` 查找旋转所需的 cos/sin，但是三维坐标要到 `model_state.prepare_inputs()` 阶段才能拿到。
 
-假设本批有 2 行 decode、3 行图像 prefill，最后补齐 1 行。
+因此，在公共 MLA 中新增 `ModelMLARotary` 接口，允许模型自定义 cos/sin 的更新逻辑。`AscendMLAImpl.model_rotary` 默认为 `None`，沿用框架原有逻辑。当模型提供 `ModelMLARotary` 实例时，`prepare_attn()` 跳过框架的一维查表，仅返回全局 cos/sin 缓冲区的切片，随后在 `AscendMLAImpl.forward()` 中调用 `model_rotary.update(attn_metadata)`，由模型自行更新 cos/sin。
+
+`models/__init__.py` 注册 `models/bailing_moe_v3.py` 中的图文模型子类，由其 `AscendBailingMoeV3ModelState` 在初始化时为不同的 MLA 层设置对应的 `ModelMLARotary` 实例。
+
+- **主模型首个 MLA 层**：`_BailingTargetRotary` 重写 `update()`，使用 `prepare_inputs()` 准备好的三维坐标查表并写入 cos/sin。
+- **主模型后续 MLA 层**：直接使用 `ModelMLARotary` 基类，`update()` 默认为空，复用首层写入的 cos/sin。
+- **MTP 草稿模型**：`_BailingDraftRotary` 重写 `update()`，第一次草稿复用主模型的 cos/sin，后续草稿根据当前 position 和请求对应的 `position_delta` 更新 cos/sin。
+- 由于主模型的 input_batch.idx_mapping 地址可能随 batch 变化，ModelRunner 将草稿模型地址固定、原地更新的 idx_mapping 引用共享给 ModelState，确保 MTP 在图回放和请求换序时仍能获取正确的 position_delta。
 
 ```text
-AscendBailingMoeV3ModelState.__init__()
-    └── ★ 为百灵图文模型的 MLA 层设置 model_writes_cos_sin=True
+★ 新增公共接口 ModelMLARotary
+    └── update(attn_metadata) → 默认空实现，允许子类重写
 
-execute_model()
-    ├── prepare_attn() → AscendMLAMetadataBuilder.build()
-    │   └── ★ _get_metadata_rope() 跳过一维查表
-    │       └── ★ get_mla_rotary_buffers() → 引用 _cos_mla 和 _sin_mla 的切片
-    │           ├── decode  [0:2]
-    │           └── prefill [2:6]，含补齐行
-    ├── ★ AscendBailingMoeV3ModelState.prepare_inputs()
-    │   └── _update_rotary() → select_cos_sin(三维坐标)
-    │       ├── 原地写入有效行 [0:5]
-    │       └── 补齐行 5 → cos=1，sin=0
-    └── AscendMLAImpl.forward() → 从同一切片读取系数，旋转 Q、K
+模型初始化
+    └── ★ layer.impl.model_rotary: ModelMLARotary | None
+        ├── 普通模型 → None
+        └── Ling-3.2-flash (AscendBailingMoeV3ModelState)
+            ├── 主模型MLA 层 → _BailingTargetRotary()  继承并重写 update
+            └── MTP 草稿层   → _BailingDraftRotary()   继承并重写 update
+
+每批推理
+    ├── prepare_attn()
+    │   └── ★ _get_metadata_rope()
+    │       ├── model_rotary is None
+    │       │   └── 框架按原有逻辑查表，准备 cos/sin
+    │       └── model_rotary is not None
+    │           └── 跳过查表，只返回全局 cos/sin 缓冲区切片
+    │
+    ├── prepare_inputs()
+    │   └── rope_state 准备百灵所需的三轴坐标 P
+    │
+    └── AscendMLAImpl.forward()
+        ├── ★ model_rotary is None
+        │   └── 直接使用框架准备好的 cos/sin
+        │
+        ├── ★ model_rotary is not None
+        │   └── self.model_rotary.update(attn_metadata)
+        │       ├── _BailingTargetRotary.update()
+        │       │   └── select_cos_sin(P) → 写入整批 cos/sin
+        │       └── _BailingDraftRotary.update()
+        │           ├── draft_index = 0 → 复用主模型 cos/sin
+        │           └── draft_index > 0 → 按请求偏移更新 cos/sin
+        │
+        └── 复用原有 MLA 融合算子，完成 Q、K 旋转
 ```
 
-`ops/rotary_embedding.py` 提供访问已有缓冲区的接口，图回放时可沿用相同的内存地址。多 token 预测（MTP）的第一步与主模型的行顺序相同，直接复用主模型的系数。后续草稿步中，`worker/v2/spec_decode/mtp/speculator.py` 的 `AscendMTPSpeculator._decode()` 在模型提供 `prepare_mtp_rotary()` 时调用它。每个请求的位置偏移量只用于计算旋转位置，写入 KV Cache 的 slot 保持不变。
 
 </details>
 
