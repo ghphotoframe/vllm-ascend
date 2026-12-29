@@ -1,0 +1,23 @@
+examples/disaggregated_prefill_v1/a2_a5_pp2/multi_probe.py
+  s_e836048171a01a::t_daca18d5421eee 1-100
+  s_e836048171a01a::t_f703fcf677b878 101-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "d863810de9ffc879d4465cf53308ad6b7aa60db4",
+  "prompts": {},
+  "sessions": {
+    "s_e836048171a01a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a6c4-fc9c-7053-9d26-4c5f98a3e452",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_daca18d5421eee": 2
+  }
+}

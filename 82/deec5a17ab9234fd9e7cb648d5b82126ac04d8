@@ -1,0 +1,19 @@
+docs/source/tutorials/models/dsv41_a5_prefill/README.md
+  s_fa755745e9ef0c::t_304ecd8afd5f7a 75-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "82deec5a17ab9234fd9e7cb648d5b82126ac04d8",
+  "prompts": {},
+  "sessions": {
+    "s_fa755745e9ef0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f42-a04c-7cc1-9077-7cda8b9b2e7d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

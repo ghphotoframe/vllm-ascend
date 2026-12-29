@@ -1,0 +1,37 @@
+image/dev-v0.35.0.1225/Dockerfile_arm64_a5_py312
+  s_73d1f87e59762c::t_5a62c20fe12b3a 1-2,25,29,111-123
+  s_73d1f87e59762c::t_101d561f47a5bb 24
+image/dev-v0.35.0.1225/a5-constraints.txt
+  s_73d1f87e59762c::t_5a62c20fe12b3a 29-35
+image/dev-v0.35.0.1225/Dockerfile_arm64_a3_py312
+  s_73d1f87e59762c::t_5a62c20fe12b3a 1-2,27,31
+  s_73d1f87e59762c::t_101d561f47a5bb 26
+image/dev-v0.35.0.1225/a5-downloads.txt
+  s_73d1f87e59762c::t_5a62c20fe12b3a 1-7
+image/dev-v0.35.0.1225/verify_a5.py
+  s_73d1f87e59762c::t_5a62c20fe12b3a 73-74
+image/dev-v0.35.0.1225/README.md
+  s_73d1f87e59762c::t_67717d9f31a2c5 1,3,7-12,18,24-28,30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "65a0bc6af5ec5ade60c9387631af40ff4b60a21f",
+  "prompts": {},
+  "sessions": {
+    "s_73d1f87e59762c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac24-abd2-7471-bd2c-5012611208b8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_101d561f47a5bb": 40,
+    "t_298071f51f0607": 37,
+    "t_5a62c20fe12b3a": 40,
+    "t_67717d9f31a2c5": 40
+  }
+}

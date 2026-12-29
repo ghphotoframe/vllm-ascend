@@ -1,0 +1,31 @@
+examples/a5_pd_repro/bundle.py
+  s_99fc3e31c2c2f2::t_05bd028e00c29e 1-31
+examples/a5_pd_repro/check.py
+  s_99fc3e31c2c2f2::t_bc9bf69f4de13a 1-35
+examples/a5_pd_repro/deploy.sh
+  s_99fc3e31c2c2f2::t_ed3887ae7481f8 1-18
+examples/a5_pd_repro/mooncake.json
+  s_99fc3e31c2c2f2::t_2ad72992c7c051 1
+examples/a5_pd_repro/prepare.sh
+  s_99fc3e31c2c2f2::t_2c8525de0f60f8 1-42
+examples/a5_pd_repro/start-d.sh
+  s_99fc3e31c2c2f2::t_5dab80c7d25ea9 1-83
+examples/a5_pd_repro/start-p.sh
+  s_99fc3e31c2c2f2::t_fcb0f1c4e6ddfd 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a8096079b1785260d9347bc8a34c3140dc3f9d63",
+  "prompts": {},
+  "sessions": {
+    "s_99fc3e31c2c2f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27919-b290-7b22-b971-89321ee16c00",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

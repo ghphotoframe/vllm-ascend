@@ -1,0 +1,20 @@
+vllm_ascend/distributed/kv_transfer/utils/owner_transfer.py
+  s_480f842b4b95f0::t_4dba0211592b34 76-79
+  s_480f842b4b95f0::t_243c0490e7daa6 110-117,123-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "066bd8c6deca757d38e8f506c02b474c8824f335",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+tests/ut/kv_offload/mooncake_v2/r3_acceptance/cpu_vector.py
+  s_7503fe3bf723a2::t_03c7f55797cb3f 16-18
+tests/ut/kv_offload/mooncake_v2/s1_acceptance/rig05a.py
+  s_7503fe3bf723a2::t_fcafe0a3f681ba 18
+tests/ut/kv_offload/mooncake_v2/s1_acceptance/rig05b.py
+  s_7503fe3bf723a2::t_a25069ca4274fb 146
+tests/ut/kv_offload/mooncake_v2/s1_acceptance/rig06.py
+  s_7503fe3bf723a2::t_e8fdf0417b989f 16
+tests/ut/kv_offload/mooncake_v2/s1_acceptance/test_edge05b.py
+  s_7503fe3bf723a2::t_ae726502f95b9d 287
+tests/ut/kv_offload/mooncake_v2/s1_dev/test_cleanup.py
+  s_7503fe3bf723a2::t_de210258873067 10
+tests/ut/kv_offload/mooncake_v2/s1_dev/test_control.py
+  s_7503fe3bf723a2::t_388d77b229a841 12-13
+tests/ut/kv_offload/mooncake_v2/s1_dev/test_engine.py
+  s_7503fe3bf723a2::t_21562afa1deb6f 12-17
+tests/ut/kv_offload/mooncake_v2/s1_dev/test_execution.py
+  s_7503fe3bf723a2::t_925f01e648912c 13-15,19
+tests/ut/kv_offload/mooncake_v2/s5_acceptance/test_glm_engine13.py
+  s_7503fe3bf723a2::t_cae40a99745c6e 9-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "fcaeac3a6d725c040ec7dc9329cdc83210206a86",
+  "prompts": {},
+  "sessions": {
+    "s_7503fe3bf723a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29eac-e766-7963-a22e-b40d8a2eb62d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

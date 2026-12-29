@@ -1,0 +1,21 @@
+examples/disaggregated_prefill_v1/a2_a5_pp2/README.md
+  s_be6baa0f4c2999::t_27ecc45c2e5bea 76-85
+examples/disaggregated_prefill_v1/a2_a5_pp2/probe.py
+  s_be6baa0f4c2999::t_b296bcc6e9e35f 2,18-22,52,66-70,193-197,210-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "a1aae34c05142af6e14b8c37ae0508f510e7fc07",
+  "prompts": {},
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

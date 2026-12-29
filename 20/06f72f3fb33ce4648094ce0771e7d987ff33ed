@@ -1,0 +1,21 @@
+tests/ut/patch/platform/test_patch_engram_config.py
+  s_99fc3e31c2c2f2::t_9cfb46eb786834 125-146
+vllm_ascend/platform.py
+  s_99fc3e31c2c2f2::t_3a154b6d23e99a 42,2512-2526
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2006f72f3fb33ce4648094ce0771e7d987ff33ed",
+  "prompts": {},
+  "sessions": {
+    "s_99fc3e31c2c2f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27919-b290-7b22-b971-89321ee16c00",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

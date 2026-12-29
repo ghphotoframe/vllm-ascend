@@ -1,0 +1,22 @@
+vllm_ascend/ops/kda_state_copy_plan.py
+  s_b874479b03b456::t_11030c1c7c4e6a 208-221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ee9736a9168c10ae8a273f3a0b9190ba2b961285",
+  "prompts": {},
+  "sessions": {
+    "s_b874479b03b456": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2da37265-8d23-4c5a-957b-3923eee5e0bf",
+        "model": "antchat/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "zhenghaojiang@antgroup.com <zhenghaojiang@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11030c1c7c4e6a": 9
+  }
+}

@@ -1,0 +1,19 @@
+tests/ut/models/test_deepseek_v41_local_swa.py
+  s_1973179e0e8f49::t_550578bd0de00f 335-340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0f8397ad7cd74c8fa8a7cc808f719dc8397dcaac",
+  "prompts": {},
+  "sessions": {
+    "s_1973179e0e8f49": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "b22b2171-77cf-4190-ad61-4757b38d6441",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

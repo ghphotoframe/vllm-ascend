@@ -1,0 +1,26 @@
+tests/ut/ops/test_kimi_kda.py
+  s_c3a3df07f3a649::t_29566620c95c8c 70,76,83-84,165-173,522-527,813,1232-1296
+  s_c3a3df07f3a649::t_438f286a3ae7ec 1232-1241,1242-1250,1252-1271,1273-1296
+vllm_ascend/ops/kimi_kda.py
+  s_c3a3df07f3a649::t_733226367e53ca 52-53,294-297,512,889-890,892-895,917-945,1172,1177-1180,1247-1248
+  s_c3a3df07f3a649::t_c0806d88ac1bf5 20
+  s_c3a3df07f3a649::t_08132c6a0b3045 52,511,512-513,919-929,931-945,1172
+docs/source/user_guide/configuration/additional_config.md
+  s_c3a3df07f3a649::t_382a03847fb4d3 584,590-592
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c2127e398b2aebbbdc011e48086bc9f5c3d24730",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

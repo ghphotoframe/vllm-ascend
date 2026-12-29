@@ -1,0 +1,27 @@
+tests/ut/ops/test_a2a_splits_host_merge.py
+  s_1ca3cc9a501d06::t_4b89958c0e1897 62-63
+  s_1ca3cc9a501d06::t_788d83e718eaf2 1-13,15-46,51-61,64-75
+  s_1ca3cc9a501d06::t_1de5a4ba592117 14
+  s_1ca3cc9a501d06::t_f39541954607a6 47-50
+vllm_ascend/ops/fused_moe/token_dispatcher.py
+  s_1ca3cc9a501d06::t_026221b7ade8ce 23
+  s_1ca3cc9a501d06::t_3a78f1d09a67ab 656-662,669-677,688-693,703
+  s_1ca3cc9a501d06::t_383f29e65561d7 533-534,545-551
+  s_1ca3cc9a501d06::t_89572280328cd0 60-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1de28a92fc71972a867ca7dbbab510ef460e0d16",
+  "prompts": {},
+  "sessions": {
+    "s_1ca3cc9a501d06": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eae451be-048d-4614-8afa-c18fb31ff5ac",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  }
+}

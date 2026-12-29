@@ -1,0 +1,39 @@
+tests/ut/kv_offload/mooncake_v2/s2_dev/test_registration.py
+  s_98f699a9597b07::t_1d6f53394e44fb 627,694-696,700-704,761-762,765-828
+tests/ut/kv_offload/mooncake_v2/s3_dev/test_layer_push.py
+  s_98f699a9597b07::t_b54fb851499b7d 44,250,383,432
+tests/ut/kv_offload/mooncake_v2/s3_dev/test_push.py
+  s_98f699a9597b07::t_b31cd408a1bb9e 327-329,333-338
+tests/ut/kv_offload/mooncake_v2/test_v2_dispatch_cpu.py
+  s_98f699a9597b07::t_5c10d64e92cc21 17-18,45,124,165
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_scheduler.py
+  s_98f699a9597b07::t_8edc794b3863f8 54,61-65,76,101,114-116,118-119,606-610
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_98f699a9597b07::t_b737356471dd6a 67-68,75-127,151-154,159-160,197-198,264-266,270-273,275,344,354-356,362-364,388,390,404-405
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/config.py
+  s_98f699a9597b07::t_1dcec199ee8714 4,25-26,75-77
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/publication.py
+  s_98f699a9597b07::t_20dedb910b1a29 17,178,191-192,197-198,203,209-302
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/push_schedule.py
+  s_98f699a9597b07::t_a2861ebe493dbf 21,23-24,35-37,51-52,56,60,66-75,79,86,118,159,284,299,306,315,324,374,381,445
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  s_98f699a9597b07::t_7c042dabad2821 31-32,54-56,77,173,176,420,422,425,453-455,468,513-514,517,519,522-525,542-547,580,635,666,750
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/push_scheduler.py
+  s_98f699a9597b07::t_037fceb5a7028f 21-22,37-38,52,54,71-72,88-94,96,103,120,178,248,288,310,314-315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "9bb134ac841073531cb4813c015d145b4f7333a7",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

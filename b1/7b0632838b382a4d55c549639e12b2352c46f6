@@ -1,0 +1,23 @@
+docs/source/user_guide/configuration/additional_config.md
+  s_c3a3df07f3a649::t_382a03847fb4d3 584,590-591
+tests/ut/ops/test_kimi_kda.py
+  s_c3a3df07f3a649::t_29566620c95c8c 70,76,83-84,513-518,804,1223-1287
+vllm_ascend/ops/kimi_kda.py
+  s_c3a3df07f3a649::t_733226367e53ca 51-52,293,508,885-886,888-891,913-941,1168,1173-1176,1243-1244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b17b0632838b382a4d55c549639e12b2352c46f6",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}

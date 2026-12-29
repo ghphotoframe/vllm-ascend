@@ -1,0 +1,30 @@
+tests/ut/kv_offload/mooncake_v2/test_pull_ranges.py
+  s_959f8a54d2613b::t_f7afc0c404ee1e 62-72,90,127,283,308,329-330,384,410,413-421,436,438-441,445-449,488,492,496,511,551,554,560,588-590,593,601-602,605,639-671,675,681-682,690-691
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_959f8a54d2613b::t_67e272454fee0a 7,433,444-446,462-474,532-536,538,540-546,577-578,580-587,589
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/metadata.py
+  s_959f8a54d2613b::t_0085c848242c1f 14,154-157
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  s_959f8a54d2613b::t_1682f2329effe0 10-12,24,564-565,570-593,606,621-627,631-636,640-641,643-645,647-650,654-655,657,659-668,670-691,693-695,699-710,713,715-729,731,738-764,776-778,813-815,817,819,824,826-830,834,837-842
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_959f8a54d2613b::t_6b72dd816d3d29 20,795,847,897
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c92e210fe85e9a0e4e42661611a4d8526feacd57",
+  "prompts": {},
+  "sessions": {
+    "s_959f8a54d2613b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29755-d2f4-7933-ba98-2a74782ef00f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_f7afc0c404ee1e": 8
+  }
+}

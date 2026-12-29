@@ -1,0 +1,227 @@
+tests/ut/kv_offload/mooncake_v2/device/__init__.py
+  s_98f699a9597b07::t_31295efa4b6550 1
+tests/ut/kv_offload/mooncake_v2/device/test_both_pools.py
+  s_98f699a9597b07::t_d42611799db2ff 1-223
+tests/ut/kv_offload/mooncake_v2/device/test_device_install.py
+  s_98f699a9597b07::t_ba8cebec4584cc 1-63
+tests/ut/kv_offload/mooncake_v2/device/test_dspark.py
+  s_98f699a9597b07::t_a533a0233a2857 1-95
+tests/ut/kv_offload/mooncake_v2/device/test_facade.py
+  s_98f699a9597b07::t_4be74607108ed8 1-108
+tests/ut/kv_offload/mooncake_v2/device/test_formats.py
+  s_98f699a9597b07::t_5e2f1ce9663fc4 1-106
+tests/ut/kv_offload/mooncake_v2/device/test_geometry.py
+  s_98f699a9597b07::t_11ac5f683a0794 1-241
+tests/ut/kv_offload/mooncake_v2/device/test_joint.py
+  s_98f699a9597b07::t_a6bc693a7c9e8f 1-149
+tests/ut/kv_offload/mooncake_v2/device/test_numeric.py
+  s_98f699a9597b07::t_484e7b9cbfa4cd 1-188
+tests/ut/kv_offload/mooncake_v2/device/test_planes.py
+  s_98f699a9597b07::t_88d31134087509 1-83
+tests/ut/kv_offload/mooncake_v2/device/test_projection.py
+  s_98f699a9597b07::t_da8fc6aefcf10b 1-52
+tests/ut/kv_offload/mooncake_v2/device/test_proxy.py
+  s_98f699a9597b07::t_2323a3b0c69f68 1-208
+tests/ut/kv_offload/mooncake_v2/device/test_pull.py
+  s_98f699a9597b07::t_9438aa82ae635a 1-346
+tests/ut/kv_offload/mooncake_v2/device/test_push_stream.py
+  s_98f699a9597b07::t_76ba393ac98e06 1-155
+tests/ut/kv_offload/mooncake_v2/device/test_writer.py
+  s_98f699a9597b07::t_195d4e074e7580 1-157
+tests/ut/kv_offload/mooncake_v2/parallel/__init__.py
+  s_98f699a9597b07::t_c955765106195d 1
+tests/ut/kv_offload/mooncake_v2/parallel/test_async_dp.py
+  s_98f699a9597b07::t_e117a939b32a79 1-330
+tests/ut/kv_offload/mooncake_v2/parallel/test_extension.py
+  s_98f699a9597b07::t_f3722b04e2bad5 1-368
+tests/ut/kv_offload/mooncake_v2/parallel/test_pcp.py
+  s_98f699a9597b07::t_c06e3fd89285cc 1-15
+tests/ut/kv_offload/mooncake_v2/parallel/test_pcp_admission.py
+  s_98f699a9597b07::t_5623c8ed7f1057 1-189
+tests/ut/kv_offload/mooncake_v2/parallel/test_pcp_apc.py
+  s_98f699a9597b07::t_144b2ff53971e6 1-133
+tests/ut/kv_offload/mooncake_v2/parallel/test_pp_dspark.py
+  s_98f699a9597b07::t_33c8b2a7f69343 1-451
+tests/ut/kv_offload/mooncake_v2/parallel/test_prefill_overlap.py
+  s_98f699a9597b07::t_ebeb6f510bf7a4 1-242
+tests/ut/kv_offload/mooncake_v2/parallel/test_prefill_prefix.py
+  s_98f699a9597b07::t_548032f6c2a5c6 1-258
+tests/ut/kv_offload/mooncake_v2/parallel/test_push_rejection.py
+  s_98f699a9597b07::t_4cc399e0b93c57 1-47
+tests/ut/kv_offload/mooncake_v2/pd_test_support/actors.py
+  s_98f699a9597b07::t_8752449cdfa513 1-70
+tests/ut/kv_offload/mooncake_v2/pd_test_support/bytes_check.py
+  s_98f699a9597b07::t_38ac1753f1ee0b 1-15
+tests/ut/kv_offload/mooncake_v2/pd_test_support/cache.py
+  s_98f699a9597b07::t_b74907e7392def 1-46
+tests/ut/kv_offload/mooncake_v2/pd_test_support/catalog.py
+  s_98f699a9597b07::t_0e9653f2a568e6 1-292
+tests/ut/kv_offload/mooncake_v2/pd_test_support/config.py
+  s_98f699a9597b07::t_7dece9aa1f58a8 1-95
+tests/ut/kv_offload/mooncake_v2/pd_test_support/core.py
+  s_98f699a9597b07::t_d597f57cf56027 1-273
+tests/ut/kv_offload/mooncake_v2/pd_test_support/expected_spans.py
+  s_98f699a9597b07::t_984d1ce47f53c7 1-296
+tests/ut/kv_offload/mooncake_v2/pd_test_support/formats.py
+  s_98f699a9597b07::t_4281221f796af9 1-74
+tests/ut/kv_offload/mooncake_v2/pd_test_support/grouped_actor.py
+  s_98f699a9597b07::t_2e6c37c48dae22 1-237
+tests/ut/kv_offload/mooncake_v2/pd_test_support/http.py
+  s_98f699a9597b07::t_371e61940eb886 1-100
+tests/ut/kv_offload/mooncake_v2/pd_test_support/images.py
+  s_98f699a9597b07::t_2d21b312a9e19b 1-14
+tests/ut/kv_offload/mooncake_v2/pd_test_support/lifecycle.py
+  s_98f699a9597b07::t_2696f431259f2c 1-142
+tests/ut/kv_offload/mooncake_v2/pd_test_support/multi.py
+  s_98f699a9597b07::t_4b68616ef151b0 1-108
+tests/ut/kv_offload/mooncake_v2/pd_test_support/payload_actor.py
+  s_98f699a9597b07::t_bfa0fc14923748 1-245
+tests/ut/kv_offload/mooncake_v2/pd_test_support/pcp.py
+  s_98f699a9597b07::t_ad67fe43af1932 1-199
+tests/ut/kv_offload/mooncake_v2/pd_test_support/pool_http.py
+  s_98f699a9597b07::t_eaec82fdb5e48d 1-305
+tests/ut/kv_offload/mooncake_v2/pd_test_support/process.py
+  s_98f699a9597b07::t_bf90e4f7480641 1-8
+tests/ut/kv_offload/mooncake_v2/pd_test_support/projection_cases.py
+  s_98f699a9597b07::t_c57a7bee6dd929 1-238
+tests/ut/kv_offload/mooncake_v2/pd_test_support/proxy.py
+  s_98f699a9597b07::t_58979b4de91cad 1-159
+tests/ut/kv_offload/mooncake_v2/pd_test_support/publication.py
+  s_98f699a9597b07::t_564d53a10c1dab 1-116
+tests/ut/kv_offload/mooncake_v2/pd_test_support/pull_actor.py
+  s_98f699a9597b07::t_1039a409746715 1-64
+tests/ut/kv_offload/mooncake_v2/pd_test_support/push_actor.py
+  s_98f699a9597b07::t_33f69027af3763 1-166
+tests/ut/kv_offload/mooncake_v2/pd_test_support/registration.py
+  s_98f699a9597b07::t_e2063bdf971e30 1-338
+tests/ut/kv_offload/mooncake_v2/pd_test_support/route_examples.py
+  s_98f699a9597b07::t_3e44ca96f3c1ee 1-379
+tests/ut/kv_offload/mooncake_v2/pd_test_support/run_grouped.py
+  s_98f699a9597b07::t_dff0b6ceee5f73 1-28
+tests/ut/kv_offload/mooncake_v2/pd_test_support/socket_io.py
+  s_98f699a9597b07::t_483abc4b0e09cb 1-53
+tests/ut/kv_offload/mooncake_v2/pd_test_support/source.py
+  s_98f699a9597b07::t_589f64beb11d29 1-120
+tests/ut/kv_offload/mooncake_v2/pd_test_support/store_actor.py
+  s_98f699a9597b07::t_b5007e9a7a12e5 1-496
+tests/ut/kv_offload/mooncake_v2/pd_test_support/tail.jsonl
+  s_98f699a9597b07::t_69c919e99d3bcd 1
+tests/ut/kv_offload/mooncake_v2/pd_test_support/verify_spans.py
+  s_98f699a9597b07::t_dc791fab483d7c 1-106
+tests/ut/kv_offload/mooncake_v2/pd_test_support/worker.py
+  s_98f699a9597b07::t_f57704ebe991a4 1-125
+tests/ut/kv_offload/mooncake_v2/pd_test_support/write.py
+  s_98f699a9597b07::t_84d31a6e21aec5 1-160
+tests/ut/kv_offload/mooncake_v2/proxy/__init__.py
+  s_98f699a9597b07::t_cad2beab5992cf 1
+tests/ut/kv_offload/mooncake_v2/proxy/test_callback.py
+  s_98f699a9597b07::t_9e2f8a41d0fcdc 1-192
+tests/ut/kv_offload/mooncake_v2/proxy/test_payload.py
+  s_98f699a9597b07::t_7ff73c4be1a0f6 1-210
+tests/ut/kv_offload/mooncake_v2/proxy/test_proxy_result.py
+  s_98f699a9597b07::t_ff8a15ed075874 1-236
+tests/ut/kv_offload/mooncake_v2/proxy/test_proxy_stream.py
+  s_98f699a9597b07::t_128ba73e77b082 1-214
+tests/ut/kv_offload/mooncake_v2/proxy/test_roundtrip.py
+  s_98f699a9597b07::t_27a7e3039a0af8 1-148
+tests/ut/kv_offload/mooncake_v2/pull/__init__.py
+  s_98f699a9597b07::t_8a7b153c673e91 1
+tests/ut/kv_offload/mooncake_v2/pull/test_authority.py
+  s_98f699a9597b07::t_3f22f2e1fbc59d 1-61
+tests/ut/kv_offload/mooncake_v2/pull/test_binding.py
+  s_98f699a9597b07::t_c05cf422236933 1-297
+tests/ut/kv_offload/mooncake_v2/pull/test_cross_process.py
+  s_98f699a9597b07::t_4a681dbd916801 1-78
+tests/ut/kv_offload/mooncake_v2/pull/test_handoff.py
+  s_98f699a9597b07::t_b0bdc76e9fbc69 1-714
+tests/ut/kv_offload/mooncake_v2/pull/test_lease.py
+  s_98f699a9597b07::t_140aa62951c8bb 1-602
+tests/ut/kv_offload/mooncake_v2/pull/test_lifecycle.py
+  s_98f699a9597b07::t_02959cc101958e 1-526
+tests/ut/kv_offload/mooncake_v2/pull/test_projection.py
+  s_98f699a9597b07::t_c9ccef1a8cf255 1-206
+tests/ut/kv_offload/mooncake_v2/push/__init__.py
+  s_98f699a9597b07::t_bbad34046b2f98 1
+tests/ut/kv_offload/mooncake_v2/push/test_layer_push.py
+  s_98f699a9597b07::t_77e2af83414107 1-388
+tests/ut/kv_offload/mooncake_v2/push/test_push.py
+  s_98f699a9597b07::t_78ca83a322c80f 1-734
+tests/ut/kv_offload/mooncake_v2/push/test_push_admission.py
+  s_98f699a9597b07::t_7b2bb924a1f446 1-56
+tests/ut/kv_offload/mooncake_v2/registration/__init__.py
+  s_98f699a9597b07::t_0846a500e66b1f 1
+tests/ut/kv_offload/mooncake_v2/registration/test_discovery.py
+  s_98f699a9597b07::t_6e7553d3a5ff21 1-221
+tests/ut/kv_offload/mooncake_v2/registration/test_legacy.py
+  s_98f699a9597b07::t_84cda82ff9990f 1-100
+tests/ut/kv_offload/mooncake_v2/registration/test_metadata.py
+  s_98f699a9597b07::t_053b0886745f4d 1-34
+tests/ut/kv_offload/mooncake_v2/registration/test_multi.py
+  s_98f699a9597b07::t_73ee7e649b6375 1-140
+tests/ut/kv_offload/mooncake_v2/registration/test_origin.py
+  s_98f699a9597b07::t_1fcfebc9c2af17 1-129
+tests/ut/kv_offload/mooncake_v2/registration/test_publication.py
+  s_98f699a9597b07::t_85a5a60e692580 1-226
+tests/ut/kv_offload/mooncake_v2/registration/test_pull_config.py
+  s_98f699a9597b07::t_1a38e951786a66 1-215
+tests/ut/kv_offload/mooncake_v2/registration/test_rank.py
+  s_98f699a9597b07::t_bcd9e3143a15ed 1-191
+tests/ut/kv_offload/mooncake_v2/registration/test_rank_validation.py
+  s_98f699a9597b07::t_b755ad4f05aee3 1-310
+tests/ut/kv_offload/mooncake_v2/registration/test_registration.py
+  s_98f699a9597b07::t_bfcfde2af9253a 1-897
+tests/ut/kv_offload/mooncake_v2/registration/test_route_guards.py
+  s_98f699a9597b07::t_64b18be30f4a55 1-776
+tests/ut/kv_offload/mooncake_v2/registration/test_views.py
+  s_98f699a9597b07::t_a11c211f1c9499 1-328
+tests/ut/kv_offload/mooncake_v2/store/__init__.py
+  s_98f699a9597b07::t_a416ab1f78e52b 1
+tests/ut/kv_offload/mooncake_v2/store/test_chain.py
+  s_98f699a9597b07::t_40e7871de005d8 1-397
+tests/ut/kv_offload/mooncake_v2/store/test_fault.py
+  s_98f699a9597b07::t_402b8b6c1cf498 1-228
+tests/ut/kv_offload/mooncake_v2/store/test_load_plan.py
+  s_98f699a9597b07::t_4674d23f4677ba 1-128
+tests/ut/kv_offload/mooncake_v2/store/test_proxy.py
+  s_98f699a9597b07::t_e698ae8812e28e 1-45
+tests/ut/kv_offload/mooncake_v2/store/test_state.py
+  s_98f699a9597b07::t_eb6282542b78d4 1-276
+tests/ut/kv_offload/mooncake_v2/store/test_store.py
+  s_98f699a9597b07::t_ad90d07303a8dc 1-290
+tests/ut/kv_offload/mooncake_v2/test_registered_layout.py
+  s_98f699a9597b07::t_45f50a134475a0 27,35-36
+tests/ut/kv_offload/mooncake_v2/transport/__init__.py
+  s_98f699a9597b07::t_ff3eb6e3d3a095 1
+tests/ut/kv_offload/mooncake_v2/transport/test_host_tcp.py
+  s_98f699a9597b07::t_05868f41ed1973 1-406
+tests/ut/kv_offload/mooncake_v2/transport/test_overlap.py
+  s_98f699a9597b07::t_2b3c6781c1be09 1-236
+tests/ut/kv_offload/mooncake_v2/transport/test_planning.py
+  s_98f699a9597b07::t_289688aced0474 1-532
+tests/ut/kv_offload/mooncake_v2/transport/test_projections.py
+  s_98f699a9597b07::t_8b28ada894ac36 1-124
+tests/ut/kv_offload/mooncake_v2/transport/test_selection.py
+  s_98f699a9597b07::t_e76f32e5e76513 1-567
+tests/ut/kv_offload/mooncake_v2/transport/test_windows.py
+  s_98f699a9597b07::t_ba159428e516f9 1-471
+tests/ut/kv_offload/mooncake_v2/transport/test_write.py
+  s_98f699a9597b07::t_ecf311fa0a643e 1-216
+tests/ut/proxy/test_load_balance_proxy_layerwise_server.py
+  s_98f699a9597b07::t_80c5e38deb3a7a 38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7e11e504b4fa4e735e9f1c67c066e736d942e055",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_connector.py
+  s_14c93d0b67ccde::t_209a7476cd89ea 341-343
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "11ff902b939dfccf3a8453e80d7ae7babc459e6d",
+  "prompts": {},
+  "sessions": {
+    "s_14c93d0b67ccde": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28916-7133-7692-9133-acfa32fcdb69",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

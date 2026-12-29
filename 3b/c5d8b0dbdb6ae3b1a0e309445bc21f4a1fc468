@@ -1,0 +1,18 @@
+docs/source/tutorials/models/dsv41_a2_prefill/patches/ZERO.patch
+  h_7d8f0cc284521e 1-18
+docs/source/tutorials/models/dsv41_a2_prefill/profiles.json
+  h_7d8f0cc284521e 239-262
+docs/source/tutorials/models/dsv41_a2_prefill/screening.md
+  h_7d8f0cc284521e 119-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "3bc5d8b0dbdb6ae3b1a0e309445bc21f4a1fc468",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

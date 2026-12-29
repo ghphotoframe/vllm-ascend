@@ -1,0 +1,21 @@
+vllm_ascend/models/deepseek_v41/engram/layer.py
+  s_fa755745e9ef0c::t_249640d2e79215 47-57,72-84
+vllm_ascend/models/deepseek_v41/model.py
+  s_fa755745e9ef0c::t_7851edff88fc2a 1675-1680
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a01611deffd8051787569c2592e578e86ef1d8ee",
+  "prompts": {},
+  "sessions": {
+    "s_fa755745e9ef0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f42-a04c-7cc1-9077-7cda8b9b2e7d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

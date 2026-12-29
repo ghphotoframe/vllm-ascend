@@ -1,0 +1,75 @@
+tests/ut/kv_offload/mooncake_v2/test_base_worker.py
+  s_480f842b4b95f0::t_7043255e711117 906-961
+tests/ut/test_pcp_config.py
+  s_480f842b4b95f0::t_968d0625e965f3 100
+  s_480f842b4b95f0::t_9be65e532b70cc 1-99
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_worker.py
+  s_480f842b4b95f0::t_5ed6ebb38241c3 708-712
+tests/ut/distributed/ascend_store/test_owner_transfer.py
+  s_480f842b4b95f0::t_8c9fde3b165cc3 88-119
+tests/ut/kv_offload/mooncake_v2/test_metadata.py
+  s_480f842b4b95f0::t_57441abc6d8807 122-136
+tests/ut/kv_offload/mooncake_v2/helpers.py
+  s_480f842b4b95f0::t_c3fdbe9d128257 121-122
+  s_480f842b4b95f0::t_5277dd8e34b911 144-145
+  s_480f842b4b95f0::t_41b3fdac44def0 198-204
+  s_480f842b4b95f0::t_e3a0f34ef59ec3 162-165
+tests/ut/kv_offload/mooncake_v2/test_pull_scheduler.py
+  s_480f842b4b95f0::t_5016c0b237c992 2112-2143
+  s_480f842b4b95f0::t_f5245b533ab7a8 219-222
+  s_480f842b4b95f0::t_522d9c26db6c4b 162-164,167
+tests/ut/kv_offload/mooncake_v2/test_pull_worker.py
+  s_480f842b4b95f0::t_d49593748b68f3 35
+  s_480f842b4b95f0::t_542a6c3a7e7585 21
+  s_480f842b4b95f0::t_b233ff62037393 3076-3673
+tests/ut/distributed/kv_transfer/test_owner_p2p_stage.py
+  s_480f842b4b95f0::t_6bfa0c2adac5d4 32-39
+  s_480f842b4b95f0::t_c88969c459fd4e 66-149
+  s_480f842b4b95f0::t_7aa2f3956a77ee 247
+tests/ut/attention/test_pcp_owner_kv.py
+  s_480f842b4b95f0::t_2d22a143566b87 66-75
+  s_480f842b4b95f0::t_180e3b86dc6802 115-133
+tests/ut/distributed/kv_transfer/test_mooncake_transfer_engine.py
+  s_480f842b4b95f0::t_4f2e733a1e0e1b 35,38-80
+  s_480f842b4b95f0::t_41d3b56b7df041 81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3069b8de7a4f878c699dd4e53af659f49864c995",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_180e3b86dc6802": 558,
+    "t_2d22a143566b87": 558,
+    "t_41b3fdac44def0": 558,
+    "t_4f2e733a1e0e1b": 558,
+    "t_5016c0b237c992": 558,
+    "t_522d9c26db6c4b": 558,
+    "t_5277dd8e34b911": 558,
+    "t_542a6c3a7e7585": 558,
+    "t_57441abc6d8807": 558,
+    "t_5ed6ebb38241c3": 558,
+    "t_6bfa0c2adac5d4": 558,
+    "t_7043255e711117": 558,
+    "t_7aa2f3956a77ee": 558,
+    "t_8c9fde3b165cc3": 558,
+    "t_968d0625e965f3": 558,
+    "t_9be65e532b70cc": 558,
+    "t_b233ff62037393": 558,
+    "t_c3fdbe9d128257": 558,
+    "t_c88969c459fd4e": 558,
+    "t_d49593748b68f3": 558,
+    "t_e3a0f34ef59ec3": 558,
+    "t_f5245b533ab7a8": 558
+  }
+}

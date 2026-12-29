@@ -1,0 +1,25 @@
+tests/ut/distributed/expert_transfer/test_v2_hooks.py
+  s_c3a3df07f3a649::t_3dfb7c283405d9 95
+tests/ut/worker/test_model_runner_v2.py
+  s_c3a3df07f3a649::t_b1baec9fc8f1bb 1105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "fcfa1d40109a10d2ef992d887f72315326506d73",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_3dfb7c283405d9": 52,
+    "t_b1baec9fc8f1bb": 44
+  }
+}

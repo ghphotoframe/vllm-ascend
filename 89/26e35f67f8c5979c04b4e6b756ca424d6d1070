@@ -1,0 +1,18 @@
+tests/ut/models/qwen4_exp/test_ple_source_regression.py
+  h_bfee3e374e2a44 487,490-491,493-499,510-511
+vllm_ascend/models/qwen4_exp/nvidia/ple_layer.py
+  h_bfee3e374e2a44 1055,1058-1081,1083
+vllm_ascend/models/qwen4_exp/short_conv_attn.py
+  h_bfee3e374e2a44 103-104,106-107,285-300,302-310,322-324
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "8926e35f67f8c5979c04b4e6b756ca424d6d1070",
+  "prompts": {},
+  "humans": {
+    "h_bfee3e374e2a44": {
+      "author": "zhenghaojiang@antgroup.com <zhenghaojiang@antgroup.com>"
+    }
+  }
+}
