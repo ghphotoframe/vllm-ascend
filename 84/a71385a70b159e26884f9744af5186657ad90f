@@ -1,0 +1,35 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_worker.py
+  s_518ba5d9a513c0::t_370e1ce0bcdd97 47,790-796,847,897,911-948
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/pull_scheduler.py
+  s_518ba5d9a513c0::t_c0ca5b02222b79 23,25-27,31,44,54,413,416,539-685,715,724-726,742,752
+tests/ut/distributed/kv_transfer/kv_p2p/mooncake/test_pull_range_connector.py
+  s_518ba5d9a513c0::t_ed9e906f23de9b 1-85
+tests/ut/kv_offload/mooncake_v2/test_pull_ranges.py
+  s_518ba5d9a513c0::t_6102328d8b87d9 1-337
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_518ba5d9a513c0::t_80dc64b3ab11fc 61,270-291
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/metadata.py
+  s_518ba5d9a513c0::t_19d6e6ea6f888d 151-160,177,238,241
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_sfa/scheduler.py
+  s_518ba5d9a513c0::t_d8f31eb8a9221d 13-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "84a71385a70b159e26884f9744af5186657ad90f",
+  "prompts": {},
+  "sessions": {
+    "s_518ba5d9a513c0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282fd-c3ad-7481-9f63-9491cb3f1804",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Levi-JQ <jinqiyuu@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_370e1ce0bcdd97": 29,
+    "t_c0ca5b02222b79": 29
+  }
+}
