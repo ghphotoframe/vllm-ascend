@@ -1,0 +1,23 @@
+scripts/verify_guian_api.py
+  s_5cfdc3efffc86c::t_edff82b572b12b 8,18-27,29,31
+scripts/transform_guian_api.py
+  s_5cfdc3efffc86c::t_edff82b572b12b 186-188
+skills/cd-pipeline/SKILL.md
+  s_5cfdc3efffc86c::t_edff82b572b12b 5,16,56-57,63,240,243,252,260,263,272,334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f4131c2285f7c838db94529b242ac462d020e79f",
+  "prompts": {},
+  "sessions": {
+    "s_5cfdc3efffc86c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20bab-7a8c-7b52-8d85-c7b2217eb27f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  }
+}

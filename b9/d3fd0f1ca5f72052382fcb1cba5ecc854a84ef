@@ -1,0 +1,22 @@
+tests/ut/worker/test_model_runner_v2.py
+  s_c3a3df07f3a649::t_b1baec9fc8f1bb 1105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b9d3fd0f1ca5f72052382fcb1cba5ecc854a84ef",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b1baec9fc8f1bb": 44
+  }
+}

@@ -1,0 +1,35 @@
+image/dev-v0.35.0.1225/README.md
+  s_73d1f87e59762c::t_2fa29d3d6b947e 3,21,37
+  s_73d1f87e59762c::t_44546e1dc75a0f 5-17
+image/dev-v0.35.0.1225/Dockerfile_x86_a2_py312
+  s_73d1f87e59762c::t_2fa29d3d6b947e 1-2
+image/dev-v0.35.0.1225/image_api.aci.yml
+  s_73d1f87e59762c::t_660b472f86070d 1-310
+image/dev-v0.35.0.1225/image_x86_a2_py312.aci.yml
+  s_73d1f87e59762c::t_660b472f86070d 102
+image/dev-v0.35.0.1225/image.aci.yml
+  s_73d1f87e59762c::t_660b472f86070d 1-344
+image/dev-v0.35.0.1225/image_x86_a2_py312_api.aci.yml
+  s_73d1f87e59762c::t_660b472f86070d 85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c2b03bb3413b4f299e681796cdd8f1f462d30cd9",
+  "prompts": {},
+  "sessions": {
+    "s_73d1f87e59762c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac24-abd2-7471-bd2c-5012611208b8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_2fa29d3d6b947e": 48,
+    "t_44546e1dc75a0f": 48,
+    "t_660b472f86070d": 48
+  }
+}

@@ -1,0 +1,25 @@
+.gitignore
+  s_9b565eb5616d64::t_bbea9af561ee08 1
+.aci/0.32.0_nightly.aci.yml
+  s_9b565eb5616d64::t_ae7069112ded39 1-300
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "d1733748c4625d68889d10db148abd41c5b96901",
+  "prompts": {},
+  "sessions": {
+    "s_9b565eb5616d64": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d069-2d8d-73d3-a68f-22a06e8a88c2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengyoufu <zhengyoufu.zyf@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bbea9af561ee08": 47,
+    "t_c95cd5c62ed1a6": 49
+  }
+}

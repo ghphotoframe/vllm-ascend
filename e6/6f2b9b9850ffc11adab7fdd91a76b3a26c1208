@@ -1,0 +1,19 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/builtins.py
+  s_7503fe3bf723a2::t_72373cedc8a55c 9,32-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "e66f2b9b9850ffc11adab7fdd91a76b3a26c1208",
+  "prompts": {},
+  "sessions": {
+    "s_7503fe3bf723a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29eac-e766-7963-a22e-b40d8a2eb62d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

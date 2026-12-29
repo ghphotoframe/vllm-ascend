@@ -1,0 +1,22 @@
+.github/CODEOWNERS
+  s_c3a3df07f3a649::t_06b7b68045620e 152,279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "c8fac1807d860d4c5121fb11d4d9460169907d7d",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_06b7b68045620e": 21
+  }
+}

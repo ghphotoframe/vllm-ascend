@@ -1,0 +1,62 @@
+docs/source/user_guide/configuration/additional_config.md
+  s_480f842b4b95f0::t_31742ec868e850 75,457-481
+  s_480f842b4b95f0::t_a3c5a61c848979 482
+vllm_ascend/attention/dsa_v41.py
+  s_480f842b4b95f0::t_3d9ce84e93a5c7 11,34-36,258-260,287-290,374-849,859-1112,1114-1115,1117,1129-1137,1143-1148,1158,1168,1204,1253,1391-1394,1406,1410,1649-1675,1687,1689,1693-1804,1831,2128-2131,2151
+vllm_ascend/attention/context_parallel/dsa_v41_cp.py
+  s_480f842b4b95f0::t_3d9ce84e93a5c7 14,17,22-27,29,281-299,600-604,610-616,688-747,778-787,867,869-874,893-894,897,903-907,913-915
+vllm_ascend/models/deepseek_v41/cache_config.py
+  s_480f842b4b95f0::t_3d9ce84e93a5c7 10,54-123,238,269-278,288,292,295-319,338-341,354-355,386,391,393,395-405,411,422-428,441-443,445-472,474-491,493-517
+release_notes/fragments/22502.yaml
+  s_480f842b4b95f0::t_c9cf6fa9b5ab60 1-26
+tests/deepseek_v41_utils.py
+  s_480f842b4b95f0::t_c77196424b26a3 269,285,290,303
+tests/ut/attention/test_dsa_v41_cp.py
+  s_480f842b4b95f0::t_48eaa40576f48f 1804-1960
+tests/ut/attention/test_dsa_v41_swa_chunk_meta.py
+  s_480f842b4b95f0::t_f2f0e7b435d859 1-276
+tests/ut/attention/test_pcp_owner_kv.py
+  s_480f842b4b95f0::t_3ca329d64b092d 1-65
+tests/ut/attention/test_pcp_owner_stage.py
+  s_480f842b4b95f0::t_9c2742f2dc17da 1-118
+tests/ut/attention/test_pcp_owner_vmm.py
+  s_480f842b4b95f0::t_3f48f7b89320dc 1-539
+tests/ut/config/test_ascend_config.py
+  s_480f842b4b95f0::t_73118b9eca2093 45,58,146-248
+tests/ut/models/test_deepseek_v41_owner_capacity.py
+  s_480f842b4b95f0::t_2c6e062b6ef545 1-90
+vllm_ascend/ascend_config.py
+  s_480f842b4b95f0::t_9a48b87ac94695 449-542,824-836,993
+vllm_ascend/attention/context_parallel/pcp_owner_kv.py
+  s_480f842b4b95f0::t_712550097a7f18 1-71
+vllm_ascend/attention/context_parallel/pcp_owner_stage.py
+  s_480f842b4b95f0::t_c564c72b2a34a3 1-498
+vllm_ascend/attention/context_parallel/pcp_owner_timing.py
+  s_480f842b4b95f0::t_c8ae7d946c95ba 1-71
+vllm_ascend/attention/context_parallel/pcp_owner_vmm.py
+  s_480f842b4b95f0::t_0a5d4711f8c17c 1-1259
+vllm_ascend/core/kv_cache_config_builder.py
+  s_480f842b4b95f0::t_352b878cd1c1e7 168-170,319
+vllm_ascend/worker/v2/attn_utils.py
+  s_480f842b4b95f0::t_b6e0e863604a52 835-940,1238-1239,1609,1615-1622,1634,1638,1653,1702-1764,1778-1779,1789-1792,1795
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5c0705bb8ffa57b00a0d107379803286c50c3958",
+  "prompts": {},
+  "sessions": {
+    "s_480f842b4b95f0": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "7f96548e-9703-4091-aab9-2de7749a032e",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_31742ec868e850": 628,
+    "t_3d9ce84e93a5c7": 628
+  }
+}

@@ -1,0 +1,33 @@
+tests/ut/distributed/ascend_store/test_pool_scheduler.py
+  s_98f699a9597b07::t_414743ca009616 47,1707-1708
+tests/ut/kv_offload/mooncake_v2/device/test_both_pools.py
+  s_98f699a9597b07::t_7b4ca46c35b65a 29-33,113-149
+tests/ut/kv_offload/mooncake_v2/store/test_chain.py
+  s_98f699a9597b07::t_29659b462150cc 168,256-257,260,274
+tests/ut/kv_offload/mooncake_v2/store/test_load_plan.py
+  s_98f699a9597b07::t_ce266c8b2a3163 129-171
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_98f699a9597b07::t_138b39ea1b7e17 514-525
+vllm_ascend/distributed/kv_transfer/joint_load.py
+  s_98f699a9597b07::t_ea1aae0328a90f 5,11,13,56,123-135,150-151
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/lookup_key.py
+  s_98f699a9597b07::t_6149ae05854118 41-46,82,119-120,123-139,203,231-233,236
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/range_load.py
+  s_98f699a9597b07::t_5cb0e5abbe2d9d 14,151-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d1dedec2a08ce70d62a900efa0d7d9a445bb62b2",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

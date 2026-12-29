@@ -1,0 +1,66 @@
+vllm_ascend/attention/mla_v1.py
+  s_c3a3df07f3a649::t_aeba950ed7e367 3,1270,4128-4129
+  s_c3a3df07f3a649::t_effbf2e589ad37 450,1135
+  s_c3a3df07f3a649::t_906e4561a760ab 915
+  s_c3a3df07f3a649::t_cb87497de165f3 4130
+  s_c3a3df07f3a649::t_34de4de33541c8 517-522
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_c3a3df07f3a649::t_54b68ab2d4648e 56,61-62,92-93
+  s_c3a3df07f3a649::t_1ffddb31869585 54,66
+  s_c3a3df07f3a649::t_282a435a38496a 87
+tests/ut/attention/test_flashmla_prolog_v3_cpu.py
+  s_c3a3df07f3a649::t_aeba950ed7e367 107,459
+tests/ut/attention/test_mla_layerwise_load_cpu.py
+  s_c3a3df07f3a649::t_aeba950ed7e367 160
+vllm_ascend/models/bailing_moe_v3.py
+  s_c3a3df07f3a649::t_edc2f8a34a9d13 19,44
+  s_c3a3df07f3a649::t_53e1438620c40a 98
+  s_c3a3df07f3a649::t_8794c41da078f4 93-94
+  s_c3a3df07f3a649::t_aeba950ed7e367 5,13,18,20-43,45-48,80-85,95-97
+  s_c3a3df07f3a649::t_80ae9e81ca3173 50-51,58,68-69,74,77-79,87-88
+tests/ut/attention/test_mla_prolog_v3_route.py
+  s_c3a3df07f3a649::t_1ffddb31869585 1637-1644
+tests/ut/quantization/configs/test_modelslim_config.py
+  s_c3a3df07f3a649::t_1ffddb31869585 556-558,560-561,569-571
+  s_c3a3df07f3a649::t_63c5842a7bf726 572
+tests/ut/worker/test_model_runner_v2.py
+  s_c3a3df07f3a649::t_d016990ecbcbc9 1099,1133-1134
+vllm_ascend/worker/v2/model_runner.py
+  s_c3a3df07f3a649::t_bf0dc4c0086a1f 405-407
+tests/ut/attention/test_mla_v1.py
+  s_c3a3df07f3a649::t_cac031e1d1d08c 1301-1302,1324,1326-1332,1334-1337
+  s_c3a3df07f3a649::t_ceee0f997c09c8 1325
+  s_c3a3df07f3a649::t_aeba950ed7e367 1290
+  s_c3a3df07f3a649::t_1bd7ea7d16cb01 1229-1232,1239,1244-1251,1289,1300,1304-1317,1320-1323,1338
+  s_c3a3df07f3a649::t_63bfe1ab018572 1340-1350
+vllm_ascend/worker/v2/spec_decode/mtp/speculator.py
+  s_c3a3df07f3a649::t_02acdef10994e6 17-19,26-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "256ae73800c706ffce64cdf254871376bc4b23db",
+  "prompts": {},
+  "sessions": {
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1bd7ea7d16cb01": 8,
+    "t_1ffddb31869585": 1,
+    "t_282a435a38496a": 1,
+    "t_54b68ab2d4648e": 1,
+    "t_906e4561a760ab": 8,
+    "t_aeba950ed7e367": 14,
+    "t_cac031e1d1d08c": 14,
+    "t_ceee0f997c09c8": 14,
+    "t_edc2f8a34a9d13": 14,
+    "t_effbf2e589ad37": 8
+  }
+}

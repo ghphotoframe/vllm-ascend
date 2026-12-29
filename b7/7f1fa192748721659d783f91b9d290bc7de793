@@ -1,0 +1,30 @@
+vllm_ascend/models/bailing_moe_v3/indexer.py
+  s_ef6e8c3a5940df::t_1fc591c809562a 13,98,102-119,121-122,225
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_ling_a5_dspark_topk.py
+  s_ef6e8c3a5940df::t_75d69b7493ada8 1-44,52-99,101-117,119-140
+  s_ef6e8c3a5940df::t_1f291402aa9cf3 45-51,100,118
+.github/workflows/configs/test_config.yaml
+  s_ef6e8c3a5940df::t_d9981ea6b59d49 69,134-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b77f1fa192748721659d783f91b9d290bc7de793",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_1f291402aa9cf3": 9,
+    "t_1fc591c809562a": 66,
+    "t_75d69b7493ada8": 9,
+    "t_d9981ea6b59d49": 73
+  }
+}

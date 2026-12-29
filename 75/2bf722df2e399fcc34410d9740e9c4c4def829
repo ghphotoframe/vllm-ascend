@@ -1,0 +1,23 @@
+examples/disaggregated_prefill_v1/a16/GATE.md
+  s_1c1806c07872d7::t_e68f07740d2d99 3-5
+examples/disaggregated_prefill_v1/a16/gate_test.py
+  s_1c1806c07872d7::t_a5c0bff0a80dbb 67-80
+examples/disaggregated_prefill_v1/a16/proxy/gate_proxy.py
+  s_1c1806c07872d7::t_7a5ac370d9cc2a 860,862
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "752bf722df2e399fcc34410d9740e9c4c4def829",
+  "prompts": {},
+  "sessions": {
+    "s_1c1806c07872d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2897a-29c9-7b41-81e9-dc938fc42335",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

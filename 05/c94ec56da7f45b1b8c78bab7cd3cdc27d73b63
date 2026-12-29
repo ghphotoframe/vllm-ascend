@@ -1,0 +1,41 @@
+vllm_ascend/models/bailing_moe_v3/csa_prefill.py
+  s_ef6e8c3a5940df::t_f60260fd64abea 6,250-265,267-305
+vllm_ascend/models/bailing_moe_v3/attention.py
+  s_ef6e8c3a5940df::t_f60260fd64abea 303-306,334-348
+csrc/attention/ling_csa/ling_csa_repair.cpp
+  s_ef6e8c3a5940df::t_f60260fd64abea 13-18,22,40,44-45,47-50,53-56,61-64,67,69-77,86,107-110,112,114,288-346,374
+csrc/attention/ling_csa/ling_csa_binding.cpp
+  s_ef6e8c3a5940df::t_f60260fd64abea 120-128,136,218-220,226,231,242
+.github/workflows/configs/test_config.yaml
+  s_ef6e8c3a5940df::t_ff82f85b8fc7c2 70,138
+  s_ef6e8c3a5940df::t_5c7fe468990a4e 139
+csrc/attention/ling_csa/ling_csa.h
+  s_ef6e8c3a5940df::t_f60260fd64abea 36-39
+csrc/attention/ling_csa/ling_csa_score.h
+  s_ef6e8c3a5940df::t_f60260fd64abea 32-41,51
+vllm_ascend/models/bailing_moe_v3/csa_cache.py
+  s_ef6e8c3a5940df::t_f60260fd64abea 130-236
+  s_ef6e8c3a5940df::t_4132de989797b7 129
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_a5_decode_gather.py
+  s_ef6e8c3a5940df::t_f60260fd64abea 1-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "05c94ec56da7f45b1b8c78bab7cd3cdc27d73b63",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_f60260fd64abea": 76,
+    "t_ff82f85b8fc7c2": 76
+  }
+}

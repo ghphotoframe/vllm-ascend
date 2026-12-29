@@ -1,0 +1,18 @@
+docs/source/tutorials/models/dsv41_a2_prefill/README.md
+  h_7d8f0cc284521e 81-84
+docs/source/tutorials/models/dsv41_a2_prefill/patches/PHASE.patch
+  h_7d8f0cc284521e 1-70
+docs/source/tutorials/models/dsv41_a2_prefill/profiles.json
+  h_7d8f0cc284521e 80-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "d3c38b45be1537051e1f11e760ca1b13fb5d730f",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+release_notes/fragments/28460.yaml
+  s_c3a3df07f3a649::t_bbd317506a57ff 1-11,13-17,19-20
+  s_c0c821709a5d18::t_b7b3e1972fd02f 12,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "36f5fb3cd0b84cd32b27cdaa4824c5a9b5cbae69",
+  "prompts": {},
+  "sessions": {
+    "s_c0c821709a5d18": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2b154-0e05-7142-9e1c-51114007c9b2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    },
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bbd317506a57ff": 42
+  }
+}

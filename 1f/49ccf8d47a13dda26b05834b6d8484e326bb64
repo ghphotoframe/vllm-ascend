@@ -1,0 +1,291 @@
+docs/models/PR1/1.1.html
+  s_c3a3df07f3a649::t_5268774d7a99d7 1-1112
+docs/models/PR1/1.1.md
+  s_c3a3df07f3a649::t_41e7ac144a5d58 1-985
+docs/models/PR1/1.2.html
+  s_c3a3df07f3a649::t_13879e6556bcd7 1-694
+docs/models/PR1/1.2.md
+  s_c3a3df07f3a649::t_f34454726f548b 1-519
+docs/models/PR1/1.3.html
+  s_c3a3df07f3a649::t_4f7fcd65af664b 1-519
+docs/models/PR1/1.3.md
+  s_c3a3df07f3a649::t_f361693c93ce5b 1-409
+docs/models/PR1/1.4-代码差异.html
+  s_c3a3df07f3a649::t_75d1a3cb11d356 1-119
+docs/models/PR1/1.4-候选实现.html
+  s_c3a3df07f3a649::t_4464841e97cd96 1-340
+docs/models/PR1/1.4-候选实现.md
+  s_c3a3df07f3a649::t_885374190490b2 1-209
+docs/models/PR1/1.4-旋转计算.html
+  s_c3a3df07f3a649::t_7b889841ae1434 1-122
+docs/models/PR1/1.4.html
+  s_c3a3df07f3a649::t_d8a0a36f80ed92 1-3119
+docs/models/PR1/1.4.md
+  s_c3a3df07f3a649::t_d108ff710f3860 1-2517
+docs/models/PR1/1.5.html
+  s_c3a3df07f3a649::t_74ea5285464182 1-2075
+docs/models/PR1/1.5.md
+  s_c3a3df07f3a649::t_5816eb86efbf45 1-1610
+docs/models/PR1/人工评审六条解读.html
+  s_c3a3df07f3a649::t_de2088977d979f 1-189
+docs/models/PR1/人工评审六条解读.md
+  s_c3a3df07f3a649::t_5eb618d02caf28 1-128
+docs/models/PR1/四份权重对照.html
+  s_c3a3df07f3a649::t_f571bbe381a6c3 1-189
+docs/models/PR1/四份权重对照.md
+  s_c3a3df07f3a649::t_8eca6853b6047a 1-66
+docs/models/PR1/复核1.4主模型与草稿.py
+  s_c3a3df07f3a649::t_4818684a9db502 1-253
+docs/models/PR1/复核1.4并行输入.py
+  s_c3a3df07f3a649::t_7f492d7fd62e2c 1-357
+docs/models/PR1/复核23552人工意见.py
+  s_c3a3df07f3a649::t_5e3a3e15ef4173 1-96
+docs/models/PR1/复核KDA五行混批.py
+  s_c3a3df07f3a649::t_d4aee911df202d 1-86
+docs/models/PR1/复核KDA调度.py
+  s_c3a3df07f3a649::t_41eccae545d3cd 1-76
+docs/models/PR1/复核PR1评审.py
+  s_c3a3df07f3a649::t_05b28204f72111 1-122
+docs/models/PR1/复算建层与加载.py
+  s_c3a3df07f3a649::t_86590060f6a316 1-131
+docs/models/PR1/复算转置.py
+  s_c3a3df07f3a649::t_38c515d9e5dae6 1-58
+docs/models/PR1/复算输出投影.py
+  s_c3a3df07f3a649::t_9372be2c248fe2 1-110
+docs/models/PR1/复算量化描述.py
+  s_c3a3df07f3a649::t_b0804752d65263 1-98
+docs/models/PR1/权重存放与转置.html
+  s_c3a3df07f3a649::t_4a8e233d0b1953 1-220
+docs/models/PR1/权重存放与转置.md
+  s_c3a3df07f3a649::t_87e9ca1b4ce897 1-183
+docs/models/PR1/环境修复实测/3.0-BF16-历史版本对照.html
+  s_c3a3df07f3a649::t_1e7056360ba0eb 1-243
+docs/models/PR1/环境修复实测/3.0-BF16-历史版本对照.md
+  s_003b350c0b0dfa::t_f3e31424a6cc12 1-98
+docs/models/PR1/环境修复实测/3.0-BF16-复核数据.json
+  s_003b350c0b0dfa::t_fc793a6c1d54eb 1-270
+docs/models/PR1/环境修复实测/3.0-BF16-逐题对照.csv
+  s_003b350c0b0dfa::t_5a3fd9a8f44189 1-1320
+docs/models/PR1/环境修复实测/3.1-路由偏置加载检查.json
+  s_c3a3df07f3a649::t_e963063518164c 1-56
+docs/models/PR1/环境修复实测/3.1-路由偏置溯源.html
+  s_c3a3df07f3a649::t_3156d1854d67c2 1-260
+docs/models/PR1/环境修复实测/3.1-路由偏置溯源.md
+  s_c3a3df07f3a649::t_c67947d368e065 1-135
+docs/models/PR1/环境修复实测/3.1-路由偏置逐层核对.csv
+  s_c3a3df07f3a649::t_bbbeb61becf9b0 1-70
+docs/models/PR1/环境修复实测/3.2-路由偏置逐层核对.csv
+  s_003b350c0b0dfa::t_2cc4035f0dd023 1-70
+docs/models/PR1/环境修复实测/README.html
+  s_c3a3df07f3a649::t_4d2bc7068b99a1 1-610
+docs/models/PR1/环境修复实测/README.md
+  s_c3a3df07f3a649::t_ed601f965059ed 1-295
+docs/models/PR1/社区评审逐条对照.html
+  s_c3a3df07f3a649::t_aa70e6d4375d67 1-558
+docs/models/PR1/社区评审逐条对照.md
+  s_c3a3df07f3a649::t_e265b18bbbd4ba 1-398
+docs/models/PR1/贵安验证/3.1路由偏置.html
+  s_c3a3df07f3a649::t_d4c7633abc5f20 1-125
+docs/models/PR1/贵安验证/3.1路由偏置.md
+  s_c3a3df07f3a649::t_21be83268f681e 1-69
+docs/models/PR1/贵安验证/CPU对照.txt
+  s_003b350c0b0dfa::t_7915c0c0dcf52f 1-10
+docs/models/PR1/贵安验证/README.html
+  s_c3a3df07f3a649::t_a4abe852985fe3 1-233
+docs/models/PR1/贵安验证/README.md
+  s_003b350c0b0dfa::t_7879f70963316b 1-80
+docs/models/PR1/贵安验证/accuracy.py
+  s_003b350c0b0dfa::t_d04238d42fe3d5 1-185
+docs/models/PR1/贵安验证/check-text.sh
+  s_003b350c0b0dfa::t_ac4a813c95316c 1-53
+docs/models/PR1/贵安验证/device_registration.py
+  s_003b350c0b0dfa::t_74a56ab883af00 1-25
+docs/models/PR1/贵安验证/extra.py
+  s_003b350c0b0dfa::t_96e1af23655a26 1-85
+docs/models/PR1/贵安验证/gsm8k_sample.py
+  s_003b350c0b0dfa::t_141603e756587f 1-218
+docs/models/PR1/贵安验证/inspect_shards.py
+  s_003b350c0b0dfa::t_4efd5e521bd8b0 1-43
+docs/models/PR1/贵安验证/observe/counts.py
+  s_003b350c0b0dfa::t_89db9060687dfc 1-30
+docs/models/PR1/贵安验证/observe/sitecustomize.py
+  s_003b350c0b0dfa::t_90c7fcafb17d2b 1-19
+docs/models/PR1/贵安验证/pack.sh
+  s_003b350c0b0dfa::t_2db01f28a91ced 1-29
+docs/models/PR1/贵安验证/probe.py
+  s_003b350c0b0dfa::t_1cf8c2f616b55f 1-146
+docs/models/PR1/贵安验证/reg_trace.py
+  s_003b350c0b0dfa::t_acb5b06bb94098 1-18
+docs/models/PR1/贵安验证/setup.sh
+  s_003b350c0b0dfa::t_287dc6a575f0cb 1-30
+docs/models/PR1/贵安验证/smoke.py
+  s_003b350c0b0dfa::t_b0064a96bcdf5f 1-220
+docs/models/PR1/贵安验证/start.sh
+  s_003b350c0b0dfa::t_48658e023b28f7 1-37
+docs/models/PR1/贵安验证/verify.sh
+  s_003b350c0b0dfa::t_a5326d1ffb37a8 1-33
+docs/models/PR1/贵安验证/复核统计.py
+  s_003b350c0b0dfa::t_9d0e76ba1df9b1 1-116
+docs/models/PR1/贵安验证/复现步骤.html
+  s_c3a3df07f3a649::t_a88320d0365c63 1-223
+docs/models/PR1/贵安验证/复现步骤.md
+  s_003b350c0b0dfa::t_be249d3a9eadfe 1-182
+docs/models/PR1/贵安验证/汇总文件.py
+  s_003b350c0b0dfa::t_9ed72def0be936 1-208
+docs/models/PR1/贵安验证/精度怎么读.html
+  s_c3a3df07f3a649::t_fe4f460f828347 1-183
+docs/models/PR1/贵安验证/精度怎么读.md
+  s_003b350c0b0dfa::t_7b2cf69d195193 1-93
+docs/models/PR1/贵安验证/结果/3.0-A2-GSM8K.json
+  s_003b350c0b0dfa::t_d369b3a69f93a0 1-252
+docs/models/PR1/贵安验证/结果/3.0-A2-功能.json
+  s_003b350c0b0dfa::t_34474157da1e44 1-788
+docs/models/PR1/贵安验证/结果/3.0-A2-启动.txt
+  s_003b350c0b0dfa::t_f009443dcd4e86 1-23
+docs/models/PR1/贵安验证/结果/3.0-A2-复测.json
+  s_003b350c0b0dfa::t_435b7a3bf09b25 1-3892
+docs/models/PR1/贵安验证/结果/3.0-A2-并发.json
+  s_003b350c0b0dfa::t_6b4c73bfc05b10 1-228
+docs/models/PR1/贵安验证/结果/3.0-A2-文件头.json
+  s_003b350c0b0dfa::t_4b6f50523c6c7b 1-133
+docs/models/PR1/贵安验证/结果/3.0-A2-跨页.json
+  s_003b350c0b0dfa::t_7b302567200e93 1-3901
+docs/models/PR1/贵安验证/结果/3.0-A2-重复比较.json
+  s_003b350c0b0dfa::t_9bece4066fe033 1-316
+docs/models/PR1/贵安验证/结果/3.0-A2-首轮.json
+  s_003b350c0b0dfa::t_d54585410af94e 1-3892
+docs/models/PR1/贵安验证/结果/3.0-A3-GSM8K.json
+  s_003b350c0b0dfa::t_222748610b538a 1-253
+docs/models/PR1/贵安验证/结果/3.0-A3-功能.json
+  s_003b350c0b0dfa::t_233155c30a8724 1-788
+docs/models/PR1/贵安验证/结果/3.0-A3-启动.txt
+  s_003b350c0b0dfa::t_b89a74948bb3ae 1-23
+docs/models/PR1/贵安验证/结果/3.0-A3-复测.json
+  s_003b350c0b0dfa::t_0caf4854301001 1-3892
+docs/models/PR1/贵安验证/结果/3.0-A3-并发.json
+  s_003b350c0b0dfa::t_d3eb8e40263442 1-228
+docs/models/PR1/贵安验证/结果/3.0-A3-文件头.json
+  s_003b350c0b0dfa::t_a67fa8ae761482 1-133
+docs/models/PR1/贵安验证/结果/3.0-A3-跨页.json
+  s_003b350c0b0dfa::t_665fd996b1f6b9 1-3901
+docs/models/PR1/贵安验证/结果/3.0-A3-重复比较.json
+  s_003b350c0b0dfa::t_5c522fcd3b2737 1-306
+docs/models/PR1/贵安验证/结果/3.0-A3-首轮.json
+  s_003b350c0b0dfa::t_3b25a4aae91bf2 1-3892
+docs/models/PR1/贵安验证/结果/3.0-跨页比较.json
+  s_003b350c0b0dfa::t_be7ede06596617 1-92
+docs/models/PR1/贵安验证/结果/3.0-首轮比较.json
+  s_003b350c0b0dfa::t_ac5ce451264fb4 1-316
+docs/models/PR1/贵安验证/结果/3.1-A2-GSM8K.json
+  s_003b350c0b0dfa::t_6d67590c19e896 1-253
+docs/models/PR1/贵安验证/结果/3.1-A2-严格检查.txt
+  s_003b350c0b0dfa::t_cabb94206fbea4 1-88
+docs/models/PR1/贵安验证/结果/3.1-A2-功能.json
+  s_003b350c0b0dfa::t_e5c19d64df4fe6 1-788
+docs/models/PR1/贵安验证/结果/3.1-A2-启动.txt
+  s_003b350c0b0dfa::t_5868c492418353 1-25
+docs/models/PR1/贵安验证/结果/3.1-A2-复测.json
+  s_003b350c0b0dfa::t_3022cc5b19ffb3 1-3892
+docs/models/PR1/贵安验证/结果/3.1-A2-并发.json
+  s_003b350c0b0dfa::t_c2000a05dff1d6 1-220
+docs/models/PR1/贵安验证/结果/3.1-A2-文件头.json
+  s_003b350c0b0dfa::t_7d9ea7a4a01b38 1-172
+docs/models/PR1/贵安验证/结果/3.1-A2-跨页.json
+  s_003b350c0b0dfa::t_55f75e5ff24a91 1-7741
+docs/models/PR1/贵安验证/结果/3.1-A2-重复比较.json
+  s_003b350c0b0dfa::t_9d378f9607f8f4 1-316
+docs/models/PR1/贵安验证/结果/3.1-A2-首轮.json
+  s_003b350c0b0dfa::t_995b16cf96f6f0 1-3892
+docs/models/PR1/贵安验证/结果/3.1-A3-GSM8K.json
+  s_003b350c0b0dfa::t_06da2a34319e93 1-252
+docs/models/PR1/贵安验证/结果/3.1-A3-功能.json
+  s_003b350c0b0dfa::t_f69d6d6257ea01 1-788
+docs/models/PR1/贵安验证/结果/3.1-A3-启动.txt
+  s_003b350c0b0dfa::t_72f49fafefa064 1-33
+docs/models/PR1/贵安验证/结果/3.1-A3-复测.json
+  s_003b350c0b0dfa::t_b32844cf11afea 1-3892
+docs/models/PR1/贵安验证/结果/3.1-A3-并发.json
+  s_003b350c0b0dfa::t_562f9f97b861f4 1-220
+docs/models/PR1/贵安验证/结果/3.1-A3-文件头.json
+  s_003b350c0b0dfa::t_10a12a9618c7f4 1-172
+docs/models/PR1/贵安验证/结果/3.1-A3-跨页.json
+  s_003b350c0b0dfa::t_222f721b94a8ac 1-7741
+docs/models/PR1/贵安验证/结果/3.1-A3-重复比较.json
+  s_003b350c0b0dfa::t_6f51cad60bb525 1-306
+docs/models/PR1/贵安验证/结果/3.1-A3-首轮.json
+  s_003b350c0b0dfa::t_87376fb3a9201e 1-3892
+docs/models/PR1/贵安验证/结果/3.1-跨页比较.json
+  s_003b350c0b0dfa::t_c7180767fc6fe9 1-92
+docs/models/PR1/贵安验证/结果/3.1-首轮比较.json
+  s_003b350c0b0dfa::t_bfd45e31150322 1-316
+docs/models/PR1/贵安验证/结果/3.2-A2-GSM8K.json
+  s_003b350c0b0dfa::t_6495f6b85319cb 1-1364
+docs/models/PR1/贵安验证/结果/3.2-A2-功能.json
+  s_003b350c0b0dfa::t_872f9020e22a22 1-1562
+docs/models/PR1/贵安验证/结果/3.2-A2-启动.txt
+  s_003b350c0b0dfa::t_90096c6845b412 1-17
+docs/models/PR1/贵安验证/结果/3.2-A2-复测.json
+  s_003b350c0b0dfa::t_139c953812a79e 1-3892
+docs/models/PR1/贵安验证/结果/3.2-A2-并发.json
+  s_003b350c0b0dfa::t_146249e68a753f 1-251
+docs/models/PR1/贵安验证/结果/3.2-A2-文件头.json
+  s_003b350c0b0dfa::t_5ce41ca1756850 1-249
+docs/models/PR1/贵安验证/结果/3.2-A2-跨页.json
+  s_003b350c0b0dfa::t_bb7c51772b6c23 1-7741
+docs/models/PR1/贵安验证/结果/3.2-A2-重复比较.json
+  s_003b350c0b0dfa::t_95a4776245197c 1-316
+docs/models/PR1/贵安验证/结果/3.2-A2-首轮.json
+  s_003b350c0b0dfa::t_95a7619da85e93 1-3892
+docs/models/PR1/贵安验证/结果/3.2-A3-GSM8K.json
+  s_003b350c0b0dfa::t_d94f89b993d772 1-1374
+docs/models/PR1/贵安验证/结果/3.2-A3-功能.json
+  s_003b350c0b0dfa::t_cb0adf98d626a5 1-1562
+docs/models/PR1/贵安验证/结果/3.2-A3-启动.txt
+  s_003b350c0b0dfa::t_72b808ee165ec2 1-17
+docs/models/PR1/贵安验证/结果/3.2-A3-复测.json
+  s_003b350c0b0dfa::t_e692b807f8acc5 1-3892
+docs/models/PR1/贵安验证/结果/3.2-A3-并发.json
+  s_003b350c0b0dfa::t_dec368ce3b5f2f 1-251
+docs/models/PR1/贵安验证/结果/3.2-A3-文件头.json
+  s_003b350c0b0dfa::t_a47afc70eecf23 1-249
+docs/models/PR1/贵安验证/结果/3.2-A3-跨页.json
+  s_003b350c0b0dfa::t_748dd6617a024b 1-7741
+docs/models/PR1/贵安验证/结果/3.2-A3-重复比较.json
+  s_003b350c0b0dfa::t_3c33b37b33cf8a 1-306
+docs/models/PR1/贵安验证/结果/3.2-A3-首轮.json
+  s_003b350c0b0dfa::t_bc47466f276bba 1-3892
+docs/models/PR1/贵安验证/结果/3.2-跨页比较.json
+  s_003b350c0b0dfa::t_9f3bbee9863d6d 1-92
+docs/models/PR1/贵安验证/结果/3.2-首轮比较.json
+  s_003b350c0b0dfa::t_41f9137158a619 1-316
+docs/models/PR1/贵安验证/结果/A2-注册和单卡测试.txt
+  s_003b350c0b0dfa::t_62629d7bb363ce 1-41
+docs/models/PR1/贵安验证/结果/A3-注册和单卡测试.txt
+  s_003b350c0b0dfa::t_c302ac31c1f7cc 1-41
+docs/models/PR1/贵安验证/结果/统计.txt
+  s_003b350c0b0dfa::t_fd15273e181395 1-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "1f49ccf8d47a13dda26b05834b6d8484e326bb64",
+  "prompts": {},
+  "sessions": {
+    "s_003b350c0b0dfa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283d4-b08e-7753-b3da-7fb7e01fd964",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    },
+    "s_c3a3df07f3a649": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26446-1820-79c2-a7cc-b430fd7d570a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ghphotoframe <854746559@qq.com>"
+    }
+  }
+}
