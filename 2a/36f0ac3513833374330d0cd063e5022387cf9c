@@ -1,0 +1,19 @@
+yuque/tests/test_internal_build.py
+  s_eecf565659df1e::t_86d9d0a47849e3 114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2a36f0ac3513833374330d0cd063e5022387cf9c",
+  "prompts": {},
+  "sessions": {
+    "s_eecf565659df1e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c5e9-0fdd-7262-a59c-9af0e9b01f9c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  }
+}

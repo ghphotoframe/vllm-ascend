@@ -1,0 +1,49 @@
+examples/disaggregated_prefill_v1/README.md
+  s_0f642711e3bc76::t_0a990f5239df58 86,102,109-121,131-135,140-143,152-156,158,202
+release_notes/fragments/1529.yaml
+  s_0f642711e3bc76::t_eeb242e0b11940 6-7,10-11
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_a2_mx_kv.py
+  s_0f642711e3bc76::t_0e318cf53e884c 150-151,158-160
+tests/ut/kv_offload/mooncake_v2/test_cache_converter.py
+  s_0f642711e3bc76::t_f53f96a6dfb7f3 13,75-76,107,110-133,137-139,155-158,175-177,191,234-239,241-250,255,258,274-275,336,367-382,384,386-387,436-442,449,484-516
+tests/ut/kv_offload/mooncake_v2/test_tcp_push.py
+  s_0f642711e3bc76::t_29a3c55f6f69da 64-65,67,74,86,91-92,94,143-175
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/base_worker.py
+  s_0f642711e3bc76::t_df8a28631e74a4 344-345,638,663,666
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/cache_converter.py
+  s_0f642711e3bc76::t_98a3f4e339c1ac 215,219,228-230,235-242,244-249
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_0f642711e3bc76::t_5bc7ce97a3fc75 305,365-368
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/glm_cache.py
+  s_0f642711e3bc76::t_1b07d4be8ae637 21,51-52,91-93,95-99
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/metadata.py
+  s_0f642711e3bc76::t_3cd8d0c9dd8e32 47
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/mx_kv.py
+  s_0f642711e3bc76::t_edd5e8051a6d4c 45-46,52-53,59
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/push_scheduler.py
+  s_0f642711e3bc76::t_f48ad696b0fc96 112-114
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/push_worker.py
+  s_0f642711e3bc76::t_56b657fd031722 79,215,241-250,656-660,922-926,1005,1010-1022,1079-1082,1369-1374,1376
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/tcp_push.py
+  s_0f642711e3bc76::t_eb070ebc0041a1 3,6,9,18-20,26-42,56,71-91,124-127,129,131-141,164-169,171,175-240,257-258,261-263,286-308,312-324
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/v41_cache.py
+  s_0f642711e3bc76::t_2230cfea98e400 16,47-52
+vllm_ascend/distributed/kv_transfer/utils/mooncake_transfer_engine.py
+  s_0f642711e3bc76::t_8ae153a2ab6756 89,116,144,146-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "099d149a0e9f01102e7193d189e8d5b28570efd7",
+  "prompts": {},
+  "sessions": {
+    "s_0f642711e3bc76": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c075-b133-75b2-b6c1-44bd4d71fac2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

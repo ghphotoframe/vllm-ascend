@@ -1,0 +1,23 @@
+tests/ut/patch/platform/test_patch_engine_core.py
+  s_ef6e8c3a5940df::t_c4f6f444f5563b 18,30,32,38-43,167-313
+vllm_ascend/models/bailing_moe_v3/pp_dummy.py
+  s_ef6e8c3a5940df::t_3cf6b9430c290d 1-99
+vllm_ascend/patch/platform/patch_engine_core.py
+  s_ef6e8c3a5940df::t_455b216272338f 41-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "e947f85c1e10b19f2e3c323990307009064a3b7b",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  }
+}

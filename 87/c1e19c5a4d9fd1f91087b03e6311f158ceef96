@@ -1,0 +1,27 @@
+image/dev-v0.32.0.1111/Dockerfile_arm64_a5_testv41
+  s_ab62c1cd72f7f7::t_7d253df617e3b1 1-32,41-46,54,56-68
+  s_ab62c1cd72f7f7::t_41ad3aac737e23 33-40,47-53,55
+image/dev-v0.32.0.1111/image_arm64_a5_testv41.aci.yml
+  s_ab62c1cd72f7f7::t_046baaa4cb3dc9 1-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "87c1e19c5a4d9fd1f91087b03e6311f158ceef96",
+  "prompts": {},
+  "sessions": {
+    "s_ab62c1cd72f7f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a279f3-2b19-70b0-aa59-97649daa185e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fangyongfu <fyf02367500@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_046baaa4cb3dc9": 3,
+    "t_41ad3aac737e23": 1,
+    "t_7d253df617e3b1": 1
+  }
+}

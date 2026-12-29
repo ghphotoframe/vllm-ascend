@@ -1,0 +1,14 @@
+upload_probe4_guian.aci.yml
+  h_1bd2a65caf2e0b 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7cf930b43853f72749fcf3684e629dd66fd58f02",
+  "prompts": {},
+  "humans": {
+    "h_1bd2a65caf2e0b": {
+      "author": "he1pa <zz307326@antgroup.com>"
+    }
+  }
+}

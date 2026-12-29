@@ -1,0 +1,83 @@
+vllm_ascend/models/deepseek_v41/engram/routeb_flags.py
+  s_ae878733767172::t_affcb2e0ff3481 1-49
+vllm_ascend/models/deepseek_v41/engram/routeb_preinit.py
+  s_ae878733767172::t_affcb2e0ff3481 1-69
+vllm_ascend/models/deepseek_v41/engram/shared_routeb.py
+  s_ae878733767172::t_affcb2e0ff3481 1-1304
+tests/ut/models/test_engram_routeb_cpu.py
+  s_ae878733767172::t_affcb2e0ff3481 1-247
+tests/ut/models/test_engram_routeb_endpoints_cpu.py
+  s_ae878733767172::t_affcb2e0ff3481 1-535
+vllm_ascend/models/deepseek_v41/engram/shared_rdma.py
+  s_ae878733767172::t_858b0dcbb08de9 71,75
+  s_ae878733767172::t_453607624d9144 255-257
+  s_ae878733767172::t_72033ebbb3ebca 285-290
+  s_ae878733767172::t_c186acab332496 100
+  s_ae878733767172::t_7223ec6940e979 83-86
+vllm_ascend/ascend_config.py
+  s_ae878733767172::t_892e8d300f594a 632
+  s_ae878733767172::t_1440652fcf74dc 418-459
+  s_ae878733767172::t_71470a2bc0829b 730-731
+  s_ae878733767172::t_55d415267bc40c 417
+csrc/engram_routeb/build_cpu.sh
+  s_ae878733767172::t_740fee69c0592e 1-28
+csrc/engram_routeb/native.cpp
+  s_ae878733767172::t_b96d5707f222fa 1-433
+csrc/engram_routeb/routeb_model_abi.h
+  s_ae878733767172::t_62cd4a5bc6723d 1-90
+csrc/engram_routeb/routeb_model_plan.cpp
+  s_ae878733767172::t_1d64b36890c6fb 1-113
+csrc/engram_routeb/routeb_model_plan.h
+  s_ae878733767172::t_3b3e13172c5866 1-56
+csrc/engram_routeb/routeb_model_read_kernel.cpp
+  s_ae878733767172::t_849d57064c0f42 1-224
+csrc/engram_routeb/routeb_model_view.cpp
+  s_ae878733767172::t_6d7e57e9ecb569 1-304
+csrc/engram_routeb/routeb_model_view.h
+  s_ae878733767172::t_75880e6bd12221 1-95
+csrc/engram_routeb/routeb_reader_api.h
+  s_ae878733767172::t_64efb82ea4b299 1-166
+csrc/engram_routeb/routeb_reader_backend.cpp
+  s_ae878733767172::t_1684aa7e1b5dc9 1-707
+csrc/engram_routeb/routeb_reader_backend.h
+  s_ae878733767172::t_eb899f80a56aa0 1-108
+csrc/engram_routeb/tests/test_routeb_model_abi_cpu.cpp
+  s_ae878733767172::t_cc6225345e6f63 1-180
+vllm_ascend/envs.py
+  s_ae878733767172::t_908bd8a3888e24 38-49,58-77
+vllm_ascend/models/deepseek_v41/engram/embedding.py
+  s_ae878733767172::t_b05e1063037610 73-80
+vllm_ascend/models/deepseek_v41/model.py
+  s_ae878733767172::t_b754f68b9d5d84 56,69-74,1035-1039,1041-1067,1279-1282,1721-1724
+vllm_ascend/ops/triton/engram_lookup.py
+  s_ae878733767172::t_56d8f6742af911 21-23,26-31,39,42-43,53-59
+vllm_ascend/worker/worker.py
+  s_ae878733767172::t_a38b3ecbb4a7da 487-497
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1e8cd18c0fac4a0752453a496b36a1acc65de3bb",
+  "prompts": {},
+  "sessions": {
+    "s_ae878733767172": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "300c0aea-1854-45c9-925a-13d1c32c978c",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1440652fcf74dc": 187,
+    "t_453607624d9144": 187,
+    "t_71470a2bc0829b": 187,
+    "t_72033ebbb3ebca": 187,
+    "t_7223ec6940e979": 187,
+    "t_858b0dcbb08de9": 187,
+    "t_892e8d300f594a": 187,
+    "t_affcb2e0ff3481": 187,
+    "t_c186acab332496": 187
+  }
+}

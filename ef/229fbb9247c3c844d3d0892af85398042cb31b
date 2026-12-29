@@ -1,0 +1,29 @@
+docs/source/tutorials/models/dsv41_a5_prefill/README.md
+  s_fe39fca2ded3e2::t_d1299c91f003f8 138-146
+docs/source/tutorials/models/dsv41_a5_prefill/start-p.sh
+  s_fe39fca2ded3e2::t_72fd5ffd25220b 107
+docs/source/user_guide/configuration/additional_config.md
+  s_fe39fca2ded3e2::t_7c6efe4f135606 71
+tests/ut/models/test_deepseek_v41_decoder_replay_state.py
+  s_fe39fca2ded3e2::t_bd7137d1e7327c 703-730
+vllm_ascend/ascend_config.py
+  s_fe39fca2ded3e2::t_eebf7ae7fba3bd 729
+vllm_ascend/models/deepseek_v41/decoder_replay_state.py
+  s_fe39fca2ded3e2::t_309d0907507b44 15,22,68-79,331-346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ef229fbb9247c3c844d3d0892af85398042cb31b",
+  "prompts": {},
+  "sessions": {
+    "s_fe39fca2ded3e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2821a-b58f-7aa3-842d-4adac4f5f5d8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

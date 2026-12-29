@@ -1,0 +1,29 @@
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/coordinator.py
+  s_b09504b8520ff2::t_eba69053b044e1 6,9,31,44-72,95,148-151,190,264-265,273,277,286-287,301-303,310,314-318,321,324-327,329,337-340,344
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/kv_transfer.py
+  s_b09504b8520ff2::t_8387d1c54872c4 11,1066,1068,1071-1072,1074,1076-1078,1081,1083,1087-1100,1102-1129
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/metadata.py
+  s_b09504b8520ff2::t_6657d70fa4eb14 6,549,563-568,571,633,643,658,672
+vllm_ascend/distributed/kv_transfer/kv_pool/ascend_store/pool_worker.py
+  s_b09504b8520ff2::t_545cabda84730f 50-53,3483,3486,3498,3505,3507-3523,3534-3548,3554-3555
+vllm_ascend/ops/triton/engram_hash.py
+  s_b09504b8520ff2::t_20774c2664986f 116
+vllm_ascend/ops/triton/engram_lookback.py
+  s_b09504b8520ff2::t_2e53218e47ee23 23-31,36-39,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "fc04006cb0dd71fd064a1563c226be9a5a75f1a6",
+  "prompts": {},
+  "sessions": {
+    "s_b09504b8520ff2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bfa8-5fd1-7c63-a236-a9ff29d280bf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "hailey-zhao <zhaohongyii@163.com>"
+    }
+  }
+}

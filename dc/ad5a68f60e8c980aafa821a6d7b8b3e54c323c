@@ -1,0 +1,55 @@
+tests/ut/device/test_hardware_profile.py
+  s_5fec51e98cb7f5::t_92b69db826a088 58
+vllm_ascend/ops/flash_kda_ascendc.py
+  s_5fec51e98cb7f5::t_71cd34b23bcb68 88-90
+  s_5fec51e98cb7f5::t_e44e34f8919f46 31
+tests/ut/ops/test_hardware_profile_flashkda.py
+  s_5fec51e98cb7f5::t_92b69db826a088 22
+vllm_ascend/device/hardware_profile.py
+  s_5fec51e98cb7f5::t_92b69db826a088 170,322
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_ling_flash_kda_ascendc.py
+  s_5fec51e98cb7f5::t_60678bbc6e4865 5,25-26
+  s_5fec51e98cb7f5::t_c05e1a01633f73 1-4,6-24,27-55
+vllm_ascend/ascend_config.py
+  s_5fec51e98cb7f5::t_513273803a145c 167-169,191
+tests/ut/ops/test_flash_kda.py
+  s_5fec51e98cb7f5::t_513273803a145c 96,102
+tests/ut/ops/test_bailing_moe_v3_kda.py
+  s_5fec51e98cb7f5::t_15e4344576ae28 1129
+tests/ut/ops/test_kda_backend.py
+  s_5fec51e98cb7f5::t_513273803a145c 10,97-106
+docs/source/user_guide/feature_guide/flash_kda.md
+  s_5fec51e98cb7f5::t_c05e1a01633f73 1,10,19,60-61,65
+  s_5fec51e98cb7f5::t_60678bbc6e4865 21,30,33-34
+vllm_ascend/envs.py
+  s_5fec51e98cb7f5::t_513273803a145c 107
+setup.py
+  s_5fec51e98cb7f5::t_dca08ecb1695f8 542
+tests/e2e/pull_request/one_card/ops/test_flash_kda_packaged_npu.py
+  s_5fec51e98cb7f5::t_718a6af1f10bf3 2,19-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dcad5a68f60e8c980aafa821a6d7b8b3e54c323c",
+  "prompts": {},
+  "sessions": {
+    "s_5fec51e98cb7f5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259c0-18dc-7792-9473-531a486fb164",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_15e4344576ae28": 12,
+    "t_513273803a145c": 11,
+    "t_60678bbc6e4865": 12,
+    "t_71cd34b23bcb68": 9,
+    "t_92b69db826a088": 8,
+    "t_c05e1a01633f73": 11,
+    "t_e7a85d3f0a56e8": 12
+  }
+}

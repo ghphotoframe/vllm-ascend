@@ -1,0 +1,19 @@
+CD_long_seq_no_deploy_guian.aci.yml
+  s_ac61dfdb5a2949::t_e87bb682ed0f1a 448,546,599,652,705,758
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3bee5d9a449aa96ace851cc46098f06483f42956",
+  "prompts": {},
+  "sessions": {
+    "s_ac61dfdb5a2949": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f6f-798f-77a0-80c3-a3b52df100c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  }
+}

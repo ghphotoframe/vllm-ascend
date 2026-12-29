@@ -1,0 +1,14 @@
+upload_model_guian.aci.yml
+  h_1bd2a65caf2e0b 10,32,37-42,68,97,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3f47ee8fcebca2499754eeb3118578e51cfc7718",
+  "prompts": {},
+  "humans": {
+    "h_1bd2a65caf2e0b": {
+      "author": "he1pa <zz307326@antgroup.com>"
+    }
+  }
+}

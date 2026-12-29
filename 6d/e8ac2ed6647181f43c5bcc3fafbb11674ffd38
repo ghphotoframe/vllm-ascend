@@ -1,0 +1,19 @@
+tests/ut/models/bailing_moe_v3/test_kda.py
+  s_ef6e8c3a5940df::t_d1f2fc94bf577b 258-315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "6de8ac2ed6647181f43c5bcc3fafbb11674ffd38",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  }
+}

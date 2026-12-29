@@ -1,0 +1,218 @@
+vllm_ascend/ops/triton/mamba/ling_spec_decode.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-108
+third_party/flash_kda_npu/kda_fwd.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-211
+tests/ut/core/test_ling_dspark_scheduler.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-169
+vllm_ascend/models/bailing_moe_v3/csa_prefill.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-356
+vllm_ascend/worker/v2/spec_decode/dflash/aclgraph.py
+  s_ef6e8c3a5940df::t_d2584056728a80 2,8,30-41,43-44,53-67,111-115,123-142
+third_party/flash_kda_npu/LICENSE
+  s_ef6e8c3a5940df::t_d2584056728a80 1-21
+vllm_ascend/ops/kimi_kda.py
+  s_ef6e8c3a5940df::t_d2584056728a80 270,813-837,850,864,880,945,961,963-966,968-971,996-997,1268-1328
+csrc/attention/ling_csa/ling_csa_score.h
+  s_ef6e8c3a5940df::t_d2584056728a80 1-48
+third_party/flash_kda_npu/csrc/ascendc/fwd_kernel1_solve_fused.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-11
+tests/ut/worker/test_model_runner_v2_mamba.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1789-1837
+vllm_ascend/worker/v2/model_runner.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1055-1057,1109-1118,1376-1381
+  s_ef6e8c3a5940df::t_e3ff9edbfec656 1382
+third_party/flash_kda_npu/csrc/ascendc950/state.h
+  s_ef6e8c3a5940df::t_d2584056728a80 1-92
+tests/ut/ops/test_fla_lazy_imports.py
+  s_ef6e8c3a5940df::t_d2584056728a80 4-5,137,158
+tests/ut/worker/test_v2_dummy_padding.py
+  s_ef6e8c3a5940df::t_d2584056728a80 14,83-211
+  s_ef6e8c3a5940df::t_4b1066d78b0d5f 212-213
+tests/ut/ops/test_ling_linear_chunking.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-62
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_ling_csa_ascendc.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-158
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_prepare_dflash_inputs.py
+  s_ef6e8c3a5940df::t_d2584056728a80 612-637
+  s_ef6e8c3a5940df::t_40f6849b675a61 608-611
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_categorical_sample.py
+  s_ef6e8c3a5940df::t_d2584056728a80 67-84
+csrc/attention/ling_csa/ling_csa.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-165
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_ling_dspark_window.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-229
+tests/ut/core/test_dyntra_lb_scheduler.py
+  s_ef6e8c3a5940df::t_d2584056728a80 941-960
+third_party/flash_kda_npu/csrc/ascendc/fwd_kernel1_pre_gram.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-830
+third_party/flash_kda_npu/ascendc.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-1052
+third_party/flash_kda_npu/csrc/ascendc/fwd_kernel1_solve_cube.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-123
+csrc/attention/ling_csa/ling_csa.h
+  s_ef6e8c3a5940df::t_d2584056728a80 1-41
+third_party/flash_kda_npu/device_config.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-43
+tests/ut/models/bailing_moe_v3/test_indexer.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-513
+vllm_ascend/attention/gdn_attn_builder.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1724-1788
+vllm_ascend/models/bailing_moe_v3/ops/__init__.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-2
+third_party/flash_kda_npu/graphs.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-188
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_bailing_csa_prefill.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-287
+third_party/flash_kda_npu/csrc/ascendc950/fwd_kernel2_cv.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-336
+vllm_ascend/worker/v2/aclgraph_utils.py
+  s_ef6e8c3a5940df::t_d2584056728a80 21-23,45,52-53,55-60,64-66,84-90,111-116,130-132,144-153,167-279,314-327,361-362,376-389
+vllm_ascend/models/bailing_moe_v3/indexer.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-537
+vllm_ascend/models/bailing_moe_v3/ops/ling_dspark_window.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-102
+vllm_ascend/ops/linear.py
+  s_ef6e8c3a5940df::t_d2584056728a80 30,49,66-67,74-94
+tests/ut/spec_decode/test_ling_dspark_prefill.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-226
+tests/ut/models/bailing_moe_v3/test_dspark.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-205
+tests/ut/ops/test_gdn_attn_builder.py
+  s_ef6e8c3a5940df::t_d2584056728a80 3029-3154
+third_party/flash_kda_npu/csrc/ascendc950/solve.h
+  s_ef6e8c3a5940df::t_d2584056728a80 1-102
+third_party/flash_kda_npu/csrc/ascendc950/fwd_kernel1_solve_l1.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-107
+third_party/flash_kda_npu/csrc/ascendc/fwd_kernel1_solve_assemble.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-130
+third_party/flash_kda_npu/setup.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-49
+vllm_ascend/attention/sfa_v1.py
+  s_ef6e8c3a5940df::t_d2584056728a80 819-826,839
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_ling_csa_fusion.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-249
+third_party/flash_kda_npu/csrc/ascendc950/fwd_kernel1_pre_gram_cv.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-682
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_bailing_csa_cache.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-152
+tests/ut/models/bailing_moe_v3/test_mxfp.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-48
+vllm_ascend/models/bailing_moe_v3/csa_cache.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-323
+tests/ut/spec_decode/test_dspark_graph_contract.py
+  s_ef6e8c3a5940df::t_d2584056728a80 16,35-111,128-175,203
+third_party/flash_kda_npu/csrc/ascendc950/common.h
+  s_ef6e8c3a5940df::t_d2584056728a80 1-82
+third_party/flash_kda_npu/__init__.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-22
+tests/ut/spec_decode/test_dspark_valid_kv_lengths.py
+  s_ef6e8c3a5940df::t_d2584056728a80 58-64
+third_party/flash_kda_npu/compat/flash_kda/__init__.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-56
+third_party/flash_kda_npu/csrc/flash_kda.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-216
+tests/ut/models/bailing_moe_v3/test_kda.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-250
+vllm_ascend/ascend_config.py
+  s_ef6e8c3a5940df::t_d2584056728a80 700,838-839
+vllm_ascend/models/__init__.py
+  s_ef6e8c3a5940df::t_d2584056728a80 129-131
+  s_ef6e8c3a5940df::t_a5965aefa4f4bf 128
+docs/source/user_guide/configuration/additional_config.md
+  s_ef6e8c3a5940df::t_d2584056728a80 78,376-394
+  s_ef6e8c3a5940df::t_fe418bd0219c48 395
+vllm_ascend/models/bailing_moe_v3/__init__.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-73
+vllm_ascend/ops/mla.py
+  s_ef6e8c3a5940df::t_d2584056728a80 221-231,257,277-280,317
+vllm_ascend/quantization/configs/modelslim_config.py
+  s_ef6e8c3a5940df::t_d2584056728a80 789-803,806-814
+vllm_ascend/worker/worker.py
+  s_ef6e8c3a5940df::t_d2584056728a80 770
+vllm_ascend/models/bailing_moe_v3/flash_kda_prefill.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-53
+MANIFEST.in
+  s_ef6e8c3a5940df::t_d2584056728a80 1-6
+tests/ut/config/test_ascend_config.py
+  s_ef6e8c3a5940df::t_d2584056728a80 2097-2104
+  s_ef6e8c3a5940df::t_737970706df541 2095-2096
+vllm_ascend/worker/v2/spec_decode/dspark/speculator.py
+  s_ef6e8c3a5940df::t_d2584056728a80 18-19,35,75-77,175-194,305-309,334-339,371-372,378-450,508-514,516-542
+third_party/flash_kda_npu/csrc/ascendc/fwd_kernel2_persistent.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-548
+vllm_ascend/ascend_forward_context.py
+  s_ef6e8c3a5940df::t_d2584056728a80 38-41
+vllm_ascend/models/bailing_moe_v3/dspark.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-401
+tests/ut/models/bailing_moe_v3/test_mrope_v2.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-164
+csrc/attention/ling_csa/ling_csa_select.h
+  s_ef6e8c3a5940df::t_d2584056728a80 1-87
+vllm_ascend/utils.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1185,1198-1203,2087-2089
+third_party/flash_kda_npu/csrc/ascendc950/pre_gram.h
+  s_ef6e8c3a5940df::t_d2584056728a80 1-293
+third_party/flash_kda_npu/pyproject.toml
+  s_ef6e8c3a5940df::t_d2584056728a80 1-3
+third_party/flash_kda_npu/README.md
+  s_ef6e8c3a5940df::t_d2584056728a80 1-19
+csrc/attention/ling_csa/ling_csa_gather.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-76
+setup.py
+  s_ef6e8c3a5940df::t_d2584056728a80 23,26,46-48,186-191,273,361-365,428-449,459,463-478,550-552
+vllm_ascend/core/ling_dspark_scheduler.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-71
+vllm_ascend/models/bailing_moe_v3/attention.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-367
+vllm_ascend/models/bailing_moe_v3/kda.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1-244
+third_party/flash_kda_npu/csrc/ascendc/fwd_kernel1_solve_wide.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-174
+vllm_ascend/attention/mla_v1.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1101-1110
+vllm_ascend/device/device_op.py
+  s_ef6e8c3a5940df::t_d2584056728a80 650,668-669,705
+vllm_ascend/worker/v2/attn_utils.py
+  s_ef6e8c3a5940df::t_d2584056728a80 366,575-585,590,593
+csrc/attention/ling_csa/README.md
+  s_ef6e8c3a5940df::t_d2584056728a80 1-127
+csrc/attention/ling_csa/ling_csa_repair.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-289
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_kda_state_copy_integration.py
+  s_ef6e8c3a5940df::t_d2584056728a80 80-183
+vllm_ascend/core/dyntra_lb_scheduler.py
+  s_ef6e8c3a5940df::t_d2584056728a80 1078-1082
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_resample.py
+  s_ef6e8c3a5940df::t_d2584056728a80 80-115
+CMakeLists.txt
+  s_ef6e8c3a5940df::t_d2584056728a80 59-66,103-104
+csrc/attention/ling_csa/ling_csa_emit.h
+  s_ef6e8c3a5940df::t_d2584056728a80 1-72
+vllm_ascend/worker/v2/model_states/mamba_hybrid.py
+  s_ef6e8c3a5940df::t_d2584056728a80 31-32,52-56,151-174,185-275,703-719,747-757,782,802
+csrc/attention/ling_csa/ling_csa_binding.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-229
+csrc/attention/ling_csa/ling_csa_qk.cpp
+  s_ef6e8c3a5940df::t_d2584056728a80 1-139
+typos.toml
+  s_ef6e8c3a5940df::t_da0841fc5ac847 28-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "787a109b3bcc842b994a4ad2cad5190e91f27843",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_d2584056728a80": 6
+  }
+}

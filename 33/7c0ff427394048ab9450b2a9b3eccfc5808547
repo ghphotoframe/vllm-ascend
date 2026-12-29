@@ -1,0 +1,42 @@
+docs/source/tutorials/models/dsv41_a5_prefill/README.md
+  s_fe39fca2ded3e2::t_30be60e739636a 36,57-60
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_engram_packed_staging.py
+  s_fe39fca2ded3e2::t_d9da14bce5bdf8 1-22
+  s_fa755745e9ef0c::t_de53a5ae360950 1-22
+vllm_ascend/models/deepseek_v41/engram/edp_buffer.py
+  s_fe39fca2ded3e2::t_5a3c164e2c340d 12-45,164-165,178-182
+  s_fa755745e9ef0c::t_ea3b774583f8ee 12-45,164-165,178-182
+vllm_ascend/models/deepseek_v41/engram/layer.py
+  s_fe39fca2ded3e2::t_85d8888364febf 39-46,50,54-57
+  s_fa755745e9ef0c::t_6857468efb2496 39-46,50,54-57
+vllm_ascend/models/deepseek_v41/model.py
+  s_fe39fca2ded3e2::t_4997b553db8b03 1329,1552,1665-1675,1785-1792,1971-1980,1982,2112-2115,2184,2252-2256
+  s_fa755745e9ef0c::t_6279dbedd53f8f 1329,1552,1665-1675,1785-1792,1971-1980,1982,2112-2115,2184,2252-2256
+vllm_ascend/ops/triton/engram_lookup.py
+  s_fe39fca2ded3e2::t_60f4ad6e26e5e0 167-196
+  s_fa755745e9ef0c::t_53d66d5429b9fe 167-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "337c0ff427394048ab9450b2a9b3eccfc5808547",
+  "prompts": {},
+  "sessions": {
+    "s_fa755745e9ef0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f42-a04c-7cc1-9077-7cda8b9b2e7d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    },
+    "s_fe39fca2ded3e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2821a-b58f-7aa3-842d-4adac4f5f5d8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

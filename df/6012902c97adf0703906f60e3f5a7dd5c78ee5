@@ -1,0 +1,28 @@
+CD_antoc_two_datasets_guian_api.aci.yml
+  s_ac61dfdb5a2949::t_824424cd920156 219,221,223-226,229-241,258-259,311-312
+antoc/resolve_inference_params.py
+  s_ac61dfdb5a2949::t_f9fdea16e69753 5,92-101,107,109-118
+antoc/test_resolve_inference_params.py
+  s_ac61dfdb5a2949::t_f9fdea16e69753 2-6,43-57
+  s_ac61dfdb5a2949::t_d3e68ca3835932 58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "df6012902c97adf0703906f60e3f5a7dd5c78ee5",
+  "prompts": {},
+  "sessions": {
+    "s_ac61dfdb5a2949": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f6f-798f-77a0-80c3-a3b52df100c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "he1pa <zz307326@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_824424cd920156": 24,
+    "t_f9fdea16e69753": 24
+  }
+}

@@ -1,0 +1,25 @@
+csrc/attention/ling_csa/ling_csa.h
+  s_ef6e8c3a5940df::t_776e12648d3b83 36-39
+csrc/attention/ling_csa/ling_csa_repair.cpp
+  s_ef6e8c3a5940df::t_776e12648d3b83 13-18,22,40,44-45,47-50,53-56,61-64,67,74,107-110,112,114,288-346,374
+csrc/attention/ling_csa/ling_csa_binding.cpp
+  s_ef6e8c3a5940df::t_776e12648d3b83 120-128,136
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_bailing_csa_prefill.py
+  s_ef6e8c3a5940df::t_726daef3f9a8fb 295-334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "3be527117b10ff1616c9fca82afb0cca66ae3ac6",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  }
+}

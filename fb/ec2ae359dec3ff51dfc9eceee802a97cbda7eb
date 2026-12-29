@@ -1,0 +1,14 @@
+cd_config/ling32-flash-a3.yml
+  h_a69a7e4ab4fb8d 3-4,8,11-15,19,28-29,38-39,42,46,53,59,61-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fbec2ae359dec3ff51dfc9eceee802a97cbda7eb",
+  "prompts": {},
+  "humans": {
+    "h_a69a7e4ab4fb8d": {
+      "author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  }
+}

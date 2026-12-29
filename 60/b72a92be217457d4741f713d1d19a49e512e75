@@ -1,0 +1,25 @@
+docs/source/tutorials/models/dsv41_a5_prefill/README.md
+  s_fe39fca2ded3e2::t_1a74f467b7ad94 118-123
+docs/source/tutorials/models/dsv41_a5_prefill/start-p.sh
+  s_fe39fca2ded3e2::t_1be65ea11f128c 67
+tests/ut/attention/test_dsa_v41.py
+  s_fe39fca2ded3e2::t_1e5ea7b9fb688f 393-419
+vllm_ascend/attention/dsa_v41.py
+  s_fe39fca2ded3e2::t_ea77fb3dd47938 375,385-389,585-599,653-662
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "60b72a92be217457d4741f713d1d19a49e512e75",
+  "prompts": {},
+  "sessions": {
+    "s_fe39fca2ded3e2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2821a-b58f-7aa3-842d-4adac4f5f5d8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}
