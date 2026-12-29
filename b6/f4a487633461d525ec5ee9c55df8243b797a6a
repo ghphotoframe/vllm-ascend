@@ -1,0 +1,26 @@
+vllm_ascend/attention/attention_v1.py
+  h_200746b1d28c6b 158-163
+  h_200746b1d28c6b 154-157
+tests/ut/test_utils.py
+  h_200746b1d28c6b 861-890
+vllm_ascend/utils.py
+  h_200746b1d28c6b 1472-1473
+  h_200746b1d28c6b 1469-1471,1474-1476
+tests/ut/attention/test_flash_attn.py
+  h_200746b1d28c6b 33-34
+tests/ut/quantization/methods/test_mxfp_c8.py
+  h_200746b1d28c6b 365
+tests/ut/test_minimax_m3_kv_block_size.py
+  h_200746b1d28c6b 243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b6f4a487633461d525ec5ee9c55df8243b797a6a",
+  "prompts": {},
+  "humans": {
+    "h_200746b1d28c6b": {
+      "author": "凌煦 <wengang.cwg@antgroup.com>"
+    }
+  }
+}

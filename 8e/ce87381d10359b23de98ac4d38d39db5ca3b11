@@ -1,0 +1,18 @@
+tests/ut/test_utils.py
+  h_200746b1d28c6b 861-895
+vllm_ascend/attention/attention_v1.py
+  h_200746b1d28c6b 154-164,167-172
+vllm_ascend/utils.py
+  h_200746b1d28c6b 1415-1428,1484-1486
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "8ece87381d10359b23de98ac4d38d39db5ca3b11",
+  "prompts": {},
+  "humans": {
+    "h_200746b1d28c6b": {
+      "author": "凌煦 <wengang.cwg@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+csrc/attention/sparse_flash_attention_vllm/ling_grouped_sfa.asc
+  s_ef6e8c3a5940df::t_ee7f827af1b717 13,15,23,35
+  s_ef6e8c3a5940df::t_100789ce4ef73e 26
+  s_ef6e8c3a5940df::t_246567ddc87e55 1-12,14,16-22,24-25,27-34,36-43
+vllm_ascend/models/bailing_moe_v3/attention.py
+  s_ef6e8c3a5940df::t_3acd59fdc1661a 255,262-265,350-363
+  s_ef6e8c3a5940df::t_538a6953e4fea8 22
+csrc/attention/sparse_flash_attention_vllm/op_kernel/arch35/sparse_flash_attention_vllm_kvcache.h
+  s_ef6e8c3a5940df::t_b2be800e924a48 279-284,286
+vllm_ascend/models/bailing_moe_v3/indexer.py
+  s_ef6e8c3a5940df::t_3acd59fdc1661a 23,398-399,429-441,449,521-522,560
+csrc/attention/ling_csa/ling_csa_score.h
+  s_ef6e8c3a5940df::t_4020d4aa1046f6 32-41,51
+tests/ut/models/bailing_moe_v3/test_indexer.py
+  s_ef6e8c3a5940df::t_f95b0e55f3e589 550,579,586,590
+vllm_ascend/models/bailing_moe_v3/csa_prefill.py
+  s_ef6e8c3a5940df::t_3acd59fdc1661a 6,250-261,359-364
+csrc/attention/ling_csa/ling_csa_binding.cpp
+  s_ef6e8c3a5940df::t_55ef373976fea3 210
+  s_ef6e8c3a5940df::t_228a526faa9814 211-212,218,223,234
+csrc/attention/sparse_flash_attention_vllm/ling_grouped_binding.cc
+  s_ef6e8c3a5940df::t_2c17023aaaebbd 1-42
+csrc/attention/ling_csa/ling_csa_repair.cpp
+  s_ef6e8c3a5940df::t_85fe75cda7e068 67
+  s_ef6e8c3a5940df::t_0bfbb9d38ec189 59-66,76
+csrc/attention/sparse_flash_attention_vllm/op_kernel/arch35/sparse_flash_attention_vllm_service_vector_mla.h
+  s_ef6e8c3a5940df::t_f95b0e55f3e589 441-444
+  s_ef6e8c3a5940df::t_b2be800e924a48 437-440,445-458,470
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_bailing_csa_prefill.py
+  s_ef6e8c3a5940df::t_f550c54d54e293 154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "16b3821d3eba95ef99b05c60d9f7152c4ae4ba28",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  }
+}
