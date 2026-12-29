@@ -1,0 +1,27 @@
+image/dev-v0.34.0.1215/Dockerfile_arm64_a5_py312
+  s_f57a91f0b719d6::t_b80e8f42a2a1e2 118,146-155,165-166,271
+image/pkg/arm64/provider-wheels/SHA256SUMS
+  s_f57a91f0b719d6::t_ffe78fd9fb5b8a 4
+image/pkg/arm64/provider-wheels/deep_gemm_pod-0.1.6-cp312-cp312-linux_aarch64.whl
+  s_f57a91f0b719d6::t_02ae2c9c5b57f9 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "d62bf09d7b76c6b50d555b599ba86259a1b5d837",
+  "prompts": {},
+  "sessions": {
+    "s_f57a91f0b719d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29bd4-7390-7322-961c-c7b754edc0a8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b80e8f42a2a1e2": 16,
+    "t_ffe78fd9fb5b8a": 16
+  }
+}

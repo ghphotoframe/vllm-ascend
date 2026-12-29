@@ -1,0 +1,19 @@
+CD_long_seq_no_deploy_guian.aci.yml
+  s_17ec6747843ab9::t_4b2641c4354438 303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "ea19d9ca05c58db649e1e2fa1275c9b09a3e549a",
+  "prompts": {},
+  "sessions": {
+    "s_17ec6747843ab9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bb84-5d47-7e11-b8c0-b8811ee2f6fb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shelly <shelly@U-W9NMH7QJ-2344.local>"
+    }
+  }
+}

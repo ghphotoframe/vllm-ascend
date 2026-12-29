@@ -1,0 +1,16 @@
+docs/source/tutorials/models/dsv41_a2_prefill/profiles.json
+  h_7d8f0cc284521e 167-174
+docs/source/tutorials/models/dsv41_a2_prefill/screening.md
+  h_7d8f0cc284521e 34-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "387af6d0218998a99d0b89202db93f1356d5ead4",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

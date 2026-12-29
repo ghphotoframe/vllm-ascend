@@ -1,0 +1,28 @@
+yuque/tests/test_record_synced_image.py
+  s_73d1f87e59762c::t_260868f4d54916 19-20,22,46-49,51,55-58,81,83,89,107
+image/dev-v0.32.0.1111/image.aci.yml
+  s_73d1f87e59762c::t_260868f4d54916 8,12,16,47,50-51,53-54,121,162,212,254,303-304,357-358,400-402,404-408,414,416-418,421-446,449-452,454-455,458,460-488
+yuque/tests/test_internal_build.py
+  s_73d1f87e59762c::t_260868f4d54916 212,225,236-241
+image/dev-v0.32.0.1111/image_api.aci.yml
+  s_73d1f87e59762c::t_260868f4d54916 35,39,43,65,68-69,71-72,84,126,176,218,267-268,321-322,364-366,368-372,378,380-382,385-410,413-416,418-419,422,424-452
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5e96cb8da99ddb7581420580b177a05947616e9e",
+  "prompts": {},
+  "sessions": {
+    "s_73d1f87e59762c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac24-abd2-7471-bd2c-5012611208b8",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_260868f4d54916": 63
+  }
+}

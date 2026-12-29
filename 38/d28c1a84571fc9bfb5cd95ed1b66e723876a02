@@ -1,0 +1,36 @@
+vllm_ascend/models/bailing_moe_v3/csa_prefill.py
+  s_ef6e8c3a5940df::t_bb1ba40764d8c3 249-260,293,296-297,346-348,360
+  s_ef6e8c3a5940df::t_04fcf97f5a3504 261-263,349-350
+  s_ef6e8c3a5940df::t_75cd44a64fcbd8 351,361
+tests/ut/models/bailing_moe_v3/test_indexer.py
+  s_ef6e8c3a5940df::t_899b134d39757e 519-547
+  s_ef6e8c3a5940df::t_f95b0e55f3e589 586
+  s_ef6e8c3a5940df::t_03c3544135580a 548-554,556-574,577-585,587-591
+  s_ef6e8c3a5940df::t_389d879b03864b 555,575-576
+  s_ef6e8c3a5940df::t_9e0cc5461a4246 592-594
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_bailing_csa_prefill.py
+  s_ef6e8c3a5940df::t_04fcf97f5a3504 82
+  s_ef6e8c3a5940df::t_f95b0e55f3e589 154-155
+  s_ef6e8c3a5940df::t_899b134d39757e 3,68-70,156-157
+vllm_ascend/models/bailing_moe_v3/indexer.py
+  s_ef6e8c3a5940df::t_3acd59fdc1661a 397-398
+  s_ef6e8c3a5940df::t_bb1ba40764d8c3 399-406,408,435
+  s_ef6e8c3a5940df::t_389d879b03864b 424
+  s_ef6e8c3a5940df::t_9b2ad300045ecf 436
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "38d28c1a84571fc9bfb5cd95ed1b66e723876a02",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  }
+}

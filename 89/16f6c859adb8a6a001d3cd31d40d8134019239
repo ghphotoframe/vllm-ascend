@@ -1,0 +1,19 @@
+tests/ut/kv_offload/mooncake_v2/s5_dev/test_pp_dspark.py
+  s_98f699a9597b07::t_9dc36327c49837 14,73,78,145-146,165,185,198,220,224,244,361,377,423,427,443
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "8916f6c859adb8a6a001d3cd31d40d8134019239",
+  "prompts": {},
+  "sessions": {
+    "s_98f699a9597b07": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21b-5702-7e52-bc06-be7021779720",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

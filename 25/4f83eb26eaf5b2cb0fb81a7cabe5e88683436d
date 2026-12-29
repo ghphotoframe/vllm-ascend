@@ -1,0 +1,25 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "254f83eb26eaf5b2cb0fb81a7cabe5e88683436d",
+  "prompts": {},
+  "sessions": {
+    "s_aa8e4192f3fb7f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a235bd-174e-7572-a788-4f2dc15d576b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_2c960d485c4efc": 72,
+    "t_2d009c4ff051f0": 65,
+    "t_6016d3efa9351f": 72,
+    "t_6fd88de22cedf4": 72,
+    "t_b8d0f7c3eb50c6": 65,
+    "t_ddfbc55fc21033": 72
+  }
+}

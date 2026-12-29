@@ -1,0 +1,44 @@
+docs/source/user_guide/configuration/additional_config.md
+  s_1c1806c07872d7::t_db38156042d785 70-71
+tests/ut/ops/fused_moe/test_deepgemm_mega_moe.py
+  s_1c1806c07872d7::t_445fe670ebc726 44,142-207
+tests/ut/ops/fused_moe/test_pod_w4a4.py
+  s_1c1806c07872d7::t_25084f670212a1 1-122
+vllm_ascend/ascend_config.py
+  s_1c1806c07872d7::t_8bc555201cc58e 562-563,717-718,820-826
+vllm_ascend/distributed/eplb/eplb_communicator.py
+  s_1c1806c07872d7::t_3a3631811da915 123-124,127,197-207
+vllm_ascend/ops/dsv41_deepgemm_mhc.py
+  s_1c1806c07872d7::t_2fb34cf0ccc498 45-46,57-72,95
+vllm_ascend/ops/fused_moe/deepgemm_mega_moe.py
+  s_1c1806c07872d7::t_397bcbd07eea41 69-72,126-148,153-154,158-168,171-177,181,184-187,196,198-211,226-237,253-269,278-280,290,382-383,405-407,410,412-422,434-445,507
+vllm_ascend/ops/fused_moe/fused_moe.py
+  s_1c1806c07872d7::t_223307cc4d2293 244,674
+vllm_ascend/ops/fused_moe/mega_mhc_moe.py
+  s_1c1806c07872d7::t_9728ec008778c7 30-31,49-50
+vllm_ascend/ops/fused_moe/pod_ep16.py
+  s_1c1806c07872d7::t_af37d2909b1ffc 1-47
+vllm_ascend/ops/fused_moe/routed_experts.py
+  s_1c1806c07872d7::t_7004b03e4df822 649,668
+vllm_ascend/patch/platform/patch_eplb.py
+  s_1c1806c07872d7::t_bd08d7b560b550 356,358-359
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "bf476af68d7a4592b809a8de47b59a7684f63827",
+  "prompts": {},
+  "sessions": {
+    "s_1c1806c07872d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2897a-29c9-7b41-81e9-dc938fc42335",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4505b15ffd9028": 291
+  }
+}

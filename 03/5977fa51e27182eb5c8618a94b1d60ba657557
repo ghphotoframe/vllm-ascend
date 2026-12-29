@@ -1,0 +1,33 @@
+examples/disaggregated_prefill_v1/a2_a5_pp2/probe.py
+  s_be6baa0f4c2999::t_4c160dca9881c8 1-197
+  s_be6baa0f4c2999::t_02a332e2771c04 198-204
+examples/disaggregated_prefill_v1/a2_a5_pp2/README.md
+  s_be6baa0f4c2999::t_70d03862663e2b 35-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "035977fa51e27182eb5c8618a94b1d60ba657557",
+  "prompts": {},
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    },
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4c160dca9881c8": 27
+  }
+}

@@ -1,0 +1,48 @@
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/push_worker.py
+  s_806c754fa7d3cb::t_56cf2d5187c9ab 281,285-287,318-319,359-361,377-392,394-401,404,532-533,579-581,635-636,788-790,1104,1144,1348-1349,1353-1355,1427-1428
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/host_control.py
+  s_806c754fa7d3cb::t_56cf2d5187c9ab 1-402
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/host_dispatch.py
+  s_806c754fa7d3cb::t_56cf2d5187c9ab 1-327
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/transport.py
+  s_806c754fa7d3cb::t_56cf2d5187c9ab 173-182
+tests/ut/kv_offload/mooncake_v2/test_host_push.py
+  s_806c754fa7d3cb::t_febe8640423cb1 19-1135,1214,1245,1268,1307,1352
+  s_806c754fa7d3cb::t_19a03a26f02f2a 1143,1149-1150,1157,1206-1207,1213,1220,1235,1244,1250-1251,1298,1300-1301,1303-1304,1329
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/connector.py
+  s_806c754fa7d3cb::t_56cf2d5187c9ab 70,74-75,275,332,336,338,353,455,469
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/transport.py
+  s_806c754fa7d3cb::t_56cf2d5187c9ab 116-121
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake/heterogeneous/deepseek_v41.py
+  s_806c754fa7d3cb::t_56cf2d5187c9ab 20,26-51,53-54
+tests/ut/kv_offload/mooncake_v2/test_joint_pd.py
+  s_806c754fa7d3cb::t_288efbe167d69a 27-28,31,226,228,241,339,358,473,531,735
+tests/ut/kv_offload/mooncake_v2/test_push_scheduler.py
+  s_806c754fa7d3cb::t_f3090a0f927740 584,588
+tests/ut/kv_offload/mooncake_v2/test_v2_dispatch_cpu.py
+  s_806c754fa7d3cb::t_a5d4c2832ce68a 50-51
+vllm_ascend/distributed/kv_transfer/ascend_multi_connector.py
+  s_806c754fa7d3cb::t_f50aeba313c227 140,169
+vllm_ascend/distributed/kv_transfer/kv_p2p/mooncake_sfa/connector.py
+  s_806c754fa7d3cb::t_a95c2a93ab752e 14,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "4c406f39fb038f72ed7c42e75f3cc730a56d0bff",
+  "prompts": {},
+  "sessions": {
+    "s_806c754fa7d3cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a298d8-e4e5-7710-8a4d-8227ff2b4b5f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  },
+  "trace_turns": {
+    "t_56cf2d5187c9ab": 32,
+    "t_febe8640423cb1": 32
+  }
+}

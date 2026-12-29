@@ -1,0 +1,45 @@
+tests/ut/models/bailing_moe_v3/test_indexer.py
+  s_ef6e8c3a5940df::t_a6fe6b361e0c71 77-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "bde902188a20e797f536027d404e71bc6994a9d9",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_03c3544135580a": 35,
+    "t_04fcf97f5a3504": 35,
+    "t_100789ce4ef73e": 39,
+    "t_246567ddc87e55": 39,
+    "t_2c17023aaaebbd": 39,
+    "t_389d879b03864b": 35,
+    "t_3acd59fdc1661a": 39,
+    "t_3e673f29ea3caf": 56,
+    "t_4020d4aa1046f6": 39,
+    "t_538a6953e4fea8": 42,
+    "t_55ef373976fea3": 39,
+    "t_60e3ab8bce3cf3": 58,
+    "t_776e12648d3b83": 46,
+    "t_85fe75cda7e068": 39,
+    "t_899b134d39757e": 34,
+    "t_a4dcd5586ce10e": 58,
+    "t_a6fe6b361e0c71": 23,
+    "t_b2be800e924a48": 39,
+    "t_bb1ba40764d8c3": 34,
+    "t_c258cf09bc501f": 42,
+    "t_c764c5bd57d835": 42,
+    "t_da7e18c0948abc": 56,
+    "t_ee7f827af1b717": 39,
+    "t_f95b0e55f3e589": 39
+  }
+}

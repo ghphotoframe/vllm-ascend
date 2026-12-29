@@ -1,0 +1,25 @@
+docs/source/developer_guide/Design_Documents/shared_engram_routeb.md
+  s_ae878733767172::t_1e4ac71bc1fd7c 1-117
+docs/source/developer_guide/Design_Documents/index.md
+  s_ae878733767172::t_1d04e7722230b6 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b18fc8cd87c1d088442fa53b3025a452c9bdd20e",
+  "prompts": {},
+  "sessions": {
+    "s_ae878733767172": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "300c0aea-1854-45c9-925a-13d1c32c978c",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "yunzhi <ningyunxiao.nyx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1d04e7722230b6": 188,
+    "t_1e4ac71bc1fd7c": 188
+  }
+}

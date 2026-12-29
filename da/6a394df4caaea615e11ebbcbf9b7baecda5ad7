@@ -1,0 +1,44 @@
+docs/source/user_guide/configuration/additional_config.md
+  h_7d8f0cc284521e 46-47,201
+  s_be6baa0f4c2999::t_f6a9310059e790 47,201
+vllm_ascend/ascend_config.py
+  h_7d8f0cc284521e 302-303,310-313
+  s_be6baa0f4c2999::t_50b55ff6f95622 302,312-313
+vllm_ascend/distributed/eplb/eplb_state.py
+  h_7d8f0cc284521e 219-222,226
+vllm_ascend/ops/fused_moe/routed_experts.py
+  h_7d8f0cc284521e 576-591,598,603-606,739-769,773-790
+  s_be6baa0f4c2999::t_96b3b5e0013828 576-591,603-606,739-769,773-779,790
+vllm_ascend/platform.py
+  h_7d8f0cc284521e 117-126
+  s_be6baa0f4c2999::t_31517eca897795 118-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "da6a394df4caaea615e11ebbcbf9b7baecda5ad7",
+  "prompts": {},
+  "humans": {
+    "h_7d8f0cc284521e": {
+      "author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_be6baa0f4c2999": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a5bc-5db2-71b1-a523-1bdb356af54e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    },
+    "s_df4276b3220ad5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a21a-1b59-7100-83da-b503f3784d22",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "邓天云 <dty02654747@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+vllm_ascend/models/bailing_moe_v3/attention.py
+  s_ef6e8c3a5940df::t_60e3ab8bce3cf3 300,340,345,379-406
+tests/ut/models/bailing_moe_v3/test_indexer.py
+  s_ef6e8c3a5940df::t_a4dcd5586ce10e 11,414-460
+  s_ef6e8c3a5940df::t_50acf6edceccf7 461-462
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "1f2e39dd6fd4e15e426cd86e81124f76d92f8630",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+tests/ut/kv_offload/mooncake_v2/r3_acceptance/__init__.py
+  h_833aeec65eedb4 1
+tests/ut/kv_offload/mooncake_v2/r3_acceptance/compare_r3.py
+  h_833aeec65eedb4 1-297
+tests/ut/kv_offload/mooncake_v2/r3_acceptance/cpu_vector.py
+  h_833aeec65eedb4 1-570
+tests/ut/kv_offload/mooncake_v2/r3_acceptance/plugin_sources/qa_transport.py
+  h_833aeec65eedb4 1-537
+tests/ut/kv_offload/mooncake_v2/r3_acceptance/run_third_interleave.py
+  h_833aeec65eedb4 1-125
+tests/ut/kv_offload/mooncake_v2/r3_acceptance/run_third_v2.py
+  h_833aeec65eedb4 1-245
+tests/ut/kv_offload/mooncake_v2/r3_acceptance/test_r3_transport_and_actions.py
+  h_833aeec65eedb4 1-60
+tests/ut/kv_offload/mooncake_v2/r3_acceptance/vectors.json
+  h_833aeec65eedb4 1-541
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "989c60f8f1faee64811133d45475007888e1ddd6",
+  "prompts": {},
+  "humans": {
+    "h_833aeec65eedb4": {
+      "author": "miaoruolin <miaoruolin@U-YXCDC6X4-2241.local>"
+    }
+  }
+}

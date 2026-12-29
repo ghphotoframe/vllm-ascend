@@ -1,0 +1,23 @@
+docs/source/user_guide/configuration/additional_config.md
+  s_1c1806c07872d7::t_a8a965e6736d85 71
+tests/ut/ops/fused_moe/test_pod_w4a4.py
+  s_1c1806c07872d7::t_fdc4951c8f3a35 20-21,23,35,43,45,54-55,60,91
+vllm_ascend/ops/fused_moe/pod_ep16.py
+  s_1c1806c07872d7::t_c8b0546f256222 11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "6f823701233a66c5d6362d4cbe196ceaeb4aa14b",
+  "prompts": {},
+  "sessions": {
+    "s_1c1806c07872d7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2897a-29c9-7b41-81e9-dc938fc42335",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "funanyang <fny02324681@antgroup.com>"
+    }
+  }
+}

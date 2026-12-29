@@ -1,0 +1,37 @@
+tests/e2e/nightly/single_node/ops/singlecard_ops/test_ling_flash_kda_precision.py
+  s_5dd17d5f763730::t_0ab6ad7b8c49b1 1-62
+third_party/flash_kda_npu/ascendc.py
+  s_5dd17d5f763730::t_c2db16205ed9a2 822-832,842,857,859-860,871,879-891,895,913,918,920-924,978
+third_party/flash_kda_npu/csrc/ascendc/fwd_kernel1_solve_cube.cpp
+  s_5dd17d5f763730::t_600fe063296f8c 3,43-48,53,120,122-123
+third_party/flash_kda_npu/csrc/ascendc/ling_kda_band.cpp
+  s_5dd17d5f763730::t_80071175b55657 1-77
+third_party/flash_kda_npu/csrc/ascendc/ling_kda_diagonal.cpp
+  s_5dd17d5f763730::t_ace046742b57d4 1-70
+third_party/flash_kda_npu/csrc/ascendc/ling_kda_gate.cpp
+  s_5dd17d5f763730::t_6922fcda708c57 1-67
+third_party/flash_kda_npu/csrc/ascendc/ling_kda_gram.cpp
+  s_5dd17d5f763730::t_3af9cd63854174 1-946
+third_party/flash_kda_npu/csrc/ascendc/ling_kda_pack.cpp
+  s_5dd17d5f763730::t_8e8157bb0f9315 1-47
+third_party/flash_kda_npu/csrc/ascendc/ling_kda_state.cpp
+  s_5dd17d5f763730::t_8c3fd6bd19b4d1 1-533
+third_party/flash_kda_npu/ling_precision.py
+  s_5dd17d5f763730::t_418bc7cbe93102 1-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "03cba636ec11aa9d6f0891942d4eb542cf0d7098",
+  "prompts": {},
+  "sessions": {
+    "s_5dd17d5f763730": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac5c-fa52-7532-ab33-60ea65fd434b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "shelly <shelly@U-W9NMH7QJ-2344.local>"
+    }
+  }
+}

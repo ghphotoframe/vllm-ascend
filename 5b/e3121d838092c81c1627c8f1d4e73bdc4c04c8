@@ -1,0 +1,27 @@
+tests/ut/models/test_glm5next_cache_config.py
+  s_ef6e8c3a5940df::t_9b981cbb9ce12c 166-167,174,207,209,211
+  s_ef6e8c3a5940df::t_875f1005f08846 145-165,168-173,175-206,208,210,212-224
+vllm_ascend/models/glm5next/cache_config.py
+  s_ef6e8c3a5940df::t_02467a37433381 88-97,123-124,149,169-170,183,213-214,263-266,307-310,314-318
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5be3121d838092c81c1627c8f1d4e73bdc4c04c8",
+  "prompts": {},
+  "sessions": {
+    "s_ef6e8c3a5940df": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac8f-a1a2-7662-a41f-263474707b83",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "zhengchao <zhengchao@U-T60N2XX7-1836.local>"
+    }
+  },
+  "trace_turns": {
+    "t_02467a37433381": 126,
+    "t_875f1005f08846": 5,
+    "t_9b981cbb9ce12c": 5
+  }
+}
